@@ -1,0 +1,119 @@
+/* ==========================================
+   1. GROUP CHAT LAYOUT
+========================================== */
+
+/* 1.1 Main vertical container */
+.group-chat-page {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 720px;
+    height: calc(100vh - 70px);
+}
+
+.group-chat-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+}
+
+.group-chat-header div {
+    display: flex;
+    flex-direction: column;
+}
+
+.group-chat-header small {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.group-avatar-badge {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: var(--hover);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.group-messages-box {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.group-bubble-wrap {
+    display: flex;
+    flex-direction: column;
+    max-width: 75%;
+}
+
+.group-bubble-wrap.mine {
+    align-self: flex-end;
+    align-items: flex-end;
+}
+
+.group-bubble-wrap.theirs {
+    align-self: flex-start;
+    align-items: flex-start;
+}
+
+.group-sender-name {
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+    margin-bottom: 2px;
+}
+
+.group-bubble {
+    padding: 10px 14px;
+    border-radius: var(--radius-md);
+    background-color: var(--hover);
+    font-size: 0.9rem;
+}
+
+.group-bubble-wrap.mine .group-bubble {
+    background-color: var(--primary);
+    color: #ffffff;
+}
+
+.group-bubble small {
+    display: block;
+    font-size: 0.68rem;
+    opacity: 0.75;
+    margin-top: 4px;
+}
+
+.group-delete-btn {
+    color: var(--text-secondary);
+    margin-top: 3px;
+}
+
+.group-composer {
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.group-emoji-bar {
+    display: flex;
+    gap: 10px;
+    font-size: 1.15rem;
+}
+
+.group-input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.group-input-row input {
+    flex: 1;
+    padding: 9px 12px;
+}

@@ -1,0 +1,21 @@
+## for rag application required dependencies
+
+langchain
+langchain-community
+langchain-core
+langchain-ollama # for llm
+sentence-transformers
+langchain-text-splitters 
+langchain-huggingface # for embeddings
+langchain-chroma # for vector database
+langchain-groq
+## for backend 
+fastapi 
+pydantic 
+uvicorn
+jinja2
+
+## for hybrid search rag
+rank-bm25
+pypdf
+

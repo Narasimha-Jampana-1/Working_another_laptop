@@ -1,0 +1,55 @@
+/* ==========================================
+   1. ARCHIVED POSTS & STORIES LAYOUT
+========================================== */
+
+/* 1.1 Main stack */
+.archived-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.archive-section {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.archive-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.archive-tile,
+.archive-story-tile {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 8px;
+}
+
+.archive-tile img,
+.archive-story-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.archive-restore-btn {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background-color: rgba(0, 0, 0, 0.72);
+    color: #ffffff;
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: var(--radius-sm);
+}

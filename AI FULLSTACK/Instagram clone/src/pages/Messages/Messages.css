@@ -1,0 +1,153 @@
+/* ==========================================
+   1. MESSAGES INBOX LAYOUT
+========================================== */
+
+/* 1.1 Main stack */
+.messages-page {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 720px;
+}
+
+.messages-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.messages-sim-note {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+.messages-toolbar {
+    display: flex;
+    gap: 10px;
+}
+
+.conversations-list {
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.conv-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px;
+    border-radius: var(--radius-sm);
+}
+
+.conv-row:hover {
+    background-color: var(--hover);
+}
+
+.conv-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.conv-avatar,
+.conv-group-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.conv-group-avatar {
+    background-color: var(--hover);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+}
+
+.conv-meta {
+    flex: 1;
+    min-width: 0;
+}
+
+.conv-title-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.92rem;
+}
+
+.conv-title-row small {
+    margin-left: auto;
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.conv-preview {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.conv-unread-badge {
+    background-color: var(--primary);
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: var(--radius-full);
+}
+
+.conv-quick-actions {
+    display: flex;
+    gap: 6px;
+    color: var(--text-secondary);
+}
+
+.new-chat-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.group-toggle-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.new-chat-form input[type="text"] {
+    padding: 9px 10px;
+}
+
+.user-select-list {
+    max-height: 220px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.user-select-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.88rem;
+}
+
+.user-select-item img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}

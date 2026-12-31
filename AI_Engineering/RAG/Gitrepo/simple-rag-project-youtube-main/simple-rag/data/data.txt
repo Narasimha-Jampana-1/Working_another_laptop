@@ -1,0 +1,1346 @@
+ATCHI KALYAN SAI
+kalyansai0909@gmail.com
+7386724743
+https://github.com/KALYANSAI-3114/
+https://www.linkedin.com/in/kalyan-sai-atchi-45539926a/
+Address : Guntur
+
+My Current Project : 
+# Alab-DisasterGuide-AI
+
+GitHub Link:https://github.com/KALYANSAI-3114/Alab-DisasterGuide-AI
+## 📖 Project Overview
+ALAB-DisasterGuide-AI is an AI-powered disaster assistance project designed to help users respond safely and effectively during disaster situations by providing accurate, reliable, and context-aware guidance based on official disaster management guidelines.
+
+
+
+The final vision of this project is to build a voice-based AI assistant capable of answering disaster-related questions using trusted disaster management guidelines. Instead of relying solely on a Large Language Model (LLM), the application uses **Retrieval-Augmented Generation (RAG)** to retrieve relevant information from official disaster management documents before generating a response.
+
+This approach helps reduce hallucinations and ensures that responses are grounded in trusted sources.
+
+---
+
+## 🎯 Current Project Status
+
+✅ **Completed**
+
+At present, the **RAG (Retrieval-Augmented Generation)** pipeline has been successfully developed and tested.
+
+The implementation is currently available as a **Jupyter Notebook (.ipynb)** and includes the complete document retrieval workflow.
+
+The completed RAG pipeline performs the following tasks:
+
+- Loads disaster management PDF documents
+- Splits documents into smaller chunks
+- Generates embeddings using Hugging Face Sentence Transformers
+- Stores embeddings in ChromaDB
+- Retrieves the most relevant document chunks based on user queries
+- Uses Groq's Llama 3.1 model to generate answers from the retrieved context
+- Produces accurate context-based responses while minimizing hallucinations
+
+The RAG pipeline has been tested with multiple disaster-related questions and is functioning successfully.
+
+---
+
+## 🛠 Technologies Used
+
+- Python
+- LangChain
+- Groq (Llama 3.1)
+- Hugging Face Sentence Transformers
+- ChromaDB
+- PyMuPDF (fitz)
+- Jupyter Notebook
+
+---
+---
+
+## 📚 Dataset
+
+The RAG system is built using official disaster management guidelines published by the **National Disaster Management Authority (NDMA), Government of India**.
+
+Due to GitHub's file size limitations, the PDF documents and generated ChromaDB vector database are **not included** in this repository.
+
+You can download the official disaster management guidelines from:
+
+🔗 https://upsdma.up.nic.in/ndma_guidline.htm
+
+After downloading the PDF documents, place them in the `data/` directory and run the notebook to generate the ChromaDB vector database locally.
+
+---
+
+## 🔄 Current RAG Workflow
+
+```text
+Disaster Management PDFs
+          │
+          ▼
+     PDF Loader
+          │
+          ▼
+   Document Chunking
+          │
+          ▼
+Generate Embeddings
+          │
+          ▼
+     ChromaDB
+          │
+          ▼
+      Retriever
+          │
+          ▼
+ Retrieve Relevant Chunks
+          │
+          ▼
+ Prompt Template
+          │
+          ▼
+      Groq LLM
+          │
+          ▼
+  Context-Based Answer
+```
+
+---
+
+## 📂 Current Project Structure
+
+```text
+ALAB-Disaster-Guide-AI/
+│
+├── data/                     # Disaster management PDF documents
+├── chroma_db/                # Chroma vector database
+├── data_validation/          # Dataset validation scripts
+├── Disaster_Guide_AI.ipynb   # RAG implementation
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## 💬 Sample Questions
+
+- What should I do during an earthquake?
+- How can I prepare for a cyclone?
+- What precautions should I take during floods?
+- What are the emergency helpline numbers?
+- What should I do during a tsunami?
+- What are the warning signs of a landslide?
+- How should families prepare for disasters?
+
+---
+
+## 📌 Note
+
+This repository currently contains the **RAG implementation only**. The project has been developed and tested in a Jupyter Notebook environment. Frontend, backend, voice interaction, and application integration will be added in future development phases.
+
+---
+
+## 👨‍💻 Author
+
+**A. Kalyan Sai**
+
+**AI Engineer**
+
+
+My previous Projects 
+
+1.
+# alab-ml
+GitHub Link : https://github.com/KALYANSAI-3114/alab-ml
+alab-ml is an open-source, full-stack AI-powered machine learning agent for tabular CSV datasets. It lets you upload a dataset, describe what you want to predict, and run an end-to-end ML workflow that analyzes the data, prepares features, trains models, evaluates results, saves artifacts, and generates a report.
+
+The goal of this project is to make common tabular machine learning workflows easier to run, inspect, and improve without hiding the actual engineering steps.
+
+## What It Does
+
+Given a CSV file and a query like:
+
+```text
+Build a ML model to predict {target_feature}
+```
+
+alab-ml will:
+
+- Extract the target column from the query.
+- Inspect dataset shape, columns, missing values, duplicates, outliers, and data types.
+- Validate the dataset before training.
+- Detect leakage risks and ID-like columns.
+- Engineer datetime features such as year, month, day, weekday, quarter, elapsed days, and timestamp.
+- Handle missing values, duplicates, outliers, and imbalanced classes.
+- Encode categorical columns without fitting on test data.
+- Split data into train and test sets.
+- Scale numeric features.
+- Select useful features.
+- Compare multiple classification or regression models.
+- Optionally tune hyperparameters.
+- Train the selected model.
+- Evaluate model performance.
+- Generate explainability, fairness, cross-validation, and monitoring baseline reports.
+- Save the trained model, preprocessing metadata, and JSON training report.
+- Reuse saved artifacts for future predictions.
+
+## Features
+
+- FastAPI backend
+- Simple HTML/CSS/JavaScript frontend
+- Groq-powered planning agent through LangChain
+- Automated tabular ML workflow
+- Classification and regression support
+- Datetime feature engineering
+- Leakage-safe categorical encoding
+- Train-only scaling and resampling
+- Cross-validation report
+- Model explainability report
+- Basic fairness audit
+- Drift monitoring baseline
+- Versioned saved artifacts
+- Downloadable model, preprocessor, and training report
+- Prediction endpoint using saved model and preprocessor
+
+## Tech Stack
+
+- Python 3.11+
+- FastAPI
+- Uvicorn
+- Pandas
+- NumPy
+- scikit-learn
+- imbalanced-learn
+- XGBoost
+- LangChain
+- LangChain Groq
+- HTML, CSS, JavaScript
+
+## Project Structure
+
+```text
+single-ml-agent/
+|-- backend/
+|   `-- app.py
+|-- frontend/
+|   |-- index.html
+|   |-- script.js
+|   `-- styles.css
+|-- get_info/
+|   `-- get_info_about_dataset.py
+|-- planner/
+|   `-- planner_orchestrator.py
+|-- tools/
+|   |-- categorical_to_numerical.py
+|   |-- cross_validation.py
+|   |-- data_validation.py
+|   |-- datetime_feature_engineering.py
+|   |-- explainability.py
+|   |-- fairness.py
+|   |-- generate_training_report.py
+|   |-- inference_pipeline.py
+|   |-- leakage_checks.py
+|   |-- model_evaluation.py
+|   |-- model_selection.py
+|   |-- model_training.py
+|   |-- monitoring.py
+|   `-- ...
+|-- saved_models/
+|-- saved_preprocessors/
+|-- training_reports/
+|-- requirements.txt
+`-- README.md
+```
+
+## Getting Started
+
+### 1. Clone The Repository
+
+```bash
+git clone https://github.com/your-username/alab-ml.git
+cd alab-ml
+```
+
+### 2. Create A Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+On Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+On macOS/Linux:
+
+```bash
+source venv/bin/activate
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Configure Environment Variables
+
+Create a file at `backend/.env`:
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
+
+### 5. Run The App
+
+```bash
+uvicorn backend.app:app --reload
+```
+
+Open:
+
+```text
+http://127.0.0.1:8000
+```
+
+## Usage
+
+1. Upload a CSV file.
+2. Enter a query such as:
+
+```text
+Build a ML model to predict {target_feature}
+```
+
+3. Click the analyze/build button.
+4. Review the generated results.
+5. Download the model, preprocessor, and training report.
+
+Generated artifacts are saved in:
+
+- `saved_models/`
+- `saved_preprocessors/`
+- `training_reports/`
+
+## API Endpoints
+
+### `GET /`
+
+Serves the frontend.
+
+### `POST /build-model`
+
+Builds a model from an uploaded CSV.
+
+Form fields:
+
+- `dataset`: CSV file
+- `user_query`: query containing the target column
+
+Returns:
+
+- extracted target column
+- dataset analysis
+- preprocessing report
+- model selection report
+- evaluation report
+- explainability report
+- fairness report
+- monitoring baseline
+- download URLs for generated artifacts
+
+### `POST /predict`
+
+Runs predictions using a saved model and saved preprocessor.
+
+Form fields:
+
+- `dataset`: CSV file for inference
+- `model_path`: path to a saved model artifact
+- `preprocessor_path`: path to a saved preprocessor artifact
+
+Returns:
+
+- predictions
+- probability columns when available
+- feature columns used by the model
+
+### `GET /download?file_path=...`
+
+Downloads generated files from the project directory.
+
+## Example Query Formats
+
+```text
+Build a ML model to predict loan_status
+```
+
+```text
+Train a model to predict {price}
+```
+
+The target column must exist in the uploaded CSV.
+
+## Current Limitations
+
+alab-ml is designed for tabular CSV classification and regression. It is not yet a full replacement for a production ML platform.
+
+Known areas for improvement:
+
+- More advanced time-series modeling
+- Stronger schema contracts for production inference
+- Experiment tracking UI
+- Model registry support
+- More complete fairness analysis
+- Batch monitoring service
+- Automated test suite expansion
+- Cloud deployment templates
+
+## Contributing
+
+Contributions are welcome. You can help by:
+
+- Fixing bugs
+- Improving the ML pipeline
+- Adding tests
+- Improving documentation
+- Adding model types
+- Improving frontend UX
+- Adding deployment examples
+
+Before opening a pull request:
+
+1. Keep changes focused.
+2. Run syntax checks or tests when possible.
+3. Explain what changed and why.
+4. Include screenshots for UI changes.
+
+## Development Notes
+
+Useful local checks:
+
+```bash
+python -m compileall get_info planner tools backend
+```
+
+Run the backend:
+
+```bash
+uvicorn backend.app:app --reload
+```
+
+
+## Project Status
+
+alab-ml is an active MVP. It already supports a complete CSV-to-model workflow with saved artifacts and inference replay, and it is being developed toward a more robust open-source ML engineering assistant.
+
+
+2.# Summarization Agent
+GitHub Link: https://github.com/KALYANSAI-3114/Summarization-Agent
+
+A FastAPI app that lets you upload a document and get a concise summary on the same page.
+
+## Features
+
+- Upload PDF, DOCX, TXT, MD, CSV, or LOG files
+- Summarize documents through the backend
+- Serve the frontend from the same FastAPI app
+- Use Groq when `GROQ_API_KEY` is available, with a local fallback if it is not
+
+## Project Structure
+
+- `main.py` - FastAPI app and API routes
+- `agent.py` - upload-to-summary orchestration
+- `tools/summarizer.py` - file text extraction and summarization helpers
+- `static/index.html` - frontend markup
+- `static/style.css` - page styling
+- `static/script.js` - browser interaction and API calls
+
+## Setup
+
+1. Create and activate a virtual environment.
+2. Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Add your Groq key to a `.env` file if you want LLM-backed summaries:
+
+```env
+GROQ_API_KEY=your_key_here
+GROQ_MODEL=llama3-70b-8192
+```
+
+## Run
+
+Start the server with:
+
+```bash
+uvicorn main:app --reload
+```
+
+Then open:
+
+- `http://127.0.0.1:8000`
+
+## API
+
+- `GET /` returns the frontend
+- `GET /health` returns a basic health check
+- `POST /summarize` accepts a file upload named `file` and returns a summary JSON response
+
+## Notes
+
+- The app will use Groq if the key is available.
+- If the API key is missing or the request fails, the backend falls back to a simple extractive summary so the UI still works.
+
+
+3.
+# LegalBuddy — AI-Powered Legal Assistant
+GitHub Link : https://github.com/KALYANSAI-3114/LegalBuddy
+
+> **Your intelligent guide to Indian law.** Ask questions about Indian legal codes in plain English and get instant, sourced answers powered by RAG (Retrieval-Augmented Generation) and Ollama.
+
+[![LegalBuddy](https://img.shields.io/badge/LegalBuddy-Legal_Assistant-D4A03C?style=for-the-badge)](https://github.com)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue)
+![Status](https://img.shields.io/badge/Status-Production%20Ready-green)
+
+---
+
+## ✨ Features
+
+- **📖 Plain-English Legal Q&A** — Ask about laws, rights, and procedures in everyday language
+- **📚 Source-Backed Answers** — Every response cites the legal documents it was sourced from
+- **⚡ Fast Responses** — Get answers in 15-30 seconds (after initial model load)
+- **🏛️ Comprehensive Coverage** — Access Indian Penal Code, CRPC, Constitution, IT Act, and more
+- **🎨 Modern UI** — Navy & gold professional theme with responsive design
+- **📡 Real-Time Status** — Live health indicator for Ollama and RAG connectivity
+- **🔒 Privacy-First** — All processing happens locally - no data sent to external services
+- **⚙️ Customizable** — Easy to add new legal documents or adjust LLM parameters
+
+---
+
+## 📁 Project Structure
+
+```
+legal-rag-application/
+├── README.md                       # This file
+├── .gitignore                      # Git ignore rules
+├── requirements.txt                # Python dependencies
+├── rag_engine.py                   # RAG pipeline core
+├── test_rag.py                     # System testing script
+├── initialize_db.py                # Database initialization
+│
+├── backend/
+│   ├── main.py                     # FastAPI server
+│   ├── requirements.txt            # Backend dependencies
+│   └── .env                        # Configuration (not in repo)
+│
+├── frontend/
+│   ├── index.html                  # Main UI
+│   ├── app.js                      # Client logic
+│   └── style.css                   # Styling
+│
+├── data/
+│   └── *.pdf                       # Legal document PDFs
+│
+└── chroma_db/
+    └── (Generated on first run)    # Vector database
+```
+
+---
+
+## 🚀 Quick Start (5 Minutes)
+
+### Prerequisites
+
+- **Python 3.10+** ([download](https://www.python.org/downloads/))
+- **Ollama** installed and running ([download](https://ollama.com))
+- **phi3:mini model** pulled in Ollama
+
+### Step 1: Start Ollama Service
+
+```bash
+ollama serve
+```
+
+In another terminal, ensure the model is available:
+
+```bash
+ollama pull phi3:mini
+ollama list  # Should show phi3:mini
+```
+
+### Step 2: Clone & Setup
+
+```bash
+# Clone repository (or extract files)
+cd legal-rag-application
+
+# Create virtual environment
+python -m venv venv
+
+# Activate virtual environment
+# On Windows:
+venv\Scripts\activate
+# On macOS/Linux:
+source venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
+pip install -r backend/requirements.txt
+```
+
+### Step 3: Initialize Database (First Time Only)
+
+```bash
+# This indexes all PDFs into the vector store (~5-15 minutes)
+python initialize_db.py
+```
+
+**Expected output:**
+```
+✓ Total pages loaded: 1527
+✓ Total chunks created: 8093
+✓ Embeddings model loaded
+✓ Vector store created and persisted to Chroma DB
+
+✅ Training completed successfully!
+✅ DATABASE INITIALIZATION COMPLETE
+```
+
+### Step 4: Start Backend Server
+
+```bash
+cd backend
+uvicorn main:app --reload
+```
+
+**Expected output:**
+```
+✅ RAG Engine ready!
+INFO:     Uvicorn running on http://0.0.0.0:8000
+INFO:     Application startup complete
+```
+
+### Step 5: Open Application
+
+Open your browser and navigate to:
+
+```
+http://localhost:8000
+```
+
+---
+
+## 🧪 Testing
+
+### Verify Installation
+
+```bash
+# Test the RAG system with sample queries
+python test_rag.py
+```
+
+### Sample Questions
+
+Try these in the web interface:
+
+1. **"What is the Indian Penal Code?"**
+   - Response time: 15-30 seconds
+   - Expected: Simple, clear definition mentioning BNS 2024
+
+2. **"How to file an FIR?"**
+   - Response time: 15-30 seconds
+   - Expected: Step-by-step CRPC Section 154 procedures
+
+3. **"What are fundamental rights?"**
+   - Response time: 15-30 seconds
+   - Expected: Constitutional articles with examples
+
+4. **"What is the Right to Information?"**
+   - Response time: 15-30 seconds
+   - Expected: RTI Act basics with filing procedure
+
+---
+
+## 🔌 API Reference
+
+### Health Check
+
+```bash
+GET /health
+```
+
+**Response:**
+```json
+{
+  "status": "ok",
+  "rag_engine": "ready",
+  "ollama": "connected",
+  "model": "phi3:mini"
+}
+```
+
+### Ask Legal Question
+
+```bash
+POST /chat
+Content-Type: application/json
+
+{
+  "query": "What is the Indian Constitution?"
+}
+```
+
+**Response:**
+```json
+{
+  "answer": "The Indian Constitution is the supreme law of India, adopted in 1950. It defines the structure of the government, fundamental rights, and duties of citizens...",
+  "sources": ["constittion_pdf.pdf"]
+}
+```
+
+---
+
+## ⚙️ Configuration
+
+### Environment Variables (Optional)
+
+Create `backend/.env`:
+
+```ini
+BACKEND_HOST=0.0.0.0
+BACKEND_PORT=8000
+OLLAMA_URL=http://localhost:11434
+OLLAMA_MODEL=phi3:mini
+```
+
+### Switch LLM Models
+
+To use a different Ollama model:
+
+```bash
+# Pull a different model
+ollama pull llama3:latest
+
+# Update backend/.env
+OLLAMA_MODEL=llama3:latest
+
+# Restart backend server
+```
+
+### Add More Legal Documents
+
+1. Place PDF files in the `data/` folder
+2. Run initialization again:
+   ```bash
+   python initialize_db.py
+   ```
+3. Restart backend server
+
+---
+
+## 🎯 Performance
+
+| Metric | Value |
+|--------|-------|
+| **First response** | 45-60 seconds (model loading) |
+| **Subsequent queries** | 15-30 seconds |
+| **Retrieved chunks** | 2 (focused, fast) |
+| **Max response length** | 150 tokens (~200 words) |
+| **Database size** | 1,527 pages indexed |
+| **Total chunks** | 8,093 |
+
+---
+
+## 🔧 Troubleshooting
+
+### Issue: "Cannot connect to Ollama"
+
+**Solution:**
+```bash
+# Ensure Ollama is running
+ollama serve
+
+# Check Ollama is accessible
+curl http://localhost:11434/api/tags
+```
+
+### Issue: "No relevant information found" for all queries
+
+**Solution:**
+```bash
+# Reinitialize the database
+python initialize_db.py
+
+# Verify initialization completed successfully
+python test_rag.py
+```
+
+### Issue: Slow responses (5+ minutes)
+
+**Solution:**
+- Check CPU usage - model runs on CPU without GPU
+- Verify Ollama is responsive: `ollama list`
+- First query is always slower (model loads into memory)
+- Restart backend: `uvicorn backend.main:app --reload`
+
+### Issue: Module import errors
+
+**Solution:**
+```bash
+# Reinstall dependencies
+pip install -r requirements.txt --force-reinstall
+pip install -r backend/requirements.txt --force-reinstall
+```
+
+---
+
+## 🏗️ Technology Stack
+
+| Layer | Technology |
+|-------|-----------|
+| **Frontend** | HTML, CSS, Vanilla JavaScript |
+| **Backend** | FastAPI, Uvicorn |
+| **LLM** | Ollama (Phi3:mini) |
+| **Embeddings** | HuggingFace Sentence-Transformers |
+| **Vector DB** | ChromaDB |
+| **RAG Framework** | LangChain |
+
+---
+
+## 📚 Document Coverage
+
+- ✅ **Indian Penal Code (IPC)** - 119 pages
+- ✅ **Code of Criminal Procedure (CRPC)** - 263 pages
+- ✅ **Indian Constitution** - 402 pages
+- ✅ **Information Technology Act 2000** - 36 pages
+- ✅ **Right to Information Act** - 27 pages
+- ✅ **Companies Act** - 370 pages
+- ✅ **CPA** - 40 pages
+- ✅ **Other Acts** - 453+ pages
+
+**Total: 1,527 pages indexed into 8,093 searchable chunks**
+
+---
+
+## ⚠️ Disclaimer
+
+This tool provides **general legal information only**, not legal advice. While we strive for accuracy, legal information can be complex and varies by jurisdiction. Always consult a qualified lawyer for:
+
+- Legal advice on specific matters
+- Court proceedings
+- Important legal decisions
+- Contracts and agreements
+
+---
+
+## 📝 Development Notes
+
+### Adding New Functionality
+
+1. **New PDF documents**: Add to `data/` folder, run `initialize_db.py`
+2. **Custom system prompt**: Edit `SYSTEM_PROMPT` in `rag_engine.py`
+3. **Different LLM model**: Update `OLLAMA_MODEL` in `backend/.env`
+4. **Response length**: Adjust `num_predict` in `rag_engine.py`
+
+### Code Quality
+
+- Clean architecture with separated concerns (backend, frontend, RAG engine)
+- Comprehensive error handling
+- Production-ready configurations
+- Well-documented code with docstrings
+- Type hints throughout
+
+---
+
+## 🚀 Deployment
+
+### Local Deployment
+
+Already set up! Just run the steps in Quick Start.
+
+### Production Deployment (Gunicorn + Nginx)
+
+```bash
+# Install Gunicorn
+pip install gunicorn
+
+# Run with Gunicorn (4 workers)
+cd backend
+gunicorn main:app -w 4 -b 0.0.0.0:8000
+
+# Use Nginx as reverse proxy (configure separately)
+```
+
+### Docker Deployment
+
+Create `Dockerfile` if deploying to production containers.
+
+---
+
+## 📞 Support
+
+### Common Questions
+
+**Q: How often should I update the database?**
+A: Whenever you add new PDF documents to the `data/` folder.
+
+**Q: Can I run without internet?**
+A: Yes! Everything runs locally. Internet only needed for first dependency install.
+
+**Q: What if a query takes too long?**
+A: First query loads the model (~60s). Restart Ollama if it hangs.
+
+**Q: Can I use a different LLM?**
+A: Yes! Install any Ollama model and update `.env`
+
+---
+
+## 🙏 Acknowledgments
+
+- **LangChain** - For the RAG framework
+- **Ollama** - For local LLM inference
+- **ChromaDB** - For vector storage
+- **FastAPI** - For the backend server
+- **HuggingFace** - For embeddings models
+
+---
+
+## ✅ Verification Checklist
+
+Before considering setup complete:
+
+- [ ] Ollama service running (`ollama serve`)
+- [ ] `python initialize_db.py` completed successfully
+- [ ] Backend server starts without errors
+- [ ] Frontend loads at http://localhost:8000
+- [ ] Test query returns an answer with sources
+- [ ] `/health` endpoint shows "ok" status
+- [ ] Response time is 15-30 seconds
+- [ ] Answers are clear and conversational (not robotic)
+
+
+4.
+# ResearchMind AI - Agentic RAG Research Assistant
+GitHub Link: https://github.com/KALYANSAI-3114/ResearchMind-AI
+A powerful multi-agent AI system for automating research paper analysis, retrieval, and literature review generation.
+
+## 🎯 Project Overview
+
+ResearchMind AI is an intelligent research assistant that helps researchers and students:
+
+- 📄 Upload and parse research papers (PDF)
+- ❓ Ask questions about papers and get RAG-based answers
+- 🤖 Generate AI summaries with objectives, methods, results, and limitations
+- 🔍 Search for related papers across arXiv and Semantic Scholar
+- 📊 Compare papers and identify methodological differences
+- 🔎 Detect research gaps and future opportunities
+- 📋 Generate structured literature reviews
+
+## 🏗️ Architecture
+
+```
+┌─────────────────┐
+│   Streamlit UI  │
+└────────┬────────┘
+         │
+    ┌────▼─────┐
+    │ FastAPI  │
+    └────┬─────┘
+         │
+    ┌────▼─────────────┐
+    │  Agent System    │
+    ├─────────────────┤
+    │ • Summary Agent │
+    │ • Compare Agent │
+    │ • Gap Agent     │
+    └────┬─────────────┘
+         │
+    ┌────▼──────────────┐
+    │  RAG Components   │
+    ├──────────────────┤
+    │ • PDF Parser     │
+    │ • Embeddings     │
+    │ • Vector DB      │
+    │ • Retriever      │
+    └────┬──────────────┘
+         │
+    ┌────▼──────────────┐
+    │  External APIs   │
+    ├──────────────────┤
+    │ • arXiv          │
+    │ • Semantic Scholar│
+    └──────────────────┘
+```
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- Python 3.9+
+- pip
+- Virtual environment (recommended)
+
+### Installation
+
+1. **Clone and navigate to project:**
+```bash
+cd rag-pipeline
+```
+
+2. **Create virtual environment:**
+```bash
+python -m venv venv
+source venv/Scripts/activate  # Windows
+source venv/bin/activate      # Linux/Mac
+```
+
+3. **Install dependencies:**
+```bash
+cd backend
+pip install -r requirements.txt
+cd ..
+```
+
+4. **Configure environment:**
+```bash
+cp backend/.env.example backend/.env
+# Edit backend/.env with your settings
+```
+
+### Running the Application
+
+**Terminal 1 - Start Backend:**
+```bash
+cd backend
+python -m uvicorn app.main:app --reload --port 8000
+```
+
+**Terminal 2 - Start Frontend:**
+```bash
+cd frontend
+streamlit run streamlit_app.py
+```
+
+The application will be available at:
+- 🌐 Frontend: http://localhost:8501
+- 🔧 API: http://localhost:8000
+- 📚 API Docs: http://localhost:8000/docs
+
+## 📋 Features
+
+### ✅ MVP Features (Phase 1)
+
+- [x] PDF Upload & Parsing
+- [x] Q&A on Uploaded Papers (RAG-based)
+- [x] Paper Summarization
+- [x] Related Paper Retrieval
+- [x] Paper Comparison
+- [x] Vector Database Integration
+- [x] API Endpoints
+- [x] Web Interface
+
+### 🔄 Phase 2 Features (Coming Soon)
+
+- [ ] LangGraph Multi-Agent Orchestration
+- [ ] Literature Review Generation
+- [ ] Research Gap Detection
+- [ ] Enhanced Keyword Extraction
+- [ ] Paper Relationship Visualization
+
+### 🎁 Future Features (Phase 3+)
+
+- [ ] Citation Export (APA/MLA/IEEE)
+- [ ] Voice-based Query
+- [ ] Research Trend Detection
+- [ ] Batch Processing
+- [ ] Authentication & User History
+- [ ] Docker Deployment
+
+## 📂 Project Structure
+
+```
+researchmind-ai/
+├── backend/
+│   ├── app/
+│   │   ├── agents/
+│   │   │   ├── summary_agent.py
+│   │   │   ├── comparison_agent.py
+│   │   │   └── gap_agent.py (coming soon)
+│   │   ├── api/
+│   │   ├── rag/
+│   │   │   └── vectordb.py
+│   │   ├── services/
+│   │   │   └── retriever.py
+│   │   ├── utils/
+│   │   │   ├── pdf_parser.py
+│   │   │   └── embeddings.py
+│   │   └── main.py
+│   ├── requirements.txt
+│   └── .env
+├── frontend/
+│   └── streamlit_app.py
+├── data/
+│   ├── uploaded_papers/
+│   ├── temp_embeddings/
+│   └── chroma_db/
+└── README.md
+```
+
+## 🔌 API Endpoints
+
+### Core Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/` | Home endpoint |
+| POST | `/upload-paper` | Upload and process PDF |
+| POST | `/ask-question` | Ask a question about uploaded paper (RAG) |
+| POST | `/summarize` | Generate paper summary |
+| POST | `/search-related` | Search for related papers |
+| POST | `/extract-keywords` | Extract keywords from text |
+| POST | `/compare-papers` | Compare multiple papers |
+| GET | `/health` | Health check |
+
+### Example Usage
+
+**Upload Paper:**
+```bash
+curl -F "file=@paper.pdf" http://localhost:8000/upload-paper
+```
+
+**Ask Question About Paper:**
+```bash
+curl -X POST "http://localhost:8000/ask-question?doc_id=YOUR_DOC_ID&question=What+is+the+main+contribution?"
+```
+
+**Search Papers:**
+```bash
+curl -X POST "http://localhost:8000/search-related?query=machine+learning&max_results=5"
+```
+
+**Generate Summary:**
+```bash
+curl -X POST "http://localhost:8000/summarize?doc_id=YOUR_DOC_ID"
+```
+
+## 🛠️ Tech Stack
+
+### Frontend
+- **Streamlit** - Web UI framework
+- **Requests** - HTTP client
+
+### Backend
+- **FastAPI** - Web framework
+- **Uvicorn** - ASGI server
+- **Python-dotenv** - Environment management
+
+### RAG Components
+- **LlamaIndex / LangChain** - Orchestration
+- **Sentence Transformers** - Embeddings (BAAI/bge-small-en)
+- **ChromaDB** - Vector database
+
+### PDF & Text Processing
+- **PyMuPDF** - PDF parsing
+- **pdfplumber** - Alternative PDF extraction
+
+### External APIs
+- **arXiv API** - Research paper search
+- **Semantic Scholar API** - Academic paper search
+
+### LLMs 
+- **Ollama** - Local LLM inference
+
+## 🔐 Environment Variables
+
+```env
+# OpenAI API (optional)
+OPENAI_API_KEY=sk-...
+
+# API Configuration
+API_BASE_URL=http://localhost:8000
+
+# Vector Database
+CHROMA_DB_PATH=data/chroma_db
+
+# Embedding Model
+EMBEDDING_MODEL=BAAI/bge-small-en
+```
+
+## 📖 Usage Examples
+
+### Example 1: Upload and Summarize
+
+```python
+import requests
+
+# Upload paper
+with open("paper.pdf", "rb") as f:
+    response = requests.post(
+        "http://localhost:8000/upload-paper",
+        files={"file": f}
+    )
+    doc_id = response.json()["doc_id"]
+
+# Summarize
+response = requests.post(
+    f"http://localhost:8000/summarize?doc_id={doc_id}"
+)
+summary = response.json()["summary"]
+print(summary)
+```
+
+### Example 2: Search and Compare
+
+```python
+# Search for papers
+search_response = requests.post(
+    "http://localhost:8000/search-related?query=machine+learning"
+)
+papers = search_response.json()
+
+# Compare
+compare_response = requests.post(
+    "http://localhost:8000/compare-papers?query=machine+learning"
+)
+comparison = compare_response.json()
+```
+
+## 🧪 Testing
+
+```bash
+# Test API endpoints
+pytest backend/tests/
+
+# Test individual modules
+python -m pytest backend/tests/test_pdf_parser.py
+python -m pytest backend/tests/test_embeddings.py
+```
+
+## 📊 Performance
+
+- PDF Parsing: < 2 seconds
+- Embedding Generation: < 1 second (small model)
+- API Retrieval: < 5 seconds (network dependent)
+- Summary Generation: < 10 seconds (with extraction heuristics)
+
+## 🐳 Docker Deployment
+
+```bash
+# Build images
+docker build -t researchmind-backend backend/
+docker build -t researchmind-frontend frontend/
+
+# Run with docker-compose
+docker-compose up
+```
+
+## 🔄 Development Workflow
+
+1. Create a feature branch: `git checkout -b feature/your-feature`
+2. Make changes and test: `pytest`
+3. Commit with clear messages
+4. Push and create a Pull Request
+
+## 📝 Contributing
+
+Contributions are welcome! Please:
+
+1. Fork the repository
+2. Create a feature branch
+3. Add tests for new functionality
+4. Submit a pull request
+
+## 📚 Learning Resources
+
+- [LangGraph Documentation](https://github.com/langchain-ai/langgraph)
+- [FastAPI Tutorial](https://fastapi.tiangolo.com/)
+- [Streamlit Documentation](https://docs.streamlit.io/)
+- [ChromaDB Guide](https://docs.trychroma.com/)
+- [Sentence Transformers](https://www.sbert.net/)
+- [arXiv API](https://info.arxiv.org/help/api/index.html)
+- [Semantic Scholar API](https://www.semanticscholar.org/product/api)
+
+## 🐛 Troubleshooting
+
+### "Connection refused" error
+- Ensure backend is running on port 8000
+- Check firewall settings
+
+### PDF parsing errors
+- Verify PDF is not corrupted
+- Try alternative extraction with pdfplumber
+
+### Slow embeddings
+- This is normal for first run (downloads model)
+- Use a smaller model: `sentence-transformers/all-MiniLM-L6-v2`
+
+### API rate limits
+- arXiv and Semantic Scholar have rate limits
+- Add delays between requests
+
+
+## 👥 Author
+
+**KALYAN SAI ATCHI** - AI Engineer
+
+## 🙏 Acknowledgments
+
+- Ollama
+- arXiv for paper access
+- Semantic Scholar for academic search
+- HuggingFace for embeddings
+- Langchain & LlamaIndex communities
+
+
+---
+
+**Happy Researching! 🚀📚**
+
+Built with ❤️ for researchers and developers
+
+
+Internship Experience :
+Currently I am working as an Associate Data Scientist Trainee at GeakMinds Company
+AI Engineer Intern– CELTM
+Mar 2026– May 2026
+• Designed a 7-stage RAG evaluation pipeline using GPT-4o, LangChain, ChromaDB, and FastAPI to automate
+interview Q&A assessment across six rubric categories.
+• Built a hidden-skill inference pipeline using LangChain and GPT-4o, backed by a FAISS knowledge base built from
+three domain datasets, supporting assessments across 10+ job roles.
+AI Engineer Intern– KodeMelon Technologies
+Aug 2025– Dec 2025
+• Built a proof-of-concept image analytics platform using computer vision embeddings and FAISS vector search,
+improving retrieval accuracy by roughly 90% over keyword-based search.
+• Developed an LLM-powered chatbot using BERT embeddings and the Sarvam AI API on an asynchronous Flask
+backend, cutting response latency by approximately 45% through embedding caching and query batching.
+Projects
+
+Technical Skills
+Languages: Python, SQL, JavaScript
+AI: LLMs, RAG, Agentic AI, LangChain, LangGraph, MCP, Ollama, RAGAS, Semantic Search, Tool Calling
+ML: Scikit-learn, XGBoost, Pandas, NumPy, imbalanced-learn, Feature Engineering, Model Evaluation
+Backend: FastAPI, Flask, REST APIs, Async Programming
+Vector DB: ChromaDB, FAISS
+Tools: Docker, Git, GitHub, VS Code
+Certifications & Achievements
+• TechVerse “Web of Innovation” Hackathon: Ranked Top 50 overall for AI/ML track solution
+• Google AI Essentials– Google (Coursera)
+• Introduction to Generative AI– Google Cloud
+• LeetCode: Solved 250+ problems in Data Structures & Algorithms (Python)
+Education
+B.Tech in Computer Science and Engineering
+Vasireddy Venkatadri International Technological University (VVITU)
+Oct 2022– May 2026
+CGPA : 8.33
+Intermediate - MPC
+Bhashyam Junior College
+Mar 2020- May 2022
+CGPA : 9.1
+10th Class - SSC
+Bhashyam High School
+Apr 2019 - Mar 2020
+CGPA : 10
+

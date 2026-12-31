@@ -1,0 +1,301 @@
+//k
+//1.class object method and enclaption
+class parent{
+    private String name="Subba";
+    public void p(){
+        System.out.println(name);
+    }
+    
+    public void name(String name){
+        name=name;
+        System.out.println("name: "+name);
+    }
+}
+class child extends parent{
+    public void data(){
+        // p();//if the method is private not access
+        p();//if it is public not needed easy to access
+    }
+}
+
+class main{
+    public static void main(String[]args){
+        parent obj=new parent();
+        obj.name("Narasimha");
+        obj.p();
+
+        child obj1=new child();
+        obj1.data();
+
+    }
+}
+
+
+
+
+
+
+//k
+//2.single inheritance
+class parent{
+    public void p(){
+        System.out.println("parent");
+    }
+}
+class child1 extends parent{
+    public void c1(){
+        System.out.println("child1");
+    }
+}
+class child2{
+    public void c2(){
+        System.out.println("child2");
+    }
+}
+class main{
+    public static void main(String[]args){
+child1 obj=new child1();
+obj.c1();
+obj.p();
+    }
+}
+
+
+
+
+
+
+
+//3.multilevel inheritance
+//k
+class parent{
+    public void p(){
+        System.out.println("parent");
+    }
+}
+class child1 extends parent{
+    public void c1(){
+        System.out.println("child1");
+    }
+}
+class child2 extends child1{
+    public void c2(){
+        System.out.println("child2");
+    }
+}
+class main{
+    public static void main(String[]args){
+child2 obj=new child2();
+obj.c1();
+obj.c2();
+obj.p();
+    }
+}
+
+
+
+
+
+//4.herarichal inheritance
+//k
+class parent{
+    public void p(){
+        System.out.println("parent");
+    }
+}
+class child1 extends parent{
+    public void c1(){
+        System.out.println("child1");
+    }
+}
+class child2 extends parent{
+    public void c2(){
+        System.out.println("child2");
+    }
+}
+class main{
+    public static void main(String[]args){
+child2 obj=new child2();
+child1 obj1=new child1();
+obj.c2();
+obj.p();
+
+obj1.p();
+obj1.c1();
+    }
+}
+
+
+
+
+//k
+//5.method overloading 
+class calculator{
+    public void add(int a,int b){
+        System.out.println("Sum: "+(a+b));
+        
+    }
+     public void add(int a,int b,int c){
+        System.out.println("Sum: "+(a+b+c));
+        
+    }
+}
+class main{
+    public static void main(String[]args){
+        calculator obj=new calculator();
+        obj.add(10,20);
+        obj.add(10,20,30);
+       
+
+    }
+}
+
+
+
+
+
+//k
+//6.method overriding
+class parent{
+    public void display(){
+        System.out.println("old data");
+        
+    }
+}
+class child extends parent{
+     public void display(){
+        System.out.println("new data overriding");
+        
+    }
+}
+class main{
+    public static void main(String[]args){
+        child obj=new child();
+        obj.display();
+       
+
+    }
+}
+
+
+
+
+//7.runtime polymorphsim
+//k
+class parent{
+    public void display(){
+        System.out.println("old data");
+        
+    }
+}
+class child extends parent{
+     public void display(){
+        System.out.println("new data polymorphrism");
+        
+    }
+}
+class main{
+    public static void main(String[]args){
+        parent obj=new child();
+        obj.display();
+       
+
+    }
+}
+
+
+
+
+//8.abstract class and abstract method
+//k
+abstract class parent{
+    abstract void display();
+        
+}
+class child extends parent{
+     public void display(){
+        System.out.println("new data polymorphrism");
+        
+    }
+}
+class main{
+    public static void main(String[]args){
+        child obj=new child();
+        obj.display();
+       
+
+    }
+}
+
+
+
+
+//9.encaplation
+//k
+ class parent{
+    private String name="Narasimha";
+ public void display1(){
+    name=name;
+ }
+ public void display2(){
+    System.out.println(name);
+ }
+        
+}
+class main{
+    public static void main(String[]args){
+        parent obj=new parent();
+        obj.display1();
+        obj.display2();
+       
+
+    }
+}
+
+
+
+
+//10.all abstract,inheritance,encapulation,polymorphism
+//k    
+abstract class parent{
+    abstract void display();
+}
+class child extends parent{
+    public void display(){
+        System.out.println("inheritance,abstract");
+    }
+}
+
+
+
+
+
+class head{
+    private String name;
+    public void lol(String n){
+        name=n;
+        System.out.println("new data");
+    }
+    public void data(){
+        System.out.println(name);
+    }
+}
+class tail extends head{
+    public void lol(){
+        System.out.println("polymorphism");
+    }
+}
+class main{
+    public static void main(String[]args){
+        child c1=new child();
+        c1.display();
+
+        head obj=new tail();
+        obj.lol("Narasimha");
+
+        head l=new head();
+        l.data();
+       
+
+    }
+}

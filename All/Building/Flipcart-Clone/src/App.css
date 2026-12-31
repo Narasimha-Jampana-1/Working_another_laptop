@@ -1,0 +1,409 @@
+/* ======================================
+   0. GLOBAL APPLICATION STYLING
+====================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+    color: #212121;
+}
+
+#root {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* ======================================
+   1. NAVBAR COMPONENT STYLING
+====================================== */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 12px 24px;
+    background-color: white;
+}
+
+.navbar img {
+    width: 120px;
+    height: auto;
+}
+
+
+/* ======================================
+   2. SEARCHBAR COMPONENT STYLING
+====================================== */
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    margin-left: 24px;
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #f0f5ff;
+    border: none;
+    border-radius: 6px 0 0 6px;
+}
+
+.search-bar button {
+    padding: 12px 20px;
+    background-color: #2874f0;
+    color: white;
+    border: none;
+    border-radius: 0 6px 6px 0;
+}
+
+.search-bar button:hover {
+    background-color: #1b5fc7;
+}
+
+
+/* ======================================
+   3. ACCOUNT BUTTON STYLING
+====================================== */
+
+.account-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    margin-left: 20px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.account-btn:hover {
+    background-color: #2874f0;
+    color: white;
+}
+
+
+/* ======================================
+   4. CART BUTTON STYLING
+====================================== */
+
+.cart-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.cart-btn:hover {
+    background-color: #f0f5ff;
+}
+
+
+/* ======================================
+   5. CATEGORIES COMPONENT STYLING
+====================================== */
+
+.categories {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 24px;
+    background-color: white;
+    overflow-x: auto;
+}
+
+.category-btn {
+    padding: 10px 18px;
+    background-color: #f0f5ff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    white-space: nowrap;
+    text-transform: capitalize;
+}
+
+.category-btn:hover {
+    background-color: #2874f0;
+    color: white;
+}
+
+
+/* ======================================
+   6. BANNER COMPONENT STYLING
+====================================== */
+
+.banner {
+    background: linear-gradient(120deg, #2874f0, #003399);
+    color: white;
+    padding: 40px 20px;
+    margin: 16px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.banner h1 {
+    font-size: 36px;
+    color: white;
+}
+
+.banner h2 {
+    color: #ffe500;
+    font-size: 28px;
+}
+
+.banner p {
+    color: white;
+}
+
+.banner button {
+    background-color: #ffe500;
+    color: black;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.banner button:hover {
+    background-color: #ffcc00;
+}
+
+
+/* ======================================
+   7. PRODUCTCARD COMPONENT STYLING
+====================================== */
+
+.product-card {
+    width: 100%;
+    min-width: 0;
+    padding: 16px;
+    margin: 0;
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Product Image */
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* Product Name */
+
+.product-card h3 {
+    font-size: 16px;
+    color: #212121;
+}
+
+/* Product Information */
+
+.product-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Product Card Hover Effect */
+
+.product-card:hover {
+    box-shadow: 0 4px 12px #00000015;
+}
+
+
+/* ======================================
+   8. PRODUCTLIST COMPONENT STYLING
+====================================== */
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+    width: 100%;
+    padding: 16px;
+    background-color: #f1f3f6;
+}
+
+
+/* ======================================
+   9. FOOTER COMPONENT STYLING
+====================================== */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    background-color: #172337;
+    color: white;
+    padding: 40px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 150px;
+}
+
+.footer-section h3 {
+    color: #a0aec0;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+
+/* ======================================
+   10. FUTURE: FILTER COMPONENT STYLING
+====================================== */
+
+/* Paste Filter component CSS here */
+
+
+/* ======================================
+   11. FUTURE: PRODUCTDETAILS STYLING
+====================================== */
+
+/* Paste ProductDetails component CSS here */
+
+
+/* ======================================
+   12. FUTURE: REVIEWS COMPONENT STYLING
+====================================== */
+
+/* Paste Reviews component CSS here */
+
+
+/* ======================================
+   13. FUTURE: SHOPPING CART PAGE STYLING
+====================================== */
+
+/* Paste Cart page CSS here */
+
+
+/* ======================================
+   14. FUTURE: ACCOUNT PAGE STYLING
+====================================== */
+
+/* Paste Account page CSS here */
+
+
+/* ======================================
+   15. FUTURE: CHECKOUT PAGE STYLING
+====================================== */
+
+/* Paste Checkout page CSS here */
+
+
+/* ======================================
+   16. FUTURE: LOGIN PAGE STYLING
+====================================== */
+
+/* Paste Login page CSS here */
+
+
+/* ======================================
+   17. FUTURE: LOADING AND ERROR STYLING
+====================================== */
+
+/* Paste Loading and Error CSS here */
+
+
+/* ======================================
+   18. FUTURE: EMPTY STATE STYLING
+====================================== */
+
+/* Paste No Products Found and Empty Cart CSS here */
+
+
+/* ======================================
+   19. RESPONSIVE DESIGN
+====================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .search-bar {
+        order: 1;
+        flex: 1 1 100%;
+        margin-left: 0;
+    }
+
+    .account-btn {
+        margin-left: auto;
+    }
+
+    .categories {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .banner h1 {
+        font-size: 26px;
+    }
+
+    .banner h2 {
+        font-size: 22px;
+    }
+
+    .product-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .product-card {
+        padding: 10px;
+    }
+
+    .product-card img {
+        height: 140px;
+    }
+
+    .footer {
+        padding: 24px;
+    }
+}
+
+
+/* ======================================
+   20. FUTURE: ANIMATIONS AND OPTIMIZATION
+====================================== */
+
+/* Paste final animation and transition CSS here */

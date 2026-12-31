@@ -1,0 +1,90 @@
+/* ==========================================
+   1. NOTIFICATIONS LAYOUT
+========================================== */
+
+/* 1.1 Main stack */
+.notifications-page {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 680px;
+}
+
+.notif-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.notif-filters {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+
+.notif-group-card {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.notif-group-card h2 {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+}
+
+.notif-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.notif-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+}
+
+.notif-row.unread {
+    background-color: var(--hover);
+}
+
+.notif-click-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    text-align: left;
+}
+
+.notif-click-area img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.notif-text {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.88rem;
+}
+
+.notif-text small {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.notif-delete-btn {
+    padding: 6px;
+    color: var(--text-secondary);
+}
+
+.notif-delete-btn:hover {
+    color: var(--error);
+}

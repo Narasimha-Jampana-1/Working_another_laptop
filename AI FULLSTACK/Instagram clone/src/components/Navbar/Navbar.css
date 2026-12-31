@@ -1,0 +1,65 @@
+/* ==========================================
+   1. MOBILE TOP NAVBAR
+========================================== */
+
+/* 1.1 Hidden on desktop */
+.mobile-navbar {
+    display: none;
+}
+
+/* 1.2 Visible on mobile screens */
+@media (max-width: 767px) {
+    .mobile-navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: var(--mobile-nav-height);
+        background-color: var(--nav-bg);
+        border-bottom: 1px solid var(--border);
+        padding: 0 14px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        z-index: 900;
+    }
+
+    .mobile-brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--font-display);
+        font-weight: 800;
+        font-size: 1.05rem;
+    }
+
+    .mobile-brand img {
+        width: 26px;
+        height: 26px;
+        border-radius: 6px;
+    }
+
+    .mobile-nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .mobile-icon-btn {
+        position: relative;
+        padding: 6px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .mobile-dot {
+        position: absolute;
+        top: 4px;
+        right: 4px;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background-color: var(--primary);
+    }
+}

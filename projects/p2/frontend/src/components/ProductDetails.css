@@ -1,0 +1,219 @@
+/* ==========================================
+   1. MAIN PAGE
+========================================== */
+
+.pd-page {
+    min-height: 100vh;
+    background: #F1F5F9;
+    color: #1E293B;
+}
+
+
+/* ==========================================
+   2. NAVIGATION BAR
+========================================== */
+
+/* 2.1 Navigation container */
+.pd-navbar {
+    background: #2563EB;
+    color: #FFFFFF;
+    padding: 18px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* 2.2 Back button */
+.pd-navbar button {
+    background: #FBBF24;
+    color: #1E293B;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   3. PRODUCT CONTAINER
+========================================== */
+
+.pd-container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 25px;
+}
+
+.pd-product {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+
+/* ==========================================
+   4. IMAGE GALLERY
+========================================== */
+
+/* 4.1 Main product image */
+.pd-main-image {
+    height: 380px;
+    background: #F1F5F9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.pd-main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* 4.2 Thumbnail container */
+.pd-thumbnails {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* 4.3 Individual thumbnail */
+.pd-thumbnail {
+    width: 75px;
+    height: 75px;
+    background: #FFFFFF;
+    border: 2px solid #CBD5E1;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.pd-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* 4.4 Selected thumbnail */
+.pd-thumbnail.pd-active {
+    border-color: #2563EB;
+}
+
+
+/* ==========================================
+   5. PRODUCT INFORMATION
+========================================== */
+
+.pd-category {
+    color: #2563EB;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.pd-information h1 {
+    font-size: 30px;
+}
+
+.pd-rating {
+    background: #15803D;
+    color: #FFFFFF;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+
+.pd-price {
+    font-size: 32px;
+}
+
+.pd-description {
+    color: #64748B;
+    line-height: 1.8;
+}
+
+.pd-stock {
+    color: #15803D;
+    font-weight: 600;
+}
+
+.pd-no-stock {
+    color: #DC2626;
+}
+
+
+/* ==========================================
+   6. ADD TO CART
+========================================== */
+
+.pd-add-cart {
+    width: 100%;
+    padding: 14px;
+    background: #FBBF24;
+    color: #1E293B;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.pd-add-cart:hover:not(:disabled) {
+    background: #F59E0B;
+}
+
+.pd-add-cart:disabled {
+    background: #CBD5E1;
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   7. INFORMATION AND REVIEWS
+========================================== */
+
+.pd-section {
+    background: #FFFFFF;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.pd-review {
+    background: #F1F5F9;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-left: 4px solid #FBBF24;
+    border-radius: 6px;
+}
+
+.pd-review h3 {
+    margin-top: 0;
+}
+
+
+/* ==========================================
+   8. RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 768px) {
+
+    .pd-product {
+        grid-template-columns: 1fr;
+    }
+
+    .pd-main-image {
+        height: 280px;
+    }
+
+    .pd-information h1 {
+        font-size: 24px;
+    }
+
+    .pd-navbar {
+        flex-wrap: wrap;
+    }
+}

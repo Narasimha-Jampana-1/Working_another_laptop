@@ -1,0 +1,245 @@
+/* ==========================================
+   1. COMPACT PRODUCT GRID
+========================================== */
+
+/* 1.1 Responsive product grid */
+.ud-compact-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fill, minmax(200px, 1fr));
+    gap: 18px;
+    padding: 15px 0;
+}
+
+
+/* ==========================================
+   2. PRODUCT CARD
+========================================== */
+
+/* 2.1 Individual card */
+.ud-compact-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: 0.2s;
+}
+
+/* 2.2 Card hover effect */
+.ud-compact-card:hover {
+    border-color: #2563EB;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ==========================================
+   3. PRODUCT IMAGE
+========================================== */
+
+/* 3.1 Image container */
+.ud-compact-image {
+    width: 100%;
+    height: 190px;
+    padding: 12px;
+    background-color: #F8FAFC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 3.2 Product image */
+.ud-compact-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* ==========================================
+   4. PRODUCT INFORMATION
+========================================== */
+
+/* 4.1 Information container */
+.ud-compact-info {
+    padding: 12px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* 4.2 Product category */
+.ud-compact-category {
+    color: #64748B;
+    text-transform: capitalize;
+    font-size: 12px;
+    margin: 0 0 6px;
+}
+
+/* 4.3 Product name — maximum two lines */
+.ud-compact-info h3 {
+    color: #1E293B;
+    font-size: 15px;
+    line-height: 20px;
+    height: 40px;
+    margin: 0 0 8px;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+
+/* ==========================================
+   5. RATING AND REVIEWS
+========================================== */
+
+/* 5.1 Rating container */
+.ud-compact-rating-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 25px;
+}
+
+/* 5.2 Rating badge */
+.ud-compact-rating {
+    background-color: #15803D;
+    color: #FFFFFF;
+    padding: 4px 7px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* 5.3 Review count */
+.ud-compact-reviews {
+    color: #64748B;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   6. PRODUCT PRICE
+========================================== */
+
+/* 6.1 Product price */
+.ud-compact-price {
+    font-size: 21px;
+    color: #1E293B;
+    margin: 10px 0;
+}
+
+
+/* ==========================================
+   7. STOCK AND CART STATUS
+========================================== */
+
+/* 7.1 Available stock */
+.ud-compact-stock {
+    color: #15803D;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* 7.2 Unavailable stock */
+.ud-compact-no-stock {
+    color: #DC2626;
+    font-size: 13px;
+}
+
+/* 7.3 Cart quantity */
+.ud-compact-cart-count {
+    color: #2563EB;
+    font-size: 12px;
+    min-height: 18px;
+    margin: 5px 0;
+}
+
+
+/* ==========================================
+   8. ADD TO CART BUTTON
+========================================== */
+
+/* 8.1 Main button */
+.ud-compact-add {
+    width: 100%;
+    background-color: #FBBF24;
+    color: #1E293B;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: auto;
+    cursor: pointer;
+}
+
+/* 8.2 Button hover */
+.ud-compact-add:hover:not(:disabled) {
+    background-color: #F59E0B;
+}
+
+/* 8.3 Disabled button */
+.ud-compact-add:disabled {
+    background-color: #CBD5E1;
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   9. RESPONSIVE DESIGN
+========================================== */
+
+/* 9.1 Mobile screens */
+@media (max-width: 600px) {
+
+    .ud-compact-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .ud-compact-image {
+        height: 140px;
+    }
+
+    .ud-compact-info {
+        padding: 10px;
+    }
+
+    .ud-compact-info h3 {
+        font-size: 13px;
+    }
+
+    .ud-compact-price {
+        font-size: 17px;
+    }
+}
+
+/* ==========================================
+   NEW: PRODUCT DETAILS BUTTON
+========================================== */
+
+/* 1.1 View Details button styling */
+.ud-view-details {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #2563EB;
+    background-color: #FFFFFF;
+    color: #2563EB;
+    border-radius: 6px;
+    margin-top: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* 1.2 Button hover effect */
+.ud-view-details:hover {
+    background-color: #2563EB;
+    color: #FFFFFF;
+}

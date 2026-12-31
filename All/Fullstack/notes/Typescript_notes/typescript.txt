@@ -1,0 +1,244 @@
+# TYPESCRIPT – BEGINNER NOTES
+
+## 1. What is TypeScript?
+
+- TypeScript is a programming language.
+- It is a superset of JavaScript.
+- It supports data types like string, number and boolean.
+- It helps us find errors while writing code.
+- TypeScript code can be converted into JavaScript.
+
+**Example:**
+```typescript
+let name: string = "Narasimha";
+let age: number = 21;
+```
+
+## 2. Requirements for TypeScript
+
+We need three things:
+
+1. Node.js – To run JavaScript.
+2. VS Code – To write programs.
+3. TypeScript – To write and compile TypeScript programs.
+
+## 3. Installation Step by Step
+
+### Step 1: Install Node.js
+
+1. Open https://nodejs.org
+2. Download the LTS version.
+3. Open the downloaded file.
+4. Click Next.
+5. Accept the agreement.
+6. Complete installation.
+
+### Step 2: Check Node.js installation
+
+Open VS Code Terminal.
+
+Command:
+```powershell
+node -v
+```
+
+Example output:
+```text
+v24.14.1
+```
+
+Check npm:
+```powershell
+npm -v
+```
+
+### Step 3: Install TypeScript
+
+Command:
+```powershell
+npm install -g typescript
+```
+
+Explanation:
+- npm = Node Package Manager.
+- install = Install a package.
+- -g = Install globally.
+- typescript = Package name.
+
+### Step 4: Check TypeScript installation
+
+```powershell
+tsc -v
+```
+
+Example output:
+```text
+Version 7.0.2
+```
+
+### Step 5: Install tsx
+
+```powershell
+npm install -g tsx
+```
+
+Why tsx?
+
+It allows us to directly execute TypeScript files using one command.
+
+## 4. Create First TypeScript Program
+
+1. Open VS Code.
+2. Create a folder named Fullstack.
+3. Inside it, create a folder named Typescript.
+4. Create a file named `ts1.ts`.
+
+Important: TypeScript files must have the `.ts` extension.
+
+### Program 1
+
+```typescript
+let n: string = "k";
+
+console.log(n);
+console.log("Learning TypeScript");
+```
+
+### Output
+
+```text
+k
+Learning TypeScript
+```
+
+## 5. How to Run TypeScript Programs
+
+Open Terminal in the folder containing your file.
+
+### Method 1: Using TypeScript Compiler
+
+First compile:
+
+```powershell
+tsc ts1.ts
+```
+
+This creates a JavaScript file named `ts1.js`.
+
+Then execute:
+
+```powershell
+node ts1.js
+```
+
+### Method 2: Direct execution using tsx
+
+```powershell
+tsx ts1.ts
+```
+
+This is the single command method we successfully tested.
+
+Output:
+
+```text
+k
+Learning TypeScript
+```
+
+## 6. Important Commands Revision
+
+| Command | Purpose |
+|---|---|
+| `node -v` | Check Node.js version |
+| `npm -v` | Check npm version |
+| `tsc -v` | Check TypeScript version |
+| `npm install -g typescript` | Install TypeScript |
+| `npm install -g tsx` | Install tsx |
+| `tsc ts1.ts` | Compile TypeScript |
+| `node ts1.js` | Run JavaScript |
+| `tsx ts1.ts` | Directly run TypeScript |
+
+## 7. Errors We Faced and Solutions
+
+### Error 1: Wrong command
+
+Wrong:
+```powershell
+tsc node ts1
+```
+
+Correct:
+```powershell
+tsc ts1.ts
+```
+
+Reason: `tsc` treats `node` and `ts1` as file names.
+
+### Error 2: Wrong file extension
+
+Wrong:
+```powershell
+tsc ts1.tx
+```
+
+Correct:
+```powershell
+tsc ts1.ts
+```
+
+Reason: `.tx` is not the correct TypeScript extension.
+
+### Error 3: ts-node execution error
+
+Command:
+```powershell
+ts-node ts1.ts
+```
+
+We received a `TypeError` related to `ts.sys.fileExists`.
+
+Our versions were:
+- Node.js: v24.14.1
+- TypeScript: 7.0.2
+- ts-node: v10.9.2
+
+We installed tsx instead.
+
+```powershell
+npm install -g tsx
+```
+
+Then:
+```powershell
+tsx ts1.ts
+```
+
+It worked successfully!
+
+## 8. Important Differences
+
+| Name | Meaning |
+|---|---|
+| `.ts` | TypeScript file |
+| `.js` | JavaScript file |
+| `tsc` | TypeScript compiler |
+| `node` | JavaScript runtime |
+| `npm` | Package manager |
+| `tsx` | Direct TypeScript execution tool |
+
+## 9. Quick Revision
+
+1. TypeScript is a superset of JavaScript.
+2. TypeScript files use `.ts` extension.
+3. Node.js is needed to run JavaScript.
+4. npm is used to install packages.
+5. tsc compiles TypeScript into JavaScript.
+6. tsx directly executes TypeScript files.
+7. Our successful single command is:
+
+```powershell
+tsx ts1.ts
+```
+
+**Our current learning status:** JavaScript completed → TypeScript installation completed → First TypeScript program executed successfully.

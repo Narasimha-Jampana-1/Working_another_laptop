@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interview Studio AI</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">IS</div><span>Interview Studio AI</span></div>
+      <div class="top-actions"><span class="progress-pill" id="progressLabel">Setup · 0%</span></div>
+    </header>
+    <main class="main">
+      <aside class="steps" aria-label="Interview setup progress">
+        <div class="step active" data-step="1"><span class="step-dot">1</span><span>Welcome</span></div>
+        <div class="step" data-step="2"><span class="step-dot">2</span><span>Resume</span></div>
+        <div class="step" data-step="3"><span class="step-dot">3</span><span>Review</span></div>
+        <div class="step" data-step="4"><span class="step-dot">4</span><span>Choose mode</span></div>
+        <div class="step" data-step="5"><span class="step-dot">5</span><span>Interview</span></div>
+        <div class="step" data-step="6"><span class="step-dot">6</span><span>Report</span></div>
+      </aside>
+
+      <section class="content">
+        <section class="screen active" id="screen1">
+          <div class="eyebrow">Mock interview workspace</div>
+          <h1>Practice the conversation that gets you ready.</h1>
+          <p class="lead">Build confidence with a personalized, grounded interview based on your resume and target role.</p>
+          <div class="notice" style="margin-bottom:22px">This is practice feedback—not a hiring prediction or employment assessment.</div>
+          <div class="field"><label for="name">Your name</label><input id="name" maxlength="80" placeholder="Narasimha Jampana" autocomplete="name"></div>
+          <div class="field"><label for="role">Target role</label><input id="role" maxlength="120" placeholder="Python Full Stack Developer"></div>
+          <div class="actions"><button class="btn btn-primary" id="createBtn">Continue</button></div>
+          <div id="welcomeError"></div>
+        </section>
+
+        <section class="screen" id="screen2">
+          <div class="eyebrow">Resume</div>
+          <h2>Upload your resume</h2>
+          <p class="lead">Use a text-based PDF up to 5 MB and 10 pages. Contact details are minimized before AI processing.</p>
+          <label class="upload" id="dropZone">
+            <input type="file" id="resumeFile" accept="application/pdf,.pdf" hidden>
+            <div><div class="upload-icon">PDF</div><strong id="uploadTitle">Choose a PDF</strong><p id="uploadText" style="color:var(--muted)">or drag and drop it here</p></div>
+          </label>
+          <div id="resumeError"></div>
+          <div class="actions"><button class="link" id="backWelcome">Back</button><button class="btn btn-primary" id="uploadBtn" disabled>Analyze resume</button></div>
+        </section>
+
+        <section class="screen" id="screen3">
+          <div class="eyebrow">Profile review</div>
+          <h2>Review extracted details</h2>
+          <p class="lead">Correct anything inaccurate. The confirmed profile is the evidence used for interview questions.</p>
+          <div class="profile-grid" id="profileGrid"></div>
+          <div class="actions"><button class="link" id="backResume">Replace resume</button><button class="btn btn-primary" id="confirmProfile">Confirm and continue</button></div>
+          <div id="profileError"></div>
+        </section>
+
+        <section class="screen" id="screen4">
+          <div class="eyebrow">Interview mode</div>
+          <h2>How would you like to practice?</h2>
+          <p class="lead">Both modes ask the same grounded questions and preserve your committed answers.</p>
+          <div class="mode-grid">
+            <button class="mode-card selected" data-mode="text"><div class="mode-icon">Aa</div><h3>Text interview</h3><p>Type answers at your pace. Reliable, private, and always available.</p></button>
+            <button class="mode-card" data-mode="video"><div class="mode-icon">◎</div><h3>Video interview</h3><p id="videoDescription">Live avatar or text fallback. Mic permission is requested only after consent.</p></button>
+          </div>
+          <div class="actions"><button class="link" id="backProfile">Back</button><button class="btn btn-primary" id="startBtn">Start interview</button></div>
+        </section>
+
+        <section class="screen" id="screen5">
+          <div class="eyebrow" id="interviewEyebrow">Text interview</div>
+          <h2 id="questionHeading">Your interview</h2>
+          <div class="chat-wrap">
+            <div class="chat-head"><strong id="questionCounter">Question 1 of 6</strong><button class="link" id="finishBtn">End early</button></div>
+            <div class="chat-messages" id="messages" aria-live="polite"></div>
+            <form class="chat-input" id="answerForm">
+              <textarea id="answerInput" maxlength="4000" placeholder="Type your answer..." aria-label="Your answer"></textarea>
+              <button class="btn btn-primary" type="submit" id="sendBtn">Send</button>
+              <button class="btn btn-secondary" type="button" id="skipBtn">Skip</button>
+            </form>
+          </div>
+        </section>
+
+        <section class="screen" id="screen6">
+          <div class="eyebrow">Interview report</div>
+          <h2 id="reportTitle">Your practice report</h2>
+          <div id="reportContent"></div>
+          <div class="actions"><button class="btn btn-primary" id="retryBtn">Practice again</button><button class="btn btn-danger" id="deleteBtn">Delete session</button></div>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

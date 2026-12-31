@@ -1,0 +1,280 @@
+/* ======================================
+   1. LOGIN PAGE
+====================================== */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    padding: 24px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    color: #1e293b;
+}
+
+.login-brand {
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    background: #2563eb;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 18px;
+}
+
+.login-container h1 {
+    text-align: center;
+    color: #172554;
+    margin: 15px 0 8px;
+    font-size: 30px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.demo-notice {
+    padding: 10px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    border-radius: 6px;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* ======================================
+   2. LOGIN FORM
+====================================== */
+
+.auth-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.auth-form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.auth-form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+    font-size: 15px;
+    outline: none;
+}
+
+.auth-form-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.show-password {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #475569;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.show-password input {
+    width: auto;
+}
+
+
+/* ======================================
+   3. LOGIN BUTTON
+====================================== */
+
+.login-button {
+    width: 100%;
+    padding: 13px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.login-button:hover {
+    background: #1d4ed8;
+}
+
+.auth-error {
+    color: #dc2626;
+    background: #fef2f2;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.login-footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+
+/* ======================================
+   4. ADMIN AND STUDENT DASHBOARDS
+====================================== */
+
+.admin-dashboard,
+.student-dashboard {
+    min-height: 100vh;
+    background: #f1f5f9;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+}
+
+.auth-dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #172554;
+    padding: 22px 30px;
+    color: white;
+}
+
+.auth-dashboard-header h1 {
+    margin: 0;
+    font-size: 26px;
+    color: white;
+}
+
+.auth-dashboard-header p {
+    margin: 7px 0 0;
+    color: #bfdbfe;
+}
+
+
+/* ======================================
+   5. LOGOUT BUTTON
+====================================== */
+
+.logout-button {
+    padding: 11px 22px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.logout-button:hover {
+    background: #b91c1c;
+}
+
+
+/* ======================================
+   6. DASHBOARD CARDS
+====================================== */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding: 25px;
+}
+
+.dashboard-info-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    overflow-wrap: anywhere;
+}
+
+.dashboard-info-card h3 {
+    margin: 0 0 12px;
+    color: #172554;
+}
+
+.dashboard-info-card p {
+    color: #64748b;
+}
+
+.admin-content {
+    padding: 0 20px 25px;
+}
+
+
+/* ======================================
+   7. STUDENT PROFILE
+====================================== */
+
+.student-profile {
+    background: white;
+    margin: 0 25px 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.student-profile h2 {
+    color: #172554;
+}
+
+
+/* ======================================
+   8. RESPONSIVE DESIGN
+====================================== */
+
+@media (max-width: 768px) {
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .auth-dashboard-header {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .auth-dashboard-header h1 {
+        font-size: 20px;
+    }
+
+    .login-container {
+        padding: 25px;
+    }
+
+    .student-profile {
+        margin: 0 15px 15px;
+    }
+}

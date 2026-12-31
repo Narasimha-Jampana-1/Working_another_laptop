@@ -1,0 +1,4840 @@
+[
+  {
+    "id": "p1",
+    "userId": "u1",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-1/800/800",
+      "https://picsum.photos/seed/snr-post-1-b/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 45,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-26T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-1.svg"
+  },
+  {
+    "id": "p2",
+    "userId": "u2",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-2/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 74,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-2.svg"
+  },
+  {
+    "id": "p3",
+    "userId": "u3",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-3/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 103,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-3.svg"
+  },
+  {
+    "id": "p4",
+    "userId": "u4",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-4/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 132,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-4.svg"
+  },
+  {
+    "id": "p5",
+    "userId": "u5",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-5/800/800",
+      "https://picsum.photos/seed/snr-post-5-b/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 161,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-5.svg"
+  },
+  {
+    "id": "p6",
+    "userId": "u6",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-6/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 190,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-6.svg"
+  },
+  {
+    "id": "p7",
+    "userId": "u7",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-7/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 219,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-7.svg"
+  },
+  {
+    "id": "p8",
+    "userId": "u8",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-8/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 248,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-8.svg"
+  },
+  {
+    "id": "p9",
+    "userId": "u9",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-9/800/800",
+      "https://picsum.photos/seed/snr-post-9-b/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 277,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-9.svg"
+  },
+  {
+    "id": "p10",
+    "userId": "u10",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-10/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 306,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-10.svg"
+  },
+  {
+    "id": "p11",
+    "userId": "u11",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-11/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 335,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-11.svg"
+  },
+  {
+    "id": "p12",
+    "userId": "u12",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-12/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 364,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-12.svg"
+  },
+  {
+    "id": "p13",
+    "userId": "u13",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-13/800/800",
+      "https://picsum.photos/seed/snr-post-13-b/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 393,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-25T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-13.svg"
+  },
+  {
+    "id": "p14",
+    "userId": "u14",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-14/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 422,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-14.svg"
+  },
+  {
+    "id": "p15",
+    "userId": "u15",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-15/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 451,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-15.svg"
+  },
+  {
+    "id": "p16",
+    "userId": "u16",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-16/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 480,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-16.svg"
+  },
+  {
+    "id": "p17",
+    "userId": "u17",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-17/800/800",
+      "https://picsum.photos/seed/snr-post-17-b/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 509,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-17.svg"
+  },
+  {
+    "id": "p18",
+    "userId": "u18",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-18/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 538,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-18.svg"
+  },
+  {
+    "id": "p19",
+    "userId": "u19",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-19/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 567,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-19.svg"
+  },
+  {
+    "id": "p20",
+    "userId": "u20",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-20/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 596,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-20.svg"
+  },
+  {
+    "id": "p21",
+    "userId": "u21",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-21/800/800",
+      "https://picsum.photos/seed/snr-post-21-b/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 625,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-21.svg"
+  },
+  {
+    "id": "p22",
+    "userId": "u22",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-22/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 654,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-22.svg"
+  },
+  {
+    "id": "p23",
+    "userId": "u23",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-23/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 683,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-23.svg"
+  },
+  {
+    "id": "p24",
+    "userId": "u24",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-24/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 712,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-24.svg"
+  },
+  {
+    "id": "p25",
+    "userId": "u25",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-25/800/800",
+      "https://picsum.photos/seed/snr-post-25-b/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 741,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-24T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-25.svg"
+  },
+  {
+    "id": "p26",
+    "userId": "u26",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-26/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 770,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-26.svg"
+  },
+  {
+    "id": "p27",
+    "userId": "u27",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-27/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 799,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-27.svg"
+  },
+  {
+    "id": "p28",
+    "userId": "u28",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-28/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 828,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-28.svg"
+  },
+  {
+    "id": "p29",
+    "userId": "u29",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-29/800/800",
+      "https://picsum.photos/seed/snr-post-29-b/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 857,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-29.svg"
+  },
+  {
+    "id": "p30",
+    "userId": "u30",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-30/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 886,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-30.svg"
+  },
+  {
+    "id": "p31",
+    "userId": "u31",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-31/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 915,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-1.svg"
+  },
+  {
+    "id": "p32",
+    "userId": "u32",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-32/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 944,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-2.svg"
+  },
+  {
+    "id": "p33",
+    "userId": "u33",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-33/800/800",
+      "https://picsum.photos/seed/snr-post-33-b/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 973,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-3.svg"
+  },
+  {
+    "id": "p34",
+    "userId": "u34",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-34/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 1002,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-4.svg"
+  },
+  {
+    "id": "p35",
+    "userId": "u35",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-35/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 1031,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-5.svg"
+  },
+  {
+    "id": "p36",
+    "userId": "u36",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-36/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 1060,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-6.svg"
+  },
+  {
+    "id": "p37",
+    "userId": "u37",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-37/800/800",
+      "https://picsum.photos/seed/snr-post-37-b/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 1089,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-23T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-7.svg"
+  },
+  {
+    "id": "p38",
+    "userId": "u38",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-38/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 1118,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-8.svg"
+  },
+  {
+    "id": "p39",
+    "userId": "u39",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-39/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 1147,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-9.svg"
+  },
+  {
+    "id": "p40",
+    "userId": "u40",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-40/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 1176,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-10.svg"
+  },
+  {
+    "id": "p41",
+    "userId": "u41",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-41/800/800",
+      "https://picsum.photos/seed/snr-post-41-b/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 1205,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-11.svg"
+  },
+  {
+    "id": "p42",
+    "userId": "u42",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-42/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 1234,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-12.svg"
+  },
+  {
+    "id": "p43",
+    "userId": "u43",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-43/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 1263,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-13.svg"
+  },
+  {
+    "id": "p44",
+    "userId": "u44",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-44/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 1292,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-14.svg"
+  },
+  {
+    "id": "p45",
+    "userId": "u45",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-45/800/800",
+      "https://picsum.photos/seed/snr-post-45-b/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 1321,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-15.svg"
+  },
+  {
+    "id": "p46",
+    "userId": "u46",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-46/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 1350,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-16.svg"
+  },
+  {
+    "id": "p47",
+    "userId": "u47",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-47/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 1379,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-17.svg"
+  },
+  {
+    "id": "p48",
+    "userId": "u48",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-48/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 1408,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-18.svg"
+  },
+  {
+    "id": "p49",
+    "userId": "u49",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-49/800/800",
+      "https://picsum.photos/seed/snr-post-49-b/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 1437,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-22T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-19.svg"
+  },
+  {
+    "id": "p50",
+    "userId": "u50",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-50/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 66,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-20.svg"
+  },
+  {
+    "id": "p51",
+    "userId": "u1",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-51/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 95,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-21.svg"
+  },
+  {
+    "id": "p52",
+    "userId": "u2",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-52/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 124,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-22.svg"
+  },
+  {
+    "id": "p53",
+    "userId": "u3",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-53/800/800",
+      "https://picsum.photos/seed/snr-post-53-b/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 153,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-23.svg"
+  },
+  {
+    "id": "p54",
+    "userId": "u4",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-54/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 182,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-24.svg"
+  },
+  {
+    "id": "p55",
+    "userId": "u5",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-55/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 211,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-25.svg"
+  },
+  {
+    "id": "p56",
+    "userId": "u6",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-56/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 240,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-26.svg"
+  },
+  {
+    "id": "p57",
+    "userId": "u7",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-57/800/800",
+      "https://picsum.photos/seed/snr-post-57-b/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 269,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-27.svg"
+  },
+  {
+    "id": "p58",
+    "userId": "u8",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-58/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 298,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-28.svg"
+  },
+  {
+    "id": "p59",
+    "userId": "u9",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-59/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 327,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-29.svg"
+  },
+  {
+    "id": "p60",
+    "userId": "u10",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-60/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 356,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-30.svg"
+  },
+  {
+    "id": "p61",
+    "userId": "u11",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-61/800/800",
+      "https://picsum.photos/seed/snr-post-61-b/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 385,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-21T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-1.svg"
+  },
+  {
+    "id": "p62",
+    "userId": "u12",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-62/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 414,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-2.svg"
+  },
+  {
+    "id": "p63",
+    "userId": "u13",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-63/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 443,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-3.svg"
+  },
+  {
+    "id": "p64",
+    "userId": "u14",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-64/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 472,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-4.svg"
+  },
+  {
+    "id": "p65",
+    "userId": "u15",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-65/800/800",
+      "https://picsum.photos/seed/snr-post-65-b/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 501,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-5.svg"
+  },
+  {
+    "id": "p66",
+    "userId": "u16",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-66/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 530,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-6.svg"
+  },
+  {
+    "id": "p67",
+    "userId": "u17",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-67/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 559,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-7.svg"
+  },
+  {
+    "id": "p68",
+    "userId": "u18",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-68/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 588,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-8.svg"
+  },
+  {
+    "id": "p69",
+    "userId": "u19",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-69/800/800",
+      "https://picsum.photos/seed/snr-post-69-b/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 617,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-9.svg"
+  },
+  {
+    "id": "p70",
+    "userId": "u20",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-70/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 646,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-10.svg"
+  },
+  {
+    "id": "p71",
+    "userId": "u21",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-71/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 675,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-11.svg"
+  },
+  {
+    "id": "p72",
+    "userId": "u22",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-72/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 704,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-12.svg"
+  },
+  {
+    "id": "p73",
+    "userId": "u23",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-73/800/800",
+      "https://picsum.photos/seed/snr-post-73-b/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 733,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-20T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-13.svg"
+  },
+  {
+    "id": "p74",
+    "userId": "u24",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-74/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 762,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-14.svg"
+  },
+  {
+    "id": "p75",
+    "userId": "u25",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-75/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 791,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-15.svg"
+  },
+  {
+    "id": "p76",
+    "userId": "u26",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-76/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 820,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-16.svg"
+  },
+  {
+    "id": "p77",
+    "userId": "u27",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-77/800/800",
+      "https://picsum.photos/seed/snr-post-77-b/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 849,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-17.svg"
+  },
+  {
+    "id": "p78",
+    "userId": "u28",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-78/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 878,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-18.svg"
+  },
+  {
+    "id": "p79",
+    "userId": "u29",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-79/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 907,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-19.svg"
+  },
+  {
+    "id": "p80",
+    "userId": "u30",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-80/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 936,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-20.svg"
+  },
+  {
+    "id": "p81",
+    "userId": "u31",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-81/800/800",
+      "https://picsum.photos/seed/snr-post-81-b/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 965,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-21.svg"
+  },
+  {
+    "id": "p82",
+    "userId": "u32",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-82/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 994,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-22.svg"
+  },
+  {
+    "id": "p83",
+    "userId": "u33",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-83/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 1023,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-23.svg"
+  },
+  {
+    "id": "p84",
+    "userId": "u34",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-84/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 1052,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-24.svg"
+  },
+  {
+    "id": "p85",
+    "userId": "u35",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-85/800/800",
+      "https://picsum.photos/seed/snr-post-85-b/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 1081,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-19T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-25.svg"
+  },
+  {
+    "id": "p86",
+    "userId": "u36",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-86/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 1110,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-26.svg"
+  },
+  {
+    "id": "p87",
+    "userId": "u37",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-87/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 1139,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-27.svg"
+  },
+  {
+    "id": "p88",
+    "userId": "u38",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-88/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 1168,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-28.svg"
+  },
+  {
+    "id": "p89",
+    "userId": "u39",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-89/800/800",
+      "https://picsum.photos/seed/snr-post-89-b/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 1197,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-29.svg"
+  },
+  {
+    "id": "p90",
+    "userId": "u40",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-90/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 1226,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-30.svg"
+  },
+  {
+    "id": "p91",
+    "userId": "u41",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-91/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 1255,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-1.svg"
+  },
+  {
+    "id": "p92",
+    "userId": "u42",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-92/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 1284,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-2.svg"
+  },
+  {
+    "id": "p93",
+    "userId": "u43",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-93/800/800",
+      "https://picsum.photos/seed/snr-post-93-b/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 1313,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-3.svg"
+  },
+  {
+    "id": "p94",
+    "userId": "u44",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-94/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 1342,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-4.svg"
+  },
+  {
+    "id": "p95",
+    "userId": "u45",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-95/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 1371,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-5.svg"
+  },
+  {
+    "id": "p96",
+    "userId": "u46",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-96/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 1400,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-6.svg"
+  },
+  {
+    "id": "p97",
+    "userId": "u47",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-97/800/800",
+      "https://picsum.photos/seed/snr-post-97-b/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 1429,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-18T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-7.svg"
+  },
+  {
+    "id": "p98",
+    "userId": "u48",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-98/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 58,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-8.svg"
+  },
+  {
+    "id": "p99",
+    "userId": "u49",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-99/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 87,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-9.svg"
+  },
+  {
+    "id": "p100",
+    "userId": "u50",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-100/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 116,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-10.svg"
+  },
+  {
+    "id": "p101",
+    "userId": "u1",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-101/800/800",
+      "https://picsum.photos/seed/snr-post-101-b/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 145,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-11.svg"
+  },
+  {
+    "id": "p102",
+    "userId": "u2",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-102/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 174,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-12.svg"
+  },
+  {
+    "id": "p103",
+    "userId": "u3",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-103/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 203,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-13.svg"
+  },
+  {
+    "id": "p104",
+    "userId": "u4",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-104/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 232,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-14.svg"
+  },
+  {
+    "id": "p105",
+    "userId": "u5",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-105/800/800",
+      "https://picsum.photos/seed/snr-post-105-b/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 261,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-15.svg"
+  },
+  {
+    "id": "p106",
+    "userId": "u6",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-106/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 290,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-16.svg"
+  },
+  {
+    "id": "p107",
+    "userId": "u7",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-107/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 319,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-17.svg"
+  },
+  {
+    "id": "p108",
+    "userId": "u8",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-108/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 348,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-18.svg"
+  },
+  {
+    "id": "p109",
+    "userId": "u9",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-109/800/800",
+      "https://picsum.photos/seed/snr-post-109-b/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 377,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-17T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-19.svg"
+  },
+  {
+    "id": "p110",
+    "userId": "u10",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-110/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 406,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-20.svg"
+  },
+  {
+    "id": "p111",
+    "userId": "u11",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-111/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 435,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-21.svg"
+  },
+  {
+    "id": "p112",
+    "userId": "u12",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-112/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 464,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-22.svg"
+  },
+  {
+    "id": "p113",
+    "userId": "u13",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-113/800/800",
+      "https://picsum.photos/seed/snr-post-113-b/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 493,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-23.svg"
+  },
+  {
+    "id": "p114",
+    "userId": "u14",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-114/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 522,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-24.svg"
+  },
+  {
+    "id": "p115",
+    "userId": "u15",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-115/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 551,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-25.svg"
+  },
+  {
+    "id": "p116",
+    "userId": "u16",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-116/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 580,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-26.svg"
+  },
+  {
+    "id": "p117",
+    "userId": "u17",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-117/800/800",
+      "https://picsum.photos/seed/snr-post-117-b/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 609,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-27.svg"
+  },
+  {
+    "id": "p118",
+    "userId": "u18",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-118/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 638,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-28.svg"
+  },
+  {
+    "id": "p119",
+    "userId": "u19",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-119/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 667,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-29.svg"
+  },
+  {
+    "id": "p120",
+    "userId": "u20",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-120/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 696,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-30.svg"
+  },
+  {
+    "id": "p121",
+    "userId": "u21",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-121/800/800",
+      "https://picsum.photos/seed/snr-post-121-b/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 725,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-16T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-1.svg"
+  },
+  {
+    "id": "p122",
+    "userId": "u22",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-122/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 754,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-2.svg"
+  },
+  {
+    "id": "p123",
+    "userId": "u23",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-123/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 783,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-3.svg"
+  },
+  {
+    "id": "p124",
+    "userId": "u24",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-124/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 812,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-4.svg"
+  },
+  {
+    "id": "p125",
+    "userId": "u25",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-125/800/800",
+      "https://picsum.photos/seed/snr-post-125-b/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 841,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-5.svg"
+  },
+  {
+    "id": "p126",
+    "userId": "u26",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-126/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 870,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-6.svg"
+  },
+  {
+    "id": "p127",
+    "userId": "u27",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-127/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 899,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-7.svg"
+  },
+  {
+    "id": "p128",
+    "userId": "u28",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-128/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 928,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-8.svg"
+  },
+  {
+    "id": "p129",
+    "userId": "u29",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-129/800/800",
+      "https://picsum.photos/seed/snr-post-129-b/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 957,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-9.svg"
+  },
+  {
+    "id": "p130",
+    "userId": "u30",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-130/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 986,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-10.svg"
+  },
+  {
+    "id": "p131",
+    "userId": "u31",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-131/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 1015,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-11.svg"
+  },
+  {
+    "id": "p132",
+    "userId": "u32",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-132/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 1044,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-12.svg"
+  },
+  {
+    "id": "p133",
+    "userId": "u33",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-133/800/800",
+      "https://picsum.photos/seed/snr-post-133-b/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 1073,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-15T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-13.svg"
+  },
+  {
+    "id": "p134",
+    "userId": "u34",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-134/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 1102,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-14.svg"
+  },
+  {
+    "id": "p135",
+    "userId": "u35",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-135/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 1131,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-15.svg"
+  },
+  {
+    "id": "p136",
+    "userId": "u36",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-136/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 1160,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-16.svg"
+  },
+  {
+    "id": "p137",
+    "userId": "u37",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-137/800/800",
+      "https://picsum.photos/seed/snr-post-137-b/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 1189,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-17.svg"
+  },
+  {
+    "id": "p138",
+    "userId": "u38",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-138/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 1218,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-18.svg"
+  },
+  {
+    "id": "p139",
+    "userId": "u39",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-139/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 1247,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T12:23:03.404Z",
+    "fallbackImage": "/images/posts/post-19.svg"
+  },
+  {
+    "id": "p140",
+    "userId": "u40",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-140/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 1276,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T10:23:03.404Z",
+    "fallbackImage": "/images/posts/post-20.svg"
+  },
+  {
+    "id": "p141",
+    "userId": "u41",
+    "category": "Technology",
+    "images": [
+      "https://picsum.photos/seed/snr-post-141/800/800",
+      "https://picsum.photos/seed/snr-post-141-b/800/800"
+    ],
+    "caption": "Exploring clean architecture and design systems today. #technology #snrsocial #community",
+    "hashtags": [
+      "#technology",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Hyderabad",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 1305,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T08:23:03.404Z",
+    "fallbackImage": "/images/posts/post-21.svg"
+  },
+  {
+    "id": "p142",
+    "userId": "u42",
+    "category": "Programming",
+    "images": [
+      "https://picsum.photos/seed/snr-post-142/800/800"
+    ],
+    "caption": "Golden hour light never disappoints when you slow down. #programming #snrsocial #community",
+    "hashtags": [
+      "#programming",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Bengaluru",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 1334,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T06:23:03.404Z",
+    "fallbackImage": "/images/posts/post-22.svg"
+  },
+  {
+    "id": "p143",
+    "userId": "u43",
+    "category": "Nature",
+    "images": [
+      "https://picsum.photos/seed/snr-post-143/800/800"
+    ],
+    "caption": "Weekend build log: shipping new features step by step. #nature #snrsocial #community",
+    "hashtags": [
+      "#nature",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Mumbai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 1363,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T04:23:03.404Z",
+    "fallbackImage": "/images/posts/post-23.svg"
+  },
+  {
+    "id": "p144",
+    "userId": "u44",
+    "category": "Travel",
+    "images": [
+      "https://picsum.photos/seed/snr-post-144/800/800"
+    ],
+    "caption": "Minimalist workspace setup for deep focus sessions. #travel #snrsocial #community",
+    "hashtags": [
+      "#travel",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Chennai",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 1392,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T02:23:03.404Z",
+    "fallbackImage": "/images/posts/post-24.svg"
+  },
+  {
+    "id": "p145",
+    "userId": "u45",
+    "category": "Food",
+    "images": [
+      "https://picsum.photos/seed/snr-post-145/800/800",
+      "https://picsum.photos/seed/snr-post-145-b/800/800"
+    ],
+    "caption": "Street frames from the evening walk across town. #food #snrsocial #community",
+    "hashtags": [
+      "#food",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Pune",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12"
+    ],
+    "likesCount": 1421,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-14T00:23:03.404Z",
+    "fallbackImage": "/images/posts/post-25.svg"
+  },
+  {
+    "id": "p146",
+    "userId": "u46",
+    "category": "Photography",
+    "images": [
+      "https://picsum.photos/seed/snr-post-146/800/800"
+    ],
+    "caption": "Fresh flavors and local spices on the table tonight. #photography #snrsocial #community",
+    "hashtags": [
+      "#photography",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Delhi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13"
+    ],
+    "likesCount": 50,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-13T22:23:03.404Z",
+    "fallbackImage": "/images/posts/post-26.svg"
+  },
+  {
+    "id": "p147",
+    "userId": "u47",
+    "category": "Education",
+    "images": [
+      "https://picsum.photos/seed/snr-post-147/800/800"
+    ],
+    "caption": "Morning trail run before the city wakes up. #education #snrsocial #community",
+    "hashtags": [
+      "#education",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kochi",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14"
+    ],
+    "likesCount": 79,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-13T20:23:03.404Z",
+    "fallbackImage": "/images/posts/post-27.svg"
+  },
+  {
+    "id": "p148",
+    "userId": "u48",
+    "category": "Sports",
+    "images": [
+      "https://picsum.photos/seed/snr-post-148/800/800"
+    ],
+    "caption": "Learning something new every single day keeps life exciting. #sports #snrsocial #community",
+    "hashtags": [
+      "#sports",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Jaipur",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15"
+    ],
+    "likesCount": 108,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-13T18:23:03.404Z",
+    "fallbackImage": "/images/posts/post-28.svg"
+  },
+  {
+    "id": "p149",
+    "userId": "u49",
+    "category": "Fashion",
+    "images": [
+      "https://picsum.photos/seed/snr-post-149/800/800",
+      "https://picsum.photos/seed/snr-post-149-b/800/800"
+    ],
+    "caption": "Curating textures, silhouettes, and timeless layers. #fashion #snrsocial #community",
+    "hashtags": [
+      "#fashion",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Kolkata",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16"
+    ],
+    "likesCount": 137,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-13T16:23:03.404Z",
+    "fallbackImage": "/images/posts/post-29.svg"
+  },
+  {
+    "id": "p150",
+    "userId": "u50",
+    "category": "Lifestyle",
+    "images": [
+      "https://picsum.photos/seed/snr-post-150/800/800"
+    ],
+    "caption": "Chasing horizons and collecting quiet memories. #lifestyle #snrsocial #community",
+    "hashtags": [
+      "#lifestyle",
+      "#snrsocial",
+      "#community"
+    ],
+    "location": "Visakhapatnam",
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11",
+      "u12",
+      "u13",
+      "u14",
+      "u15",
+      "u16",
+      "u17"
+    ],
+    "likesCount": 166,
+    "commentsDisabled": false,
+    "isArchived": false,
+    "createdAt": "2026-12-13T14:23:03.404Z",
+    "fallbackImage": "/images/posts/post-30.svg"
+  }
+]

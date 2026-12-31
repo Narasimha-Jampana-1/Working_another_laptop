@@ -1,0 +1,54 @@
+/* ==========================================
+   1. APPLICATION SHELL LAYOUT
+========================================== */
+
+/* 1.1 Main authenticated app wrapper */
+.app-shell {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--bg);
+}
+
+/* 1.2 Main content area beside sidebar */
+.app-main {
+    flex: 1;
+    margin-left: var(--sidebar-width);
+    min-width: 0;
+    padding: 24px 20px;
+}
+
+/* 1.3 Centered page container */
+.page-container {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+
+/* ==========================================
+   2. TABLET BREAKPOINT (768px - 1024px)
+========================================== */
+
+/* 2.1 Collapsed sidebar layout for tablet screens */
+@media (max-width: 1024px) {
+    /* 2.1.1 Narrow main content offset */
+    .app-main {
+        margin-left: var(--sidebar-collapsed);
+        padding: 20px 16px;
+    }
+}
+
+
+/* ==========================================
+   3. MOBILE BREAKPOINT (<= 767px)
+========================================== */
+
+/* 3.1 Mobile top and bottom bar spacing */
+@media (max-width: 767px) {
+    /* 3.1.1 Full-width main content without left sidebar */
+    .app-main {
+        margin-left: 0;
+        padding: calc(var(--mobile-nav-height) + 12px) 12px calc(var(--mobile-nav-height) + 20px);
+    }
+}

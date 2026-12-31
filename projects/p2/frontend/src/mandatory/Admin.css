@@ -1,0 +1,693 @@
+/* ==========================================
+   1. ADMIN PAGE
+========================================== */
+
+/* 1.1 Element size calculations maintain chestundi */
+
+.admin-page,
+.admin-page * {
+    box-sizing: border-box;
+}
+
+
+/* 1.2 Complete admin page background */
+
+.admin-page {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #F1F5F9;
+    color: #1E293B;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ==========================================
+   2. ADMIN NAVBAR
+========================================== */
+
+/* 2.1 Navbar background and yellow accent border */
+
+.admin-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #2563EB;
+    border-bottom: 4px solid #FBBF24;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+/* 2.2 Company name styling */
+
+.admin-navbar h1 {
+    color: #FFFFFF;
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+
+/* 2.3 Admin role and Logout button alignment */
+
+.admin-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #FFFFFF;
+}
+
+
+/* 2.4 Logout button yellow accent styling */
+
+.admin-logout {
+    padding: 10px 20px;
+    background-color: #FBBF24;
+    border: none;
+    border-radius: 7px;
+    color: #1E293B;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* 2.5 Logout button hover effect */
+
+.admin-logout:hover {
+    background-color: #F59E0B;
+}
+
+
+/* ==========================================
+   3. MAIN DASHBOARD CONTAINER
+========================================== */
+
+/* 3.1 Dashboard width and center alignment */
+
+.admin-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+
+/* 3.2 Admin dashboard heading */
+
+.admin-title {
+    color: #1E293B;
+    margin: 0 0 25px;
+    font-size: 28px;
+}
+
+
+/* ==========================================
+   4. DASHBOARD STATISTICS
+========================================== */
+
+/* 4.1 Three dashboard cards grid layout */
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* 4.2 Individual statistics card */
+
+.admin-page .stat-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 4px 12px #00000008;
+    transition: 0.3s;
+}
+
+
+/* 4.3 Statistics card hover effect */
+
+.admin-page .stat-card:hover {
+    border-color: #2563EB;
+    transform: translateY(-3px);
+}
+
+
+/* 4.4 Statistics card title */
+
+.admin-page .stat-card p {
+    color: #64748B;
+    margin: 0 0 12px;
+    font-size: 15px;
+}
+
+
+/* 4.5 Statistics card numerical value */
+
+.admin-page .stat-card h2 {
+    color: #2563EB;
+    font-size: 32px;
+    margin: 0;
+}
+
+
+/* 4.6 Total products card blue highlight */
+
+.admin-stats .stat-card:nth-child(1) {
+    border-left: 5px solid #2563EB;
+}
+
+
+/* 4.7 Available products card green highlight */
+
+.admin-stats .stat-card:nth-child(2) {
+    border-left: 5px solid #16A34A;
+}
+
+
+/* 4.8 Out of stock card yellow highlight */
+
+.admin-stats .stat-card:nth-child(3) {
+    border-left: 5px solid #FBBF24;
+}
+
+
+/* ==========================================
+   5. SEARCH BAR
+========================================== */
+
+/* 5.1 Search input styling */
+
+.admin-search-input {
+    width: 100%;
+    padding: 16px;
+    background-color: #FFFFFF;
+    color: #1E293B;
+    border: 1px solid #94A3B8;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+
+/* 5.2 Search input focus effect */
+
+.admin-search-input:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px #2563EB20;
+}
+
+
+/* 5.3 Search placeholder colour */
+
+.admin-search-input::placeholder {
+    color: #64748B;
+}
+
+
+/* ==========================================
+   6. PRODUCT FORM SECTION
+========================================== */
+
+/* 6.1 Product form and table common container */
+
+.admin-form-section,
+.admin-product-section {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 4px 12px #00000008;
+}
+
+
+/* 6.2 Product form and table headings */
+
+.admin-form-section h2,
+.admin-product-section h2 {
+    margin: 0 0 22px;
+    color: #1E293B;
+    font-size: 22px;
+}
+
+
+/* 6.3 Form two-column grid layout */
+
+.admin-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* ==========================================
+   7. PRODUCT INPUT FIELDS
+========================================== */
+
+/* 7.1 Label and input vertical alignment */
+
+.admin-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+
+/* 7.2 Input label styling */
+
+.admin-field label {
+    color: #1E293B;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* 7.3 Common input and textarea styling */
+
+.admin-field input,
+.admin-field textarea {
+    width: 100%;
+    padding: 14px;
+    background-color: #FFFFFF;
+    border: 1px solid #94A3B8;
+    border-radius: 8px;
+    color: #1E293B;
+    outline: none;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+
+/* 7.4 Input focus border and shadow */
+
+.admin-field input:focus,
+.admin-field textarea:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px #2563EB20;
+}
+
+
+/* 7.5 Input placeholder colour */
+
+.admin-field input::placeholder,
+.admin-field textarea::placeholder {
+    color: #64748B;
+}
+
+
+/* 7.6 Textarea vertical resize */
+
+.admin-field textarea {
+    resize: vertical;
+}
+
+
+/* 7.7 Complete grid row occupy chestundi */
+
+.admin-page .full-width {
+    grid-column: 1 / -1;
+}
+
+
+/* ==========================================
+   8. PRODUCT IMAGE UPLOAD
+========================================== */
+
+/* 8.1 File input styling */
+
+.admin-field input[type="file"] {
+    cursor: pointer;
+    background-color: #F8FAFC;
+}
+
+
+/* 8.2 Choose File button styling */
+
+.admin-field input[type="file"]::file-selector-button {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+
+/* 8.3 Selected product image preview */
+
+.admin-preview {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    background-color: #F1F5F9;
+    border: 1px solid #E2E8F0;
+    padding: 8px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+
+/* ==========================================
+   9. PRODUCT FORM BUTTONS
+========================================== */
+
+/* 9.1 Buttons side by side alignment */
+
+.admin-form-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
+/* 9.2 Common form buttons styling */
+
+.admin-save,
+.admin-reset {
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* 9.3 Add and Update Product button yellow colour */
+
+.admin-save {
+    background-color: #FBBF24;
+    color: #1E293B;
+    border: 1px solid #FBBF24;
+}
+
+
+/* 9.5 Save button hover effect */
+
+.admin-save:hover {
+    background-color: #F59E0B;
+}
+
+/* 9.4 Reset and Cancel button */
+
+.admin-reset {
+    background-color: #FFFFFF;
+    color: #2563EB;
+    border: 1px solid #2563EB;
+}
+
+
+/* 9.5 Save button hover effect */
+
+.admin-save:hover {
+    background-color: #1D4ED8;
+}
+
+
+/* 9.6 Reset button hover effect */
+
+.admin-reset:hover {
+    background-color: #DBEAFE;
+}
+
+
+/* 9.7 Disabled buttons appearance */
+
+.admin-page button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* 9.8 Success and error messages */
+
+.admin-message {
+    background-color: #EFF6FF;
+    color: #1E40AF;
+    font-size: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+
+/* 9.9 Keyboard navigation focus indicator */
+
+.admin-page button:focus-visible {
+    outline: 3px solid #2563EB;
+    outline-offset: 3px;
+}
+
+
+/* ==========================================
+   10. PRODUCT TABLE
+========================================== */
+
+/* 10.1 Small screens lo horizontal scrolling */
+
+.admin-table-container {
+    overflow-x: auto;
+}
+
+
+/* 10.2 Complete product table styling */
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 780px;
+}
+
+
+/* 10.3 Table column headings */
+
+.admin-table th {
+    background-color: #EFF6FF;
+    color: #1E40AF;
+    padding: 16px;
+    text-align: left;
+    font-size: 14px;
+}
+
+
+/* 10.4 Table product data cells */
+
+.admin-table td {
+    padding: 15px;
+    color: #1E293B;
+    border-bottom: 1px solid #E2E8F0;
+    font-size: 14px;
+    text-align: left;
+}
+
+
+/* 10.5 Table row hover effect */
+
+.admin-table tbody tr:hover {
+    background-color: #F8FAFC;
+}
+
+
+/* 10.6 Product image inside table */
+
+.admin-product-image {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    background-color: #F1F5F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+
+/* ==========================================
+   11. PRODUCT AVAILABILITY STATUS
+========================================== */
+
+/* 11.1 Available products green status */
+
+.admin-available {
+    color: #15803D;
+    background-color: #DCFCE7;
+    padding: 6px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+
+/* 11.2 Out of stock products red status */
+
+.admin-unavailable {
+    color: #B91C1C;
+    background-color: #FEE2E2;
+    padding: 6px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+
+/* ==========================================
+   12. EDIT AND DELETE BUTTONS
+========================================== */
+
+/* 12.1 Action buttons container */
+
+.admin-actions {
+    display: flex;
+    gap: 10px;
+}
+
+
+/* 12.2 Common action button styling */
+
+.admin-edit,
+.admin-delete {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+/* 12.3 Edit button yellow colour */
+
+.admin-edit {
+    background-color: #FBBF24;
+    color: #1E293B;
+}
+
+
+/* 12.4 Delete button red colour */
+
+.admin-delete {
+    background-color: #DC2626;
+    color: #FFFFFF;
+}
+
+
+/* 12.5 Edit button hover effect */
+
+.admin-edit:hover {
+    background-color: #F59E0B;
+}
+
+
+/* 12.6 Delete button hover effect */
+
+.admin-delete:hover {
+    background-color: #B91C1C;
+}
+
+
+/* 12.7 No products found message */
+
+.admin-empty {
+    text-align: center;
+    padding: 30px;
+    color: #64748B;
+}
+
+
+/* ==========================================
+   13. RESPONSIVE DESIGN
+========================================== */
+
+/* 13.1 Tablet and mobile screen adjustments */
+
+@media (max-width: 768px) {
+
+    /* 13.1.1 Statistics cards single-column layout */
+
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* 13.1.2 Product form single-column layout */
+
+    .admin-form {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* 13.1.3 Navbar spacing adjustments */
+
+    .admin-navbar {
+        padding: 18px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+
+    /* 13.1.4 Company logo size adjustment */
+
+    .admin-navbar h1 {
+        font-size: 20px;
+    }
+
+
+    /* 13.1.5 Dashboard container width */
+
+    .admin-container {
+        width: 94%;
+    }
+
+
+    /* 13.1.6 Product form and table padding */
+
+    .admin-form-section,
+    .admin-product-section {
+        padding: 18px;
+    }
+
+
+    /* 13.1.7 Dashboard heading size */
+
+    .admin-title {
+        font-size: 23px;
+    }
+
+
+    /* 13.1.8 Form buttons equal width */
+
+    .admin-form-buttons button {
+        flex: 1;
+    }
+}
+
+
+/* 13.2 Small mobile screen adjustments */
+
+@media (max-width: 480px) {
+
+    /* 13.2.1 Navbar center alignment */
+
+    .admin-navbar {
+        justify-content: center;
+    }
+
+
+    /* 13.2.2 Statistics card padding */
+
+    .admin-page .stat-card {
+        padding: 18px;
+    }
+
+
+    /* 13.2.3 Form buttons vertical alignment */
+
+    .admin-form-buttons {
+        flex-direction: column;
+    }
+}

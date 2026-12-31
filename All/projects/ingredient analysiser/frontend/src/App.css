@@ -1,0 +1,739 @@
+
+/* =========================================
+   INGREDIENT INTELLIGENCE
+   COMPLETE APP CSS
+========================================= */
+
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8faf9;
+  color: #172b24;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+.navbar {
+  width: 100%;
+  min-height: 76px;
+  padding: 15px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8eeea;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 21px;
+  font-weight: 700;
+  color: #173f31;
+  white-space: nowrap;
+}
+
+.logo-icon {
+  font-size: 30px;
+  color: #16a36b;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #52645b;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #159b65;
+}
+
+.login-btn {
+  display: inline-block;
+  padding: 12px 23px;
+  border: none;
+  border-radius: 8px;
+  background: #176b4a;
+  color: #ffffff;
+  font-weight: 600;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.login-btn:hover {
+  background: #104d35;
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.hero {
+  min-height: 490px;
+  padding: 100px 20px 85px;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #eaf7ef,
+    #f8fcf8,
+    #e4f4ec
+  );
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 9px 17px;
+  border-radius: 30px;
+  background: #d8f0e2;
+  color: #176b4a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.hero h1 {
+  margin-top: 25px;
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: 1.15;
+  color: #183a2c;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  color: #159b65;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 22px auto 30px;
+  color: #65766d;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 15px 27px;
+  border-radius: 9px;
+  background: #176b4a;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #104d35;
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   4. COMMON SECTION HEADING
+========================================= */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading span {
+  color: #159b65;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  margin-top: 12px;
+  font-size: 34px;
+  color: #193b2d;
+}
+
+.section-heading p {
+  margin-top: 12px;
+  color: #718078;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   5. INGREDIENT ANALYZER
+========================================= */
+
+.analyzer {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 25px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.tab {
+  padding: 13px 22px;
+  border: 1px solid #dce8df;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #53665b;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tab:hover {
+  border-color: #159b65;
+  color: #159b65;
+}
+
+.tab.active {
+  background: #176b4a;
+  border-color: #176b4a;
+  color: #ffffff;
+}
+
+.input-area {
+  padding: 28px;
+  border: 1px solid #e0eae3;
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(20, 70, 45, 0.05);
+}
+
+.input-area label {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #264b39;
+}
+
+.input-area textarea,
+.input-area input[type="text"] {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #dce6df;
+  border-radius: 8px;
+  outline: none;
+  background: #fbfdfb;
+  font-size: 15px;
+  color: #263c30;
+  transition: border-color 0.3s;
+}
+
+.input-area textarea {
+  min-height: 130px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.input-area input[type="text"] {
+  min-height: 50px;
+}
+
+.input-area input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 18px;
+  border: 1px dashed #9abda6;
+  border-radius: 8px;
+  background: #f4faf5;
+  color: #52645b;
+}
+
+.input-area textarea:focus,
+.input-area input:focus {
+  border-color: #159b65;
+}
+
+.input-area p {
+  margin-top: 12px;
+  color: #84928a;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.analyze-btn {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #176b4a;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.analyze-btn:hover {
+  background: #104d35;
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   6. STATUS MESSAGES
+========================================= */
+
+.status-message {
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.status-message.success {
+  background: #e9f8ee;
+  color: #176b4a;
+}
+
+.status-message.error {
+  background: #fff0f0;
+  color: #b42318;
+}
+
+.status-message.info {
+  background: #edf4ff;
+  color: #24558b;
+}
+
+
+/* =========================================
+   7. IMAGE PREVIEW
+========================================= */
+
+.image-preview {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #dce8df;
+  border-radius: 12px;
+  background: #f8fcf9;
+  text-align: center;
+}
+
+.image-preview h3 {
+  margin-bottom: 15px;
+  color: #176b4a;
+  font-size: 18px;
+}
+
+.image-preview img {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  max-height: 350px;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 8px;
+  border: 1px solid #dce8df;
+}
+
+.image-preview p {
+  margin-top: 12px;
+  color: #65766d;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.remove-image-btn {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: 1px solid #c75a5a;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #b43d3d;
+  transition: 0.3s;
+}
+
+.remove-image-btn:hover {
+  background: #fff0f0;
+}
+
+
+/* =========================================
+   8. PRODUCT CATEGORIES
+========================================= */
+
+.categories {
+  padding: 80px 8%;
+  background: #f0f7f2;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.category-card {
+  width: 100%;
+  padding: 30px 24px;
+  border: 1px solid #e3ede5;
+  border-radius: 13px;
+  background: #ffffff;
+  color: inherit;
+  text-align: center;
+  font-family: inherit;
+  transition: 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  border-color: #9bc9a8;
+  box-shadow: 0 12px 30px rgba(20, 70, 45, 0.08);
+}
+
+.category-card.selected {
+  border: 2px solid #159b65;
+  background: #eaf7ef;
+  box-shadow: 0 8px 25px rgba(20, 100, 60, 0.12);
+}
+
+.category-card span {
+  display: block;
+  font-size: 35px;
+}
+
+.category-card h3 {
+  margin-top: 18px;
+  color: #244c36;
+  font-size: 18px;
+}
+
+.category-card p {
+  margin-top: 12px;
+  color: #77847c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.selected-category {
+  margin-top: 25px;
+  text-align: center;
+  color: #176b4a;
+  font-size: 16px;
+}
+
+
+/* =========================================
+   9. FEATURES SECTION
+========================================= */
+
+.features-section {
+  padding: 85px 8%;
+  background: #ffffff;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  padding: 28px;
+  border: 1px solid #e0e9e3;
+  border-radius: 14px;
+  background: #ffffff;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(20, 70, 45, 0.07);
+}
+
+.feature-card span {
+  display: block;
+  font-size: 32px;
+}
+
+.feature-card h3 {
+  margin: 15px 0 10px;
+  color: #244c36;
+  font-size: 19px;
+}
+
+.feature-card p {
+  color: #77847c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   10. ABOUT SECTION
+========================================= */
+
+.about {
+  padding: 85px 20px;
+  text-align: center;
+  background: #f8fcf8;
+}
+
+.about h2 {
+  font-size: 30px;
+  color: #193b2d;
+  line-height: 1.4;
+}
+
+.about p {
+  max-width: 650px;
+  margin: 20px auto 0;
+  color: #718078;
+  line-height: 1.8;
+}
+
+.about .disclaimer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #8a948e;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+.footer {
+  padding: 40px 20px;
+  text-align: center;
+  background: #173c2c;
+  color: #ffffff;
+}
+
+.footer h3 {
+  font-size: 21px;
+}
+
+.footer p {
+  margin-top: 12px;
+  color: #c5d8cc;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   12. TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 18px 5%;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    padding: 75px 20px;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .analyzer {
+    margin: 55px auto;
+  }
+
+  .tabs {
+    flex-wrap: wrap;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .categories,
+  .features-section {
+    padding: 65px 5%;
+  }
+
+}
+
+
+/* =========================================
+   13. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 480px) {
+
+  .navbar {
+    justify-content: center;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  .login-btn {
+    padding: 10px 15px;
+  }
+
+  .nav-links {
+    gap: 13px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 65px 18px;
+  }
+
+  .hero h1 {
+    font-size: 33px;
+  }
+
+  .hero-tag {
+    font-size: 10px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .hero-btn {
+    padding: 13px 18px;
+    font-size: 13px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .input-area {
+    padding: 18px;
+  }
+
+  .tab {
+    padding: 11px 13px;
+    font-size: 13px;
+  }
+
+  .about h2 {
+    font-size: 24px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .image-preview {
+    padding: 14px;
+  }
+
+}
+
+
+/* =========================================
+   14. ACCESSIBILITY
+========================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #70c99b;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+}

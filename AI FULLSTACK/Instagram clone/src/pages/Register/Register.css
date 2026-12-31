@@ -1,0 +1,98 @@
+/* ==========================================
+   1. REGISTER PAGE LAYOUT
+========================================== */
+
+/* 1.1 Centered container */
+.register-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    background-color: var(--bg);
+}
+
+/* 1.2 Form card */
+.register-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.register-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+}
+
+.register-header img {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+}
+
+.register-header p {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+
+/* ==========================================
+   2. FORM INPUTS & SUBMIT
+========================================== */
+
+/* 2.1 Form fields */
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.register-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.register-field label {
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.register-field input {
+    padding: 10px 12px;
+    font-size: 0.92rem;
+}
+
+.register-error {
+    padding: 10px;
+    border-radius: var(--radius-sm);
+    color: var(--error);
+    border: 1px solid var(--error);
+    font-size: 0.84rem;
+}
+
+.register-submit {
+    width: 100%;
+    padding: 11px;
+    margin-top: 4px;
+}
+
+.register-footer {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.register-link {
+    color: var(--primary);
+    font-weight: 600;
+}

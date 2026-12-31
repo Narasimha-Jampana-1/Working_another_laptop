@@ -1,0 +1,51 @@
+/* ==========================================
+   1. GLOBAL COLOR VARIABLES
+========================================== */
+
+/* 1.1 UPDATED: SNR COMMERS theme colors with yellow CTA accent */
+:root {
+    --snr-bg: #F8FAFC;
+    --snr-surface: #FFFFFF;
+    --snr-primary: #1E40AF;
+    --snr-primary-hover: #1D4ED8;
+    --snr-secondary: #E2E8F0;
+    --snr-accent: #0F766E;
+    --snr-yellow: #FACC15;
+    --snr-yellow-hover: #EAB308;
+    --snr-yellow-text: #0F172A;
+    --snr-text: #0F172A;
+    --snr-text-muted: #475569;
+    --snr-border: #CBD5E1;
+    --snr-success: #15803D;
+    --snr-error: #B91C1C;
+    --snr-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ==========================================
+   2. GLOBAL RESET & BASE STYLES
+========================================== */
+
+/* 2.1 Box-sizing anni elements ki apply chestundi */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2.2 Body default margin remove chesi font & background set chestundi */
+body {
+    margin: 0;
+    font-family: var(--snr-font);
+    background-color: var(--snr-bg);
+    color: var(--snr-text);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 2.3 Root container full width & height untundi */
+#root {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,612 @@
+[
+  {
+    "id": "s1",
+    "userId": "u1",
+    "type": "text",
+    "media": "",
+    "text": "Quick update from Aarav! Building cool things.",
+    "bgColor": "#3B82F6",
+    "viewedBy": [
+      "u1"
+    ],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-26T01:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-1.svg"
+  },
+  {
+    "id": "s2",
+    "userId": "u2",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-2/720/1280",
+    "text": "",
+    "bgColor": "#E11D48",
+    "viewedBy": [
+      "u1"
+    ],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-26T00:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-2.svg"
+  },
+  {
+    "id": "s3",
+    "userId": "u3",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-3/720/1280",
+    "text": "",
+    "bgColor": "#10B981",
+    "viewedBy": [
+      "u1"
+    ],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T23:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-3.svg"
+  },
+  {
+    "id": "s4",
+    "userId": "u4",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-4/720/1280",
+    "text": "",
+    "bgColor": "#6366F1",
+    "viewedBy": [
+      "u1"
+    ],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T22:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-4.svg"
+  },
+  {
+    "id": "s5",
+    "userId": "u5",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-5/720/1280",
+    "text": "",
+    "bgColor": "#D97706",
+    "viewedBy": [
+      "u1"
+    ],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T21:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-5.svg"
+  },
+  {
+    "id": "s6",
+    "userId": "u6",
+    "type": "text",
+    "media": "",
+    "text": "Quick update from Meera! Building cool things.",
+    "bgColor": "#0EA5E9",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T20:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-6.svg"
+  },
+  {
+    "id": "s7",
+    "userId": "u7",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-7/720/1280",
+    "text": "",
+    "bgColor": "#A855F7",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T19:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-7.svg"
+  },
+  {
+    "id": "s8",
+    "userId": "u8",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-8/720/1280",
+    "text": "",
+    "bgColor": "#22C55E",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T18:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-8.svg"
+  },
+  {
+    "id": "s9",
+    "userId": "u9",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-9/720/1280",
+    "text": "",
+    "bgColor": "#F43F5E",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T17:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-9.svg"
+  },
+  {
+    "id": "s10",
+    "userId": "u10",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-10/720/1280",
+    "text": "",
+    "bgColor": "#737373",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T16:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-10.svg"
+  },
+  {
+    "id": "s11",
+    "userId": "u11",
+    "type": "text",
+    "media": "",
+    "text": "Quick update from Siddharth! Building cool things.",
+    "bgColor": "#3B82F6",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T15:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-11.svg"
+  },
+  {
+    "id": "s12",
+    "userId": "u12",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-12/720/1280",
+    "text": "",
+    "bgColor": "#E11D48",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T14:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-12.svg"
+  },
+  {
+    "id": "s13",
+    "userId": "u13",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-13/720/1280",
+    "text": "",
+    "bgColor": "#10B981",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T13:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-13.svg"
+  },
+  {
+    "id": "s14",
+    "userId": "u14",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-14/720/1280",
+    "text": "",
+    "bgColor": "#6366F1",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T12:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-14.svg"
+  },
+  {
+    "id": "s15",
+    "userId": "u15",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-15/720/1280",
+    "text": "",
+    "bgColor": "#D97706",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T11:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-15.svg"
+  },
+  {
+    "id": "s16",
+    "userId": "u16",
+    "type": "text",
+    "media": "",
+    "text": "Quick update from Pooja! Building cool things.",
+    "bgColor": "#0EA5E9",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T10:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-16.svg"
+  },
+  {
+    "id": "s17",
+    "userId": "u17",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-17/720/1280",
+    "text": "",
+    "bgColor": "#A855F7",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T09:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-17.svg"
+  },
+  {
+    "id": "s18",
+    "userId": "u18",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-18/720/1280",
+    "text": "",
+    "bgColor": "#22C55E",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T08:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-18.svg"
+  },
+  {
+    "id": "s19",
+    "userId": "u19",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-19/720/1280",
+    "text": "",
+    "bgColor": "#F43F5E",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T07:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-19.svg"
+  },
+  {
+    "id": "s20",
+    "userId": "u20",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-20/720/1280",
+    "text": "",
+    "bgColor": "#737373",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T06:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-20.svg"
+  },
+  {
+    "id": "s21",
+    "userId": "u21",
+    "type": "text",
+    "media": "",
+    "text": "Quick update from Dev! Building cool things.",
+    "bgColor": "#3B82F6",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-26T01:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-21.svg"
+  },
+  {
+    "id": "s22",
+    "userId": "u22",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-22/720/1280",
+    "text": "",
+    "bgColor": "#E11D48",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-26T00:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-22.svg"
+  },
+  {
+    "id": "s23",
+    "userId": "u23",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-23/720/1280",
+    "text": "",
+    "bgColor": "#10B981",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T23:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-23.svg"
+  },
+  {
+    "id": "s24",
+    "userId": "u24",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-24/720/1280",
+    "text": "",
+    "bgColor": "#6366F1",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T22:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-24.svg"
+  },
+  {
+    "id": "s25",
+    "userId": "u25",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-25/720/1280",
+    "text": "",
+    "bgColor": "#D97706",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T21:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-25.svg"
+  },
+  {
+    "id": "s26",
+    "userId": "u1",
+    "type": "text",
+    "media": "",
+    "text": "Quick update from Aarav! Building cool things.",
+    "bgColor": "#0EA5E9",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T20:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-26.svg"
+  },
+  {
+    "id": "s27",
+    "userId": "u2",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-27/720/1280",
+    "text": "",
+    "bgColor": "#A855F7",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-25T00:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-27.svg"
+  },
+  {
+    "id": "s28",
+    "userId": "u3",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-28/720/1280",
+    "text": "",
+    "bgColor": "#22C55E",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-24T21:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-28.svg"
+  },
+  {
+    "id": "s29",
+    "userId": "u4",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-29/720/1280",
+    "text": "",
+    "bgColor": "#F43F5E",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-24T18:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-29.svg"
+  },
+  {
+    "id": "s30",
+    "userId": "u5",
+    "type": "image",
+    "media": "https://picsum.photos/seed/snr-story-30/720/1280",
+    "text": "",
+    "bgColor": "#737373",
+    "viewedBy": [],
+    "viewers": [
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "reactions": [],
+    "createdAt": "2026-12-24T15:23:03.404Z",
+    "fallbackMedia": "/images/posts/post-30.svg"
+  }
+]

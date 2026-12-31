@@ -1,0 +1,51 @@
+/* ==========================================
+   1. BLOCKED USERS LAYOUT
+========================================== */
+
+/* 1.1 Main stack */
+.blocked-page {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 640px;
+}
+
+.blocked-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.blocked-card {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.blocked-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.blocked-user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.blocked-user-info img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+}
+
+.blocked-user-info div {
+    display: flex;
+    flex-direction: column;
+}
+
+.blocked-user-info small {
+    color: var(--text-secondary);
+}

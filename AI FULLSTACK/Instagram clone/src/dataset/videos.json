@@ -1,0 +1,387 @@
+[
+  {
+    "id": "v1",
+    "userId": "u1",
+    "category": "Technology",
+    "title": "Technology Reel #1",
+    "caption": "Vertical short clip on technology workflows and creative tips! #reels #technology",
+    "durationSeconds": 15,
+    "colors": [
+      "#0F172A",
+      "#3B82F6",
+      "#38BDF8"
+    ],
+    "likes": [
+      "u1",
+      "u2"
+    ],
+    "likesCount": 210,
+    "commentsCount": 14,
+    "createdAt": "2026-12-25T21:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-1/720/1280"
+  },
+  {
+    "id": "v2",
+    "userId": "u3",
+    "category": "Programming",
+    "title": "Programming Reel #2",
+    "caption": "Vertical short clip on programming workflows and creative tips! #reels #programming",
+    "durationSeconds": 20,
+    "colors": [
+      "#18181B",
+      "#E11D48",
+      "#FB923C"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 297,
+    "commentsCount": 17,
+    "createdAt": "2026-12-25T16:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-2/720/1280"
+  },
+  {
+    "id": "v3",
+    "userId": "u5",
+    "category": "Nature",
+    "title": "Nature Reel #3",
+    "caption": "Vertical short clip on nature workflows and creative tips! #reels #nature",
+    "durationSeconds": 25,
+    "colors": [
+      "#064E3B",
+      "#10B981",
+      "#A7F3D0"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 384,
+    "commentsCount": 20,
+    "createdAt": "2026-12-25T11:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-3/720/1280"
+  },
+  {
+    "id": "v4",
+    "userId": "u7",
+    "category": "Travel",
+    "title": "Travel Reel #4",
+    "caption": "Vertical short clip on travel workflows and creative tips! #reels #travel",
+    "durationSeconds": 30,
+    "colors": [
+      "#312E81",
+      "#6366F1",
+      "#C084FC"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 471,
+    "commentsCount": 23,
+    "createdAt": "2026-12-25T06:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-4/720/1280"
+  },
+  {
+    "id": "v5",
+    "userId": "u9",
+    "category": "Food",
+    "title": "Food Reel #5",
+    "caption": "Vertical short clip on food workflows and creative tips! #reels #food",
+    "durationSeconds": 15,
+    "colors": [
+      "#451A03",
+      "#D97706",
+      "#FDE68A"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 558,
+    "commentsCount": 26,
+    "createdAt": "2026-12-25T01:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-5/720/1280"
+  },
+  {
+    "id": "v6",
+    "userId": "u11",
+    "category": "Photography",
+    "title": "Photography Reel #6",
+    "caption": "Vertical short clip on photography workflows and creative tips! #reels #photography",
+    "durationSeconds": 20,
+    "colors": [
+      "#1E293B",
+      "#0EA5E9",
+      "#E0F2FE"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "likesCount": 645,
+    "commentsCount": 29,
+    "createdAt": "2026-12-24T20:23:03.404Z",
+    "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-6/720/1280"
+  },
+  {
+    "id": "v7",
+    "userId": "u13",
+    "category": "Education",
+    "title": "Education Reel #7",
+    "caption": "Vertical short clip on education workflows and creative tips! #reels #education",
+    "durationSeconds": 25,
+    "colors": [
+      "#3B0764",
+      "#A855F7",
+      "#F472B6"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8"
+    ],
+    "likesCount": 732,
+    "commentsCount": 32,
+    "createdAt": "2026-12-24T15:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-7/720/1280"
+  },
+  {
+    "id": "v8",
+    "userId": "u15",
+    "category": "Sports",
+    "title": "Sports Reel #8",
+    "caption": "Vertical short clip on sports workflows and creative tips! #reels #sports",
+    "durationSeconds": 30,
+    "colors": [
+      "#14532D",
+      "#22C55E",
+      "#FEF08A"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9"
+    ],
+    "likesCount": 819,
+    "commentsCount": 35,
+    "createdAt": "2026-12-24T10:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-8/720/1280"
+  },
+  {
+    "id": "v9",
+    "userId": "u17",
+    "category": "Fashion",
+    "title": "Fashion Reel #9",
+    "caption": "Vertical short clip on fashion workflows and creative tips! #reels #fashion",
+    "durationSeconds": 15,
+    "colors": [
+      "#4C0519",
+      "#F43F5E",
+      "#FECDD3"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10"
+    ],
+    "likesCount": 906,
+    "commentsCount": 38,
+    "createdAt": "2026-12-24T05:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-9/720/1280"
+  },
+  {
+    "id": "v10",
+    "userId": "u19",
+    "category": "Lifestyle",
+    "title": "Lifestyle Reel #10",
+    "caption": "Vertical short clip on lifestyle workflows and creative tips! #reels #lifestyle",
+    "durationSeconds": 20,
+    "colors": [
+      "#171717",
+      "#737373",
+      "#E5E5E5"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7",
+      "u8",
+      "u9",
+      "u10",
+      "u11"
+    ],
+    "likesCount": 993,
+    "commentsCount": 41,
+    "createdAt": "2026-12-24T00:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-10/720/1280"
+  },
+  {
+    "id": "v11",
+    "userId": "u21",
+    "category": "Technology",
+    "title": "Technology Reel #11",
+    "caption": "Vertical short clip on technology workflows and creative tips! #reels #technology",
+    "durationSeconds": 25,
+    "colors": [
+      "#0F172A",
+      "#3B82F6",
+      "#38BDF8"
+    ],
+    "likes": [
+      "u1",
+      "u2"
+    ],
+    "likesCount": 1080,
+    "commentsCount": 44,
+    "createdAt": "2026-12-23T19:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-11/720/1280"
+  },
+  {
+    "id": "v12",
+    "userId": "u23",
+    "category": "Programming",
+    "title": "Programming Reel #12",
+    "caption": "Vertical short clip on programming workflows and creative tips! #reels #programming",
+    "durationSeconds": 30,
+    "colors": [
+      "#18181B",
+      "#E11D48",
+      "#FB923C"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "likesCount": 1167,
+    "commentsCount": 47,
+    "createdAt": "2026-12-23T14:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-12/720/1280"
+  },
+  {
+    "id": "v13",
+    "userId": "u25",
+    "category": "Nature",
+    "title": "Nature Reel #13",
+    "caption": "Vertical short clip on nature workflows and creative tips! #reels #nature",
+    "durationSeconds": 15,
+    "colors": [
+      "#064E3B",
+      "#10B981",
+      "#A7F3D0"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "likesCount": 1254,
+    "commentsCount": 50,
+    "createdAt": "2026-12-23T09:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-13/720/1280"
+  },
+  {
+    "id": "v14",
+    "userId": "u27",
+    "category": "Travel",
+    "title": "Travel Reel #14",
+    "caption": "Vertical short clip on travel workflows and creative tips! #reels #travel",
+    "durationSeconds": 20,
+    "colors": [
+      "#312E81",
+      "#6366F1",
+      "#C084FC"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "likesCount": 1341,
+    "commentsCount": 53,
+    "createdAt": "2026-12-23T04:23:03.404Z",
+    "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-14/720/1280"
+  },
+  {
+    "id": "v15",
+    "userId": "u29",
+    "category": "Food",
+    "title": "Food Reel #15",
+    "caption": "Vertical short clip on food workflows and creative tips! #reels #food",
+    "durationSeconds": 25,
+    "colors": [
+      "#451A03",
+      "#D97706",
+      "#FDE68A"
+    ],
+    "likes": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "likesCount": 1428,
+    "commentsCount": 56,
+    "createdAt": "2026-12-22T23:23:03.404Z",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+    "posterUrl": "https://picsum.photos/seed/snr-reel-15/720/1280"
+  }
+]

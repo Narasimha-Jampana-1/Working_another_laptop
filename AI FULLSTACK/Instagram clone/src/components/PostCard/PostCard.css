@@ -1,0 +1,300 @@
+/* ==========================================
+   1. POST CARD CONTAINER
+========================================== */
+
+/* 1.1 Main article surface */
+.post-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    margin-bottom: 18px;
+}
+
+
+/* ==========================================
+   2. HEADER
+========================================== */
+
+/* 2.1 Header row */
+.post-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+}
+
+.post-author-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.post-author-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-author-meta {
+    display: flex;
+    flex-direction: column;
+}
+
+.post-username-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.9rem;
+}
+
+.post-username {
+    font-weight: 600;
+}
+
+.post-time {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.post-location {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.post-more-btn {
+    padding: 6px;
+    border-radius: var(--radius-full);
+}
+
+.post-more-btn:hover {
+    background-color: var(--hover);
+}
+
+
+/* ==========================================
+   3. MEDIA & CAROUSEL
+========================================== */
+
+/* 3.1 Media container */
+.post-media-wrap {
+    position: relative;
+    background-color: var(--hover);
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    user-select: none;
+}
+
+.post-media-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 3.2 Double-click heart animation */
+.post-heart-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    animation: heart-pop 0.7s ease forwards;
+}
+
+@keyframes heart-pop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    35% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0;
+    }
+}
+
+/* 3.3 Carousel controls */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-btn.prev {
+    left: 10px;
+}
+
+.carousel-btn.next {
+    right: 10px;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 5px;
+}
+
+.carousel-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.45);
+}
+
+.carousel-dot.active {
+    background-color: #ffffff;
+}
+
+
+/* ==========================================
+   4. ACTIONS, CAPTION & COMMENT INPUT
+========================================== */
+
+/* 4.1 Action icons bar */
+.post-actions-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px 6px;
+}
+
+.post-actions-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.post-action-btn {
+    display: inline-flex;
+    align-items: center;
+    color: var(--text-main);
+    transition: transform var(--transition-fast);
+}
+
+.post-action-btn:hover {
+    transform: scale(1.08);
+}
+
+.post-action-btn.liked {
+    color: var(--primary);
+}
+
+.post-action-btn.saved {
+    color: var(--accent);
+}
+
+/* 4.2 Content body */
+.post-content-body {
+    padding: 0 14px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.post-likes-count {
+    font-weight: 700;
+    font-size: 0.875rem;
+}
+
+.post-caption {
+    font-size: 0.9rem;
+}
+
+.post-caption-user {
+    font-weight: 600;
+}
+
+.post-view-comments {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+}
+
+/* 4.3 Inline comment input */
+.post-comment-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    margin-top: 4px;
+}
+
+.post-comment-input {
+    border: none;
+    background: transparent;
+    flex: 1;
+    font-size: 0.875rem;
+    padding: 4px 0;
+}
+
+.post-comment-input:focus {
+    outline: none;
+}
+
+.post-comment-submit {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.post-comment-submit:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   5. MODAL OPTION LISTS
+========================================== */
+
+/* 5.1 Vertical options stack */
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.option-item {
+    padding: 11px 12px;
+    text-align: left;
+    border-radius: var(--radius-sm);
+    font-size: 0.92rem;
+    font-weight: 500;
+}
+
+.option-item:hover {
+    background-color: var(--hover);
+}
+
+.option-item.danger {
+    color: var(--error);
+    font-weight: 600;
+}
+
+.modal-form-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.modal-form-stack textarea,
+.modal-form-stack select {
+    padding: 10px;
+    font-size: 0.9rem;
+}

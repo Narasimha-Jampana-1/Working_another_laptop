@@ -1,0 +1,157 @@
+/* ==========================================
+   1. HOME TWO-COLUMN LAYOUT
+========================================== */
+
+/* 1.1 Main grid wrapper */
+.home-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 560px) 320px;
+    justify-content: center;
+    gap: 28px;
+}
+
+.home-feed-col {
+    min-width: 0;
+}
+
+
+/* ==========================================
+   2. STORIES STRIP & FEED TABS
+========================================== */
+
+/* 2.1 Horizontal stories bar */
+.stories-strip {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    overflow-x: auto;
+    margin-bottom: 16px;
+}
+
+.add-story-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    width: 72px;
+    flex-shrink: 0;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.add-story-circle {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    border: 2px dashed var(--primary);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--hover);
+}
+
+/* 2.2 Feed tabs */
+.feed-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.feed-tab-btn {
+    flex: 1;
+    padding: 9px 14px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background-color: var(--surface);
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+
+.feed-tab-btn.active {
+    background-color: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+
+/* ==========================================
+   3. DESKTOP RIGHT PANEL
+========================================== */
+
+/* 3.1 Sticky right sidebar */
+.home-right-col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: sticky;
+    top: 24px;
+    align-self: start;
+}
+
+.right-account-card,
+.right-suggestions-card {
+    padding: 14px;
+}
+
+.quick-switch-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+}
+
+.quick-switch-label {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.quick-switch-pill {
+    font-size: 0.72rem;
+    padding: 3px 8px;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--border);
+}
+
+.quick-switch-pill.active {
+    background-color: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+.suggestions-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.suggestions-header h3 {
+    font-size: 0.9rem;
+}
+
+.suggestions-header a {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+
+/* ==========================================
+   4. RESPONSIVE BREAKPOINTS
+========================================== */
+
+/* 4.1 Hide right panel on <= 1024px */
+@media (max-width: 1024px) {
+    .home-layout {
+        grid-template-columns: minmax(0, 560px);
+    }
+
+    .home-right-col {
+        display: none;
+    }
+}

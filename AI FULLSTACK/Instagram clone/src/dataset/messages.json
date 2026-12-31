@@ -1,0 +1,772 @@
+[
+  {
+    "id": "conv1",
+    "isGroup": false,
+    "name": "Ananya Reddy",
+    "participants": [
+      "u1",
+      "u2"
+    ],
+    "pinned": true,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 1,
+    "messages": [
+      {
+        "id": "m0_1",
+        "senderId": "u2",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": "p1",
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-26T00:23:03.404Z"
+      },
+      {
+        "id": "m0_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-26T01:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv2",
+    "isGroup": false,
+    "name": "Vikram Patel",
+    "participants": [
+      "u1",
+      "u3"
+    ],
+    "pinned": true,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 2,
+    "messages": [
+      {
+        "id": "m1_1",
+        "senderId": "u3",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T23:23:03.404Z"
+      },
+      {
+        "id": "m1_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-26T01:23:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv3",
+    "isGroup": false,
+    "name": "Diya Nair",
+    "participants": [
+      "u1",
+      "u4"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 3,
+    "messages": [
+      {
+        "id": "m2_1",
+        "senderId": "u4",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-25T22:23:03.404Z"
+      },
+      {
+        "id": "m2_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-26T00:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv4",
+    "isGroup": false,
+    "name": "Rohan Verma",
+    "participants": [
+      "u1",
+      "u5"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 1,
+    "messages": [
+      {
+        "id": "m3_1",
+        "senderId": "u5",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T21:23:03.404Z"
+      },
+      {
+        "id": "m3_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-26T00:23:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv5",
+    "isGroup": false,
+    "name": "Meera Iyer",
+    "participants": [
+      "u1",
+      "u6"
+    ],
+    "pinned": false,
+    "muted": true,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m4_1",
+        "senderId": "u6",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-25T20:23:03.404Z"
+      },
+      {
+        "id": "m4_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T23:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv6",
+    "isGroup": false,
+    "name": "Karthik Rao",
+    "participants": [
+      "u1",
+      "u7"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m5_1",
+        "senderId": "u7",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": "p6",
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T19:23:03.404Z"
+      },
+      {
+        "id": "m5_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T23:23:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv7",
+    "isGroup": false,
+    "name": "Sneha Kapoor",
+    "participants": [
+      "u1",
+      "u8"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m6_1",
+        "senderId": "u8",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-25T18:23:03.404Z"
+      },
+      {
+        "id": "m6_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T22:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv8",
+    "isGroup": false,
+    "name": "Arjun Mehta",
+    "participants": [
+      "u1",
+      "u9"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m7_1",
+        "senderId": "u9",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T17:23:03.404Z"
+      },
+      {
+        "id": "m7_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T22:23:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv9",
+    "isGroup": false,
+    "name": "Priya Joshi",
+    "participants": [
+      "u1",
+      "u10"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m8_1",
+        "senderId": "u10",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-25T16:23:03.404Z"
+      },
+      {
+        "id": "m8_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T21:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv10",
+    "isGroup": false,
+    "name": "Siddharth Kulkarni",
+    "participants": [
+      "u1",
+      "u11"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m9_1",
+        "senderId": "u11",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T15:23:03.404Z"
+      },
+      {
+        "id": "m9_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T21:23:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv11",
+    "isGroup": false,
+    "name": "Kavya Menon",
+    "participants": [
+      "u1",
+      "u12"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m10_1",
+        "senderId": "u12",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": "p11",
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-25T14:23:03.404Z"
+      },
+      {
+        "id": "m10_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T20:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv12",
+    "isGroup": false,
+    "name": "Aditya Gupta",
+    "participants": [
+      "u1",
+      "u13"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m11_1",
+        "senderId": "u13",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T13:23:03.404Z"
+      },
+      {
+        "id": "m11_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T20:23:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv13",
+    "isGroup": false,
+    "name": "Nisha Bhat",
+    "participants": [
+      "u1",
+      "u14"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m12_1",
+        "senderId": "u14",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-25T12:23:03.404Z"
+      },
+      {
+        "id": "m12_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T19:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv14",
+    "isGroup": false,
+    "name": "Rahul Choudhary",
+    "participants": [
+      "u1",
+      "u15"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m13_1",
+        "senderId": "u15",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T11:23:03.404Z"
+      },
+      {
+        "id": "m13_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T19:23:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv15",
+    "isGroup": false,
+    "name": "Pooja Das",
+    "participants": [
+      "u1",
+      "u16"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m14_1",
+        "senderId": "u16",
+        "text": "Hey! Loved your recent post on SNR Social.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-25T10:23:03.404Z"
+      },
+      {
+        "id": "m14_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T18:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv16",
+    "isGroup": true,
+    "name": "Creators Squad #1",
+    "participants": [
+      "u1",
+      "u7",
+      "u9",
+      "u10"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m15_1",
+        "senderId": "u7",
+        "text": "Hey team! Ready for the weekend photo walk?",
+        "image": null,
+        "sharedPostId": "p16",
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T09:23:03.404Z"
+      },
+      {
+        "id": "m15_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T18:23:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv17",
+    "isGroup": true,
+    "name": "Creators Squad #2",
+    "participants": [
+      "u1",
+      "u8",
+      "u10",
+      "u11"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m16_1",
+        "senderId": "u8",
+        "text": "Hey team! Ready for the weekend photo walk?",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-25T08:23:03.404Z"
+      },
+      {
+        "id": "m16_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T17:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv18",
+    "isGroup": true,
+    "name": "Creators Squad #3",
+    "participants": [
+      "u1",
+      "u9",
+      "u11",
+      "u2"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m17_1",
+        "senderId": "u9",
+        "text": "Hey team! Ready for the weekend photo walk?",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T07:23:03.404Z"
+      },
+      {
+        "id": "m17_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T17:23:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv19",
+    "isGroup": true,
+    "name": "Creators Squad #4",
+    "participants": [
+      "u1",
+      "u10",
+      "u2",
+      "u3"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": false,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m18_1",
+        "senderId": "u10",
+        "text": "Hey team! Ready for the weekend photo walk?",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [
+          "❤️"
+        ],
+        "edited": false,
+        "createdAt": "2026-12-25T06:23:03.404Z"
+      },
+      {
+        "id": "m18_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T16:53:03.404Z"
+      }
+    ]
+  },
+  {
+    "id": "conv20",
+    "isGroup": true,
+    "name": "Creators Squad #5",
+    "participants": [
+      "u1",
+      "u11",
+      "u3",
+      "u4"
+    ],
+    "pinned": false,
+    "muted": false,
+    "archived": true,
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m19_1",
+        "senderId": "u11",
+        "text": "Hey team! Ready for the weekend photo walk?",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T05:23:03.404Z"
+      },
+      {
+        "id": "m19_2",
+        "senderId": "u1",
+        "text": "Thanks! Really appreciate the feedback.",
+        "image": null,
+        "sharedPostId": null,
+        "replyToId": null,
+        "reactions": [],
+        "edited": false,
+        "createdAt": "2026-12-25T16:23:03.404Z"
+      }
+    ]
+  }
+]

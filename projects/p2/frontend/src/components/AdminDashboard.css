@@ -1,0 +1,613 @@
+/* ==========================================
+   1. USER DASHBOARD PAGE
+========================================== */
+
+/* 1.1 Common element sizing */
+
+.ud-page,
+.ud-page * {
+    box-sizing: border-box;
+}
+
+
+/* 1.2 Dashboard background */
+
+.ud-page {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #F1F5F9;
+    color: #1E293B;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ==========================================
+   2. NAVBAR
+========================================== */
+
+/* 2.1 Blue navbar and yellow accent border */
+
+.ud-navbar {
+    background-color: #2563EB;
+    border-bottom: 4px solid #FBBF24;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 4%;
+}
+
+
+/* 2.2 Company name styling */
+
+.ud-logo {
+    color: #FFFFFF;
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+
+/* 2.3 Search bar styling */
+
+.ud-search {
+    flex: 1;
+    min-width: 200px;
+    max-width: 550px;
+    padding: 13px 16px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    color: #1E293B;
+    background-color: #FFFFFF;
+}
+
+
+/* 2.4 Search focus indicator */
+
+.ud-search:focus {
+    border-color: #FBBF24;
+    outline: 2px solid #FBBF24;
+}
+
+
+/* 2.5 Navbar actions alignment */
+
+.ud-nav-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+/* 2.6 Common navbar button styling */
+
+.ud-nav-actions button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* 2.7 Cart button yellow colour */
+
+.ud-cart-button {
+    background-color: #FBBF24;
+    color: #1E293B;
+}
+
+
+/* 2.8 Profile and logout buttons */
+
+.ud-profile-button,
+.ud-logout-button {
+    background-color: #FFFFFF;
+    color: #2563EB;
+}
+
+
+/* 2.9 Navbar button hover effect */
+
+.ud-nav-actions button:hover {
+    opacity: 0.9;
+}
+
+
+/* ==========================================
+   3. CART AND PROFILE PREVIEW
+========================================== */
+
+/* 3.1 Preview panel background */
+
+.ud-quick-panel {
+    background-color: #FFFFFF;
+    margin: 20px 4%;
+    padding: 20px;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    border-left: 5px solid #FBBF24;
+}
+
+
+/* 3.2 Cart items alignment */
+
+.ud-cart-item {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+
+/* 3.3 Close panel button */
+
+.ud-close-button {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   4. CATEGORY NAVIGATION
+========================================== */
+
+/* 4.1 Categories horizontal layout */
+
+.ud-categories {
+    display: flex;
+    gap: 12px;
+    padding: 15px 4%;
+    background-color: #FFFFFF;
+    overflow-x: auto;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+
+/* 4.2 Category button styling */
+
+.ud-category {
+    padding: 10px 20px;
+    background-color: #F1F5F9;
+    color: #1E293B;
+    border: none;
+    border-radius: 7px;
+    white-space: nowrap;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+/* 4.3 Selected category styling */
+
+.ud-category.active-category {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+
+/* 4.4 Category hover effect */
+
+.ud-category:not(.active-category):hover {
+    background-color: #DBEAFE;
+}
+
+
+/* ==========================================
+   5. MAIN CONTAINER AND BANNER
+========================================== */
+
+/* 5.1 Main page width */
+
+.ud-main {
+    width: 92%;
+    max-width: 1450px;
+    margin: auto;
+    padding: 25px 0;
+}
+
+
+/* 5.2 Shopping banner layout */
+
+.ud-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: #DBEAFE;
+    border-left: 6px solid #FBBF24;
+    border-radius: 14px;
+    padding: 40px;
+    margin-bottom: 30px;
+}
+
+
+/* 5.3 Banner heading */
+
+.ud-banner h2 {
+    color: #1E40AF;
+    font-size: 32px;
+    margin: 0 0 12px;
+}
+
+
+/* 5.4 Banner description */
+
+.ud-banner p {
+    color: #1E293B;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+/* 5.5 Shop Now button */
+
+.ud-shop-button {
+    background-color: #FBBF24;
+    border: none;
+    color: #1E293B;
+    padding: 12px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* 5.6 Shop Now hover effect */
+
+.ud-shop-button:hover {
+    background-color: #F59E0B;
+}
+
+
+/* 5.7 Shopping banner icon */
+
+.ud-banner-icon {
+    font-size: 90px;
+}
+
+
+/* ==========================================
+   6. PRODUCT SECTION
+========================================== */
+
+/* 6.1 Product heading and count alignment */
+
+.ud-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+
+/* 6.2 Product section heading */
+
+.ud-section-heading h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+
+/* 6.3 Total filtered products count */
+
+.ud-section-heading p {
+    color: #64748B;
+    margin: 0;
+}
+
+
+/* 6.4 Responsive product cards grid */
+
+.ud-product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+
+/* ==========================================
+   7. PRODUCT CARD
+========================================== */
+
+/* 7.1 Individual product card */
+
+.ud-product-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px #00000008;
+    transition: 0.3s;
+}
+
+
+/* 7.2 Product card hover effect */
+
+.ud-product-card:hover {
+    border-color: #2563EB;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #00000010;
+}
+
+
+/* 7.3 Product image container */
+
+.ud-image-container {
+    height: 210px;
+    padding: 15px;
+    background-color: #F8FAFC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #64748B;
+}
+
+
+/* 7.4 Product image sizing */
+
+.ud-product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* ==========================================
+   8. PRODUCT INFORMATION
+========================================== */
+
+/* 8.1 Product information layout */
+
+.ud-product-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 18px;
+}
+
+
+/* 8.2 Product category text */
+
+.ud-product-category {
+    color: #2563EB;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+
+/* 8.3 Product name styling */
+
+.ud-product-info h3 {
+    color: #1E293B;
+    font-size: 19px;
+    margin: 0 0 10px;
+    overflow-wrap: anywhere;
+}
+
+
+/* 8.4 Product description styling */
+
+.ud-description {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0 0 15px;
+    overflow-wrap: anywhere;
+}
+
+
+/* 8.5 Product price styling */
+
+.ud-price {
+    color: #1E293B;
+    font-size: 24px;
+    margin: auto 0 10px;
+}
+
+
+/* 8.6 Available stock status */
+
+.ud-available {
+    color: #15803D;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* 8.7 Out of stock status */
+
+.ud-unavailable {
+    color: #B91C1C;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* 8.8 In-cart information */
+
+.ud-in-cart {
+    color: #2563EB;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   9. ADD TO CART BUTTON
+========================================== */
+
+/* 9.1 Main yellow shopping action */
+
+.ud-add-cart {
+    width: 100%;
+    padding: 12px;
+    background-color: #FBBF24;
+    color: #1E293B;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+/* 9.2 Add to Cart hover effect */
+
+.ud-add-cart:hover:not(:disabled) {
+    background-color: #F59E0B;
+}
+
+
+/* 9.3 Stock unavailable button styling */
+
+.ud-add-cart:disabled {
+    background-color: #E2E8F0;
+    color: #64748B;
+    cursor: not-allowed;
+}
+
+
+/* 9.4 Keyboard focus indicator */
+
+.ud-page button:focus-visible {
+    outline: 3px solid #2563EB;
+    outline-offset: 3px;
+}
+
+
+/* ==========================================
+   10. EMPTY PRODUCT STATE
+========================================== */
+
+/* 10.1 No products found container */
+
+.ud-empty {
+    background-color: #FFFFFF;
+    padding: 45px 20px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+}
+
+
+/* 10.2 Empty state description */
+
+.ud-empty p {
+    color: #64748B;
+}
+
+
+/* ==========================================
+   11. FOOTER
+========================================== */
+
+/* 11.1 Footer background and alignment */
+
+.ud-footer {
+    background-color: #1E293B;
+    border-top: 4px solid #FBBF24;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* 11.2 Footer company name */
+
+.ud-footer h3 {
+    color: #FBBF24;
+    margin: 0 0 10px;
+}
+
+
+/* 11.3 Copyright text */
+
+.ud-footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   12. MOBILE RESPONSIVE DESIGN
+========================================== */
+
+/* 12.1 Tablet and mobile screen adjustments */
+
+@media (max-width: 768px) {
+
+    /* 12.1.1 Navbar wrapping */
+
+    .ud-navbar {
+        justify-content: center;
+        padding: 16px;
+    }
+
+    /* 12.1.2 Search bar complete row occupy chestundi */
+
+    .ud-search {
+        min-width: 0;
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    /* 12.1.3 Banner size adjustment */
+
+    .ud-banner {
+        padding: 25px;
+    }
+
+    /* 12.1.4 Banner heading size */
+
+    .ud-banner h2 {
+        font-size: 24px;
+    }
+
+    /* 12.1.5 Banner icon size */
+
+    .ud-banner-icon {
+        font-size: 45px;
+    }
+
+    /* 12.1.6 Product grid adjustment */
+
+    .ud-product-grid {
+        grid-template-columns: repeat(
+            auto-fill,
+            minmax(150px, 1fr)
+        );
+        gap: 12px;
+    }
+
+    /* 12.1.7 Product image height */
+
+    .ud-image-container {
+        height: 160px;
+    }
+
+    /* 12.1.8 Product information padding */
+
+    .ud-product-info {
+        padding: 12px;
+    }
+}

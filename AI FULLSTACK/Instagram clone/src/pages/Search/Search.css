@@ -1,0 +1,84 @@
+/* ==========================================
+   1. SEARCH PAGE LAYOUT
+========================================== */
+
+/* 1.1 Main stack */
+.search-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.search-idle-grid,
+.search-results {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.search-section {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.search-section h2 {
+    font-size: 1rem;
+}
+
+.search-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.clear-history-btn {
+    color: var(--primary);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.search-muted {
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+}
+
+/* 1.2 Recent search chips */
+.recent-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.recent-chip {
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    background-color: var(--hover);
+    border: 1px solid var(--border);
+    font-size: 0.84rem;
+}
+
+/* 1.3 Tabs and post thumbnails */
+.search-tabs {
+    display: flex;
+    gap: 8px;
+}
+
+.search-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+}
+
+.search-post-tile {
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: var(--radius-sm);
+}
+
+.search-post-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

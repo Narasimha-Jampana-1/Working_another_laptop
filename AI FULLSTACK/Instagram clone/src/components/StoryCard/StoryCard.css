@@ -1,0 +1,53 @@
+/* ==========================================
+   1. STORY CARD BUTTON
+========================================== */
+
+/* 1.1 Compact vertical story trigger */
+.story-card-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    width: 72px;
+    flex-shrink: 0;
+}
+
+/* 1.2 Ring indicator */
+.story-ring {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    padding: 2.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 1.2.1 Unviewed gradient ring */
+.story-ring.unviewed {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+}
+
+/* 1.2.2 Viewed muted ring */
+.story-ring.viewed {
+    background: var(--border);
+}
+
+/* 1.3 Avatar inside ring */
+.story-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--surface);
+}
+
+/* 1.4 Truncated username label */
+.story-username {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    max-width: 70px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

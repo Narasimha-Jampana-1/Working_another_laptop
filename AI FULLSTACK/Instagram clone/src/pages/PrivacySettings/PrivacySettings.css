@@ -1,0 +1,49 @@
+/* ==========================================
+   1. PRIVACY SETTINGS LAYOUT
+========================================== */
+
+/* 1.1 Main stack */
+.privacy-page {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 680px;
+}
+
+.privacy-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.privacy-demo-note {
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+}
+
+.privacy-card {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.privacy-card h2 {
+    font-size: 0.98rem;
+}
+
+.privacy-card select {
+    padding: 9px 12px;
+}
+
+.privacy-toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.92rem;
+}
+
+.privacy-muted-empty {
+    color: var(--text-secondary);
+    font-size: 0.86rem;
+}

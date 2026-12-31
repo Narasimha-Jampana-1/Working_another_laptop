@@ -1,0 +1,645 @@
+// //k
+
+// import { useState } from "react"
+
+// first time 
+
+// //import the react
+
+// import react from 'react'
+
+// //make the required data on a website
+// //here make the header
+// function Header(){
+//   return <h1>Kail Matha</h1>
+// }
+
+// // it is a main to run the all methods like the main method 
+// function App(){
+// return(
+//   <div>
+//     <Header />
+//   </div>
+// );
+// }
+
+// //here export
+// export default App;
+
+
+
+
+
+
+// // second time 
+// // here the supermarket project
+// // import react from 'react' no need to install 
+
+// // import the css
+// import "./App.css"
+
+
+
+// //import the compones means another files into the App file
+// import Header from './components/Header';
+// import Products from './components/Product';
+// import ProductsCard from './components/ProductCard';
+// import Footer from './components/Footer'
+// import ProductStatus from './components/ProductStatus';
+// import Dashboard from './components/Dashboard';
+
+// //here write the const data
+// // const products=["Rice","Wheat","Milk","Peanutbutter","Eggs"] //it just product name i want product names and prices and all ithat why i use the objects in the array
+// const products=[
+//   {
+//   name:"Rice",
+//   price:100,
+//   quantity:"1kg",
+//   expiredate:"3months",
+//   discount:"50% OFF",
+//   stock:1,
+//   image:"./images/rice.avif"
+
+//   },
+//    {
+//   name:"Wheat",
+//   price:150,
+//   quantity:"1kg",
+//   expiredate:"3months",
+//   discount:"20% OFF",
+//   stock:3,
+//   image: "./images/wheat.jpg"
+
+//   },
+//    {
+//   name:"Milk",
+//   price:50,
+//   quantity:"1Liter",
+//   expiredate:"3days",
+//   discount:"10% OFF",
+//   stock:5,
+//   image: "./images/milk.jpg"
+
+//   },
+//    {
+//   name:"Peanutbutter",
+//   price:300,
+//   quantity:"1kg",
+//   expiredate:"3months",
+//   discount:"50% OFF",
+//   stock:2,
+//   image: "./images/peanutbutter.jpg"
+
+//   },
+//    {
+//   name:"Bread",
+//   price:20,
+//   quantity:"250gm",
+//   expiredate:"10days",
+//   discount:"60% OFF",
+//   stock:0,
+//   image: "./images/bread.jpg"
+
+//   },
+//    {
+//   name:"Peanuts",
+//   price:50,
+//   quantity:"1kg",
+//   expiredate:"3months",
+//   discount:"70% OFF",
+//   stock:6,
+//   image: "./images/peanuts.jpg"
+
+//   }
+// ]
+// function App(){
+//   return(
+//     <div>
+//       <Header />
+
+//  <Dashboard products={products} />
+
+//       <h2>Avaliable Items</h2>
+//       {/* here print the avaliable products */}
+//       {products.map((item,i)=>
+
+//       <ProductsCard
+//       key={i}
+//       name={item.name}
+//       price={item.price}
+//       quantity={item.quantity}
+//       expiredate={item.expiredate}
+//       discount={item.discount}
+//       stock={item.stock}
+//       image={item.image}
+     
+//       />
+//       )}
+     
+//       <br />
+//       <Footer />
+//     </div>
+//   )
+// }
+// export default App;
+
+
+//third time
+
+// // import 
+// import {useState} from 'react'
+
+// import "./App.css"
+// // //import the compones means another files into the App file
+// import Header from './components/Header';
+// import Products from './components/Product';
+// import ProductsCard from './components/ProductCard';
+// import Footer from './components/Footer'
+// import ProductStatus from './components/ProductStatus';
+// import Dashboard from './components/Dashboard';
+
+
+//  const products=[
+//   {
+//   name:"Rice",
+//   price:100,
+//   quantity:"1kg",
+//   expiredate:"3months",
+//   discount:"50% OFF",
+//   stock:1,
+//   image:"./images/rice.avif"
+
+//   },
+//    {
+//   name:"Wheat",
+//   price:150,
+//   quantity:"1kg",
+//   expiredate:"3months",
+//   discount:"20% OFF",
+//   stock:3,
+//   image: "./images/wheat.jpg"
+
+//   },
+//    {
+//   name:"Milk",
+//   price:50,
+//   quantity:"1Liter",
+//   expiredate:"3days",
+//   discount:"10% OFF",
+//   stock:5,
+//   image: "./images/milk.jpg"
+
+//   },
+//    {
+//   name:"Peanutbutter",
+//   price:300,
+//   quantity:"1kg",
+//   expiredate:"3months",
+//   discount:"50% OFF",
+//   stock:2,
+//   image: "./images/peanutbutter.jpg"
+
+//   },
+//    {
+//   name:"Bread",
+//   price:20,
+//   quantity:"250gm",
+//   expiredate:"10days",
+//   discount:"",
+//   stock:0,
+//   image: "./images/bread.jpg"
+
+//   },
+//    {
+//   name:"Peanuts",
+//   price:50,
+//   quantity:"1kg",
+//   expiredate:"3months",
+//   discount:"70% OFF",
+//   stock:6,
+//   image: "./images/peanuts.jpg"
+
+//   }
+// ]
+
+
+
+// //see the count
+// function App(){
+//   const [count,setcount]=useState(0);
+
+//   return(
+//     <div>
+//       <Header  />
+//       <h1>Your cart items:{count}</h1>
+//       <h3>See the changing count </h3>
+//       <h1>count:{count}</h1>
+
+//     <button onClick={()=> setcount(count+1)}>Add to cart</button>
+
+//      <button onClick={()=> setcount(Math.max(0,count-1))}>remove to card</button>
+
+
+// {/* {name,price,quantity,category,expiredate,discount,stock,image} */}
+// {products.map((item,i)=>
+//     <ProductsCard 
+//     name={item.name}
+//     price={item.price}
+//     quantity={item.quantity}
+//     expiredate={item.expiredate}
+//     discount={item.discount}
+//     stock={item.stock}
+//     image={item.image}
+//     AddToCard={()=>setcount(count=>count+1)}
+    
+//     />
+
+//     )}
+// <Footer />
+
+//     </div>
+
+   
+//   )
+// }
+// export default App;
+
+
+
+// //fourth time 
+
+// //import
+// import { useState } from "react";
+
+// //import css
+// import "./App.css"
+
+// function App(){
+//   const [count,newcount]=useState(0);
+//   const [currentname,newname]=useState("Narasimha");
+//   const [oldstatus,newstatus]=useState("open")
+
+
+// // here increase and decrese and reset the count of the card 
+// function AddToCard(){
+//   newcount(prev=>prev+1);
+// }
+// function  RemoveToCard(){
+//   newcount(prev=> Math.max(0,prev-1));
+// }
+// function ResetCount(){
+//   newcount(0);
+// }
+
+// // here change and reset the name of the user 
+// function changename(){
+//   newname("Jampana");
+// }
+// function resetname(){
+//   newname("Narasimha");
+// }
+
+
+// // shop change and reset status 
+// function shopstatus(){
+//   newstatus("close");
+// }
+// function resetstatus(){
+//   newstatus("open");
+// }
+
+//   return(
+//     <div>
+
+
+
+//     <h2>Name:{currentname}</h2>
+
+// {/* here change the name by clicking the chnage button  */}
+// <button onClick={changename}>changename</button>
+// <button onClick={resetname}>resetname</button>
+// <br />
+
+
+
+//  <h3>shopStatus:{oldstatus}</h3>
+
+// {/* shopStatus change here by clicking  */}
+// <button onClick={shopstatus}>change the shop status</button>
+// <button onClick={resetstatus}>reset the shop status</button>
+// <br />
+
+
+//  {/* //increase count */}
+//     <h4>count:{count}</h4>
+
+
+//     {/* //increase count */}
+//     <button onClick={AddToCard}>AddToCard</button>
+
+//     {/* //decrease count */}
+//     <button onClick={RemoveToCard}>RemoveToCard</button>
+
+//     {/* //resert count */}
+
+//     <button onClick={ResetCount}>ResetCard</button>
+
+//     </div>
+//   )
+
+// }
+// export default App;
+
+
+
+// topic: Object lo customer name update cheyyadam
+
+
+// import {useState} from 'react'
+
+// const oldcustomerdetails={
+//   name:"Narasimha",
+//   age:20,
+//   college:"RGM"
+// }
+
+
+
+// // fifth way 
+// function App(){
+// const [customer,changecustomer]=useState(oldcustomerdetails)
+
+//   // 1.Object lo customer name update cheyyadam
+//   function changename(){
+//    changecustomer(prev=>({
+//       ...prev,
+//       name:"Jampana"
+   
+//    })
+//   )
+//   }
+
+
+//   // 2.Object lo customer age update cheyyadam
+// function changeage(){
+//   changecustomer(prev=>({
+//     ...prev,
+//     age:21
+//   })
+//   )
+// }
+
+//   // 3.Object lo customer college update cheyyadam
+//   function changecollege(){
+//     changecustomer(prev=>({
+//       ...prev,
+//       college:"LPU"
+//     }))
+//   }
+
+
+
+
+
+
+//   function resetdetails(){
+//     changecustomer(oldcustomerdetails)
+//   }
+
+
+
+// return(
+//   <div>
+// <h1>Learning the Usestate</h1>
+// <div>
+//   <h3>Customer Details: </h3>
+// <p>Name:{customer.name}</p>
+// <p>Age:{customer.age}</p>
+// <p>College:{customer.college}</p>
+// </div>
+
+// <button onClick={changename}>change the name</button>
+// <button onClick={changeage}>change age</button>
+// <button onClick={changecollege}>change college</button>
+// <br />
+// <button onClick={resetdetails}>reset the details</button>
+
+
+//   </div>
+// )
+// }
+// export default App;
+
+
+
+
+//  Array lo product add cheyyadam
+//topic: array updating using useSate()
+
+// import { useState } from "react";
+
+// //main function/component
+// function App(){
+//   const arr=[
+//  "Rice",
+//     "Wheat",
+//     "Milk"
+//   ]
+//   const [products,newproducts]=useState(arr)
+
+// //change the products
+// function changeproducts(){
+//   newproducts(prev=>([...prev,"Apples","Bananas"]))
+// }
+
+// function resetproducts(){
+//   newproducts(arr);
+// }
+
+//   return(
+//     <div>
+//        <h1>Hello Narasimha you are rockit now</h1>
+//        <h3>products List</h3>
+
+//        {products.map((item,index)=>(
+//          <p>index={index} {item}</p>))}
+
+// <button onClick={changeproducts}>change products</button>
+// <button onClick={resetproducts}>reset the products</button>
+//     </div>
+//   )
+// }
+// export default App;
+
+
+
+
+
+// // topic: Array nunchi product remove cheyyadam
+// import { useState } from "react";
+
+// //main function/component
+// function App(){
+//   const arr=[
+//  "Rice",
+//     "Wheat",
+//     "Milk"
+//   ]
+//   const [products,newproducts]=useState(arr)
+
+// //change the products
+// function changeproducts(){
+//   newproducts(prev=>([...prev,"Apples","Bananas"]))
+// }
+// function resetproducts(){
+//   newproducts(arr);
+// }
+// function removemilk(){
+//   newproducts(prev=>prev.filter(item=>item!=="Milk"))
+// }
+// function removewheat(){
+// newproducts(prev=>prev.filter(item=>item !=="Wheat"))
+// }
+
+//   return(
+//     <div>
+//        <h1>Hello Narasimha you are rockit now</h1>
+//        <h3>products List</h3>
+
+//        {products.map((item,index)=>(
+//          <p>index={index} {item}</p>))}
+
+// <button onClick={changeproducts}>change products</button>
+// <br />
+// <button onClick={removemilk}>remove milk</button>
+// <button onClick={removewheat}>remove wheat</button>
+// <br />
+// <button onClick={resetproducts}>reset the products</button>
+//     </div>
+//   )
+// }
+// export default App;
+
+
+
+
+//topic:  Shop status toggle cheyyadam
+//topic:  Shop status toggle cheyyadam
+// import { useState } from "react";
+
+// //main function/component
+// function App(){
+// const [shop,setshop]=useState(true);
+// function shopstatus(){
+//   setshop(prev=>!prev)
+// }
+
+//   return(
+//     <div>
+//       <h1>Narasimha Smart Supermarket</h1>
+//       <h3>{ shop? "shop is live":"shop is reat"}</h3>
+//         <button onClick={shopstatus}>change the shopstatus</button>
+//     </div>
+//   )
+// }
+// export default App;
+
+
+
+/** same that my logic but code form chart gpt
+import { useState } from "react";
+
+//main function/component
+
+import "./App.css";
+
+function App(){
+
+  const [shop,setshop] = useState(true);
+
+  function shopstatus(){
+    setshop(prev => !prev);
+  }
+
+  return(
+    <div className="container">
+
+      <h1>🛒 Narasimha Smart Supermarket</h1>
+
+      <div className="shopcard">
+
+        <div className="shopicon">🏪</div>
+
+        <p>Current Shop Status</p>
+
+        <h3 className={shop ? "open" : "closed"}>
+          {shop ? "SHOP IS OPEN" : "SHOP IS CLOSED"}
+        </h3>
+
+        <p>
+          {shop ? "Welcome to our supermarket!"
+                : "Please visit again!"}
+        </p>
+
+        <button
+          className={shop ? "openbtn" : "closedbtn"}
+          onClick={shopstatus}
+        >
+          {shop ? "Close Shop" : "Open Shop"}
+        </button>
+
+      </div>
+
+      <footer>Smart Supermarket | Store Management</footer>
+
+    </div>
+  )
+}
+
+export default App;
+
+
+
+
+relate css given ok
+ */
+
+/**
+// same time both 
+// topic: Total products calculate cheyyadam
+//topic:  Reset Everything button implement cheyyadam
+
+import { useState } from "react";
+
+function App(){
+  const products=["Milk","rice","wheat"]
+  const[item,setitem]=useState(products);
+
+  const total_items=item.length;
+  function removemilk(){
+    setitem(prev=>prev.filter(items=>items!=="Milk"));
+  }
+  function reset(){
+    setitem(products);
+  }
+return(
+  <div>
+  <h1>Welcome Narasimha Smart Supermarket </h1>
+  {
+    item.map((itm,index)=>(
+      <p>index: {index} item:{itm}</p>
+    ))
+  }
+
+    <button onClick={removemilk}>remove milk</button>
+    <button onClick={reset}>reset the products</button>
+    <br />
+      <h3>total_items: {total_items}</h3>
+  </div>
+
+
+)
+}
+export default App;
+
+ */

@@ -1,0 +1,24 @@
+/* ==========================================
+   1. ERROR BOUNDARY FALLBACK
+========================================== */
+
+/* 1.1 Centered error card styling */
+.error-boundary-box {
+    max-width: 440px;
+    margin: 80px auto;
+    padding: 32px;
+    text-align: center;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+/* 1.2 Error description text */
+.error-boundary-box p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}

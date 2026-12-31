@@ -1,0 +1,208 @@
+/* ==========================================
+   1. SHORT VIDEOS SNAP CONTAINER
+========================================== */
+
+/* 1.1 Centered vertical feed */
+.reels-page {
+    display: flex;
+    justify-content: center;
+}
+
+.reels-snap-container {
+    width: 100%;
+    max-width: 420px;
+    height: calc(100vh - 64px);
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+}
+
+.reel-slide {
+    position: relative;
+    height: 100%;
+    scroll-snap-align: start;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+/* 1.2 Background full-bleed HTML5 video layer */
+.reel-video-player {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.reel-tap-area,
+.reel-actions-rail,
+.reel-bottom-info {
+    z-index: 2;
+}
+
+
+/* ==========================================
+   2. REEL TAP TARGET & ACTIONS RAIL
+========================================== */
+
+/* 2.1 Center play/pause overlay */
+.reel-tap-area {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.reel-visual-badge {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.reel-cat-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.reel-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+/* 2.2 Right vertical actions */
+.reel-actions-rail {
+    position: absolute;
+    right: 12px;
+    bottom: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.reel-action-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    font-size: 0.75rem;
+    color: #ffffff;
+}
+
+.reel-action-btn.liked {
+    color: var(--primary);
+}
+
+
+/* ==========================================
+   3. CREATOR INFO & PROGRESS
+========================================== */
+
+/* 3.1 Bottom overlay */
+.reel-bottom-info {
+    padding: 16px 64px 14px 16px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.reel-creator-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.reel-creator-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.92rem;
+}
+
+.reel-creator-link img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.reel-follow-btn {
+    border: 1px solid #ffffff;
+    padding: 3px 10px;
+    border-radius: var(--radius-sm);
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.reel-caption {
+    font-size: 0.85rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.reel-caption.expanded {
+    -webkit-line-clamp: unset;
+}
+
+.reel-progress-track {
+    height: 3px;
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.reel-progress-bar {
+    height: 100%;
+    background-color: #ffffff;
+    transition: width 0.1s linear;
+}
+
+.reel-comments-drawer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.reel-comments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 240px;
+    overflow-y: auto;
+}
+
+.reel-comment-item {
+    font-size: 0.88rem;
+}
+
+.reel-comment-form {
+    display: flex;
+    gap: 8px;
+}
+
+.reel-comment-form input {
+    flex: 1;
+    padding: 8px 10px;
+}

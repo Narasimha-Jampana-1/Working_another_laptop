@@ -1,0 +1,229 @@
+/* ==========================================
+   1. DELIVERY PAGE LAYOUT
+========================================== */
+
+/* 1.1 Main wrapper */
+.del-page {
+    min-height: 100vh;
+    background-color: var(--snr-bg);
+    color: var(--snr-text);
+}
+
+/* 1.2 Topbar */
+.del-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    background-color: var(--snr-primary);
+    color: #FFFFFF;
+}
+
+/* 1.3 Logo */
+.del-logo {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+/* 1.4 Back button */
+.del-back-btn {
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* 1.5 Main container */
+.del-main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* ==========================================
+   2. PANELS & ADDRESS LIST
+========================================== */
+
+/* 2.1 Two-column checkout layout */
+.del-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+/* 2.2 White panels */
+.del-panel,
+.del-confirm-card {
+    background-color: var(--snr-surface);
+    border: 1px solid var(--snr-border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* 2.3 Section titles */
+.del-title {
+    margin: 0 0 14px;
+    font-size: 18px;
+}
+
+.del-subtitle {
+    margin: 20px 0 10px;
+    font-size: 15px;
+}
+
+/* 2.4 Muted helper text */
+.del-muted {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: var(--snr-text-muted);
+}
+
+/* 2.5 Error banner */
+.del-error {
+    margin-bottom: 16px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background-color: #FEF2F2;
+    border: 1px solid #FECACA;
+    color: var(--snr-error);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* 2.6 Address radio list */
+.del-address-list,
+.del-payment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* 2.7 Address & payment option cards */
+.del-address-card,
+.del-payment-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid var(--snr-border);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* ==========================================
+   3. FORM & ACTIONS
+========================================== */
+
+/* 3.1 New address form */
+.del-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* 3.2 Two-column city/pincode row */
+.del-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* 3.3 Text input */
+.del-input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid var(--snr-border);
+    border-radius: 8px;
+}
+
+/* 3.4 Divider & summary */
+.del-divider {
+    border: none;
+    border-top: 1px solid var(--snr-border);
+    margin: 16px 0;
+}
+
+.del-summary-row,
+.del-summary-total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.del-summary-total {
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+/* 3.5 Yellow Place Order button */
+.del-yellow-btn {
+    padding: 11px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--snr-yellow-text);
+    background-color: var(--snr-yellow);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.del-yellow-btn.is-full {
+    width: 100%;
+}
+
+/* 3.6 Secondary button */
+.del-secondary-btn {
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--snr-text);
+    background-color: var(--snr-secondary);
+    border: 1px solid var(--snr-border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 3.7 Confirmation card */
+.del-confirm-card {
+    max-width: 560px;
+    margin: 24px auto;
+    text-align: center;
+}
+
+.del-confirm-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: #ECFDF5;
+    color: var(--snr-success);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.del-confirm-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* ==========================================
+   4. RESPONSIVE DESIGN
+========================================== */
+
+/* 4.1 Mobile stack */
+@media (max-width: 780px) {
+    .del-layout,
+    .del-form-row {
+        grid-template-columns: 1fr;
+    }
+}

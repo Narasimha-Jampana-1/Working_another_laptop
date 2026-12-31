@@ -1,0 +1,212 @@
+/* ==========================================
+   1. PROFILE PAGE LAYOUT
+========================================== */
+
+/* 1.1 Main wrapper */
+.prof-page {
+    min-height: 100vh;
+    background-color: var(--snr-bg);
+    color: var(--snr-text);
+}
+
+/* 1.2 Topbar */
+.prof-topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 24px;
+    background-color: var(--snr-primary);
+    color: #FFFFFF;
+}
+
+/* 1.3 Logo */
+.prof-logo {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+/* 1.4 Topbar buttons */
+.prof-top-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.prof-back-btn,
+.prof-logout-btn {
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* 1.5 Main container */
+.prof-main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ==========================================
+   2. PROFILE PANELS & LISTS
+========================================== */
+
+/* 2.1 White panel */
+.prof-panel {
+    background-color: var(--snr-surface);
+    border: 1px solid var(--snr-border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* 2.2 Headings */
+.prof-title {
+    margin: 0 0 8px;
+    font-size: 22px;
+}
+
+.prof-subtitle {
+    margin: 0 0 12px;
+    font-size: 18px;
+}
+
+/* 2.3 Text helpers */
+.prof-meta,
+.prof-muted {
+    margin: 0;
+    font-size: 14px;
+    color: var(--snr-text-muted);
+}
+
+.prof-success {
+    margin: 10px 0 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--snr-success);
+}
+
+/* 2.4 Edit name form */
+.prof-form {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.prof-label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.prof-form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.prof-input {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid var(--snr-border);
+    border-radius: 8px;
+}
+
+/* 2.5 Yellow save button */
+.prof-yellow-btn {
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--snr-yellow-text);
+    background-color: var(--snr-yellow);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 2.6 Address & order lists */
+.prof-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.prof-item-card {
+    padding: 12px;
+    border: 1px solid var(--snr-border);
+    border-radius: 8px;
+    background-color: var(--snr-bg);
+}
+
+.prof-order-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.prof-status-pill {
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    background-color: #ECFDF5;
+    color: var(--snr-success);
+}
+
+/* 2.7 NEW: Cancelled status pill & simulated tracking bar */
+.prof-status-pill.is-cancel {
+    background-color: #FEF2F2;
+    color: var(--snr-error);
+}
+
+.prof-track-bar {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.prof-track-step {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background-color: var(--snr-secondary);
+    color: var(--snr-text-muted);
+}
+
+.prof-track-step.is-done {
+    background-color: var(--snr-primary);
+    color: #FFFFFF;
+}
+
+.prof-cancel-btn {
+    margin-top: 10px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--snr-error);
+    background-color: #FEF2F2;
+    border: 1px solid #FECACA;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   3. RESPONSIVE DESIGN
+========================================== */
+
+/* 3.1 Mobile form stack */
+@media (max-width: 560px) {
+    .prof-form-row {
+        flex-direction: column;
+    }
+}

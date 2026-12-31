@@ -1,0 +1,9 @@
+/* ==========================================
+   1. PROTECTED ROUTE WRAPPER
+========================================== */
+
+/* 1.1 Full width container */
+.protected-route-wrapper {
+    width: 100%;
+    min-height: 100vh;
+}

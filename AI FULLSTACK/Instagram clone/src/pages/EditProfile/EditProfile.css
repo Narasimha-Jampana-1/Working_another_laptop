@@ -1,0 +1,95 @@
+/* ==========================================
+   1. EDIT PROFILE LAYOUT
+========================================== */
+
+/* 1.1 Main grid */
+.edit-profile-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.edit-profile-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.edit-profile-form,
+.edit-preview-card {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.edit-avatar-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.edit-avatar-row img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.edit-avatar-btn {
+    cursor: pointer;
+}
+
+.edit-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.edit-field label {
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.edit-field input,
+.edit-field textarea {
+    padding: 9px 12px;
+}
+
+.edit-actions-row {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.edit-error {
+    color: var(--error);
+    border: 1px solid var(--error);
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+}
+
+.edit-preview-card {
+    align-items: center;
+    text-align: center;
+}
+
+.preview-avatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.edit-preview-card p {
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 767px) {
+    .edit-profile-grid {
+        grid-template-columns: 1fr;
+    }
+}

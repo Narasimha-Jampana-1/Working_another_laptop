@@ -1,0 +1,567 @@
+/* ==========================================
+   1. USER DASHBOARD PAGE
+========================================== */
+
+/* 1.1 Main page wrapper */
+.ud-page {
+    min-height: 100vh;
+    background-color: var(--snr-bg);
+    color: var(--snr-text);
+}
+
+/* 1.2 Screen-reader only label helper */
+.ud-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+/* ==========================================
+   2. NAVBAR & SEARCH
+========================================== */
+
+/* 2.1 Top blue shopping navbar */
+.ud-navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 24px;
+    background-color: var(--snr-primary);
+    color: #FFFFFF;
+}
+
+/* 2.2 Brand + user greeting */
+.ud-brand-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* 2.3 Brand badge */
+.ud-logo {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
+/* 2.4 UPDATED: User greeting button */
+.ud-user-tag {
+    font-size: 12px;
+    font-weight: 600;
+    color: #FFFFFF;
+    padding: 4px 10px;
+    border: none;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.16);
+    cursor: pointer;
+}
+
+/* 2.5 Search box container */
+.ud-search-box {
+    flex: 1;
+    min-width: 220px;
+    max-width: 460px;
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 4px 6px 4px 12px;
+}
+
+/* 2.6 Search input */
+.ud-search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: var(--snr-text);
+}
+
+/* 2.7 Yellow search button */
+.ud-search-btn {
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--snr-yellow-text);
+    background-color: var(--snr-yellow);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* 2.8 Search button hover */
+.ud-search-btn:hover {
+    background-color: var(--snr-yellow-hover);
+}
+
+/* 2.9 Right navbar actions */
+.ud-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* 2.10 UPDATED: Wishlist & Profile buttons */
+.ud-pill-badge {
+    padding: 6px 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.14);
+    cursor: pointer;
+}
+
+/* 2.11 UPDATED: Cart button */
+.ud-cart-badge {
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--snr-accent);
+    cursor: pointer;
+}
+
+/* 2.12 Logout button */
+.ud-logout-btn {
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   3. CATEGORY FILTER BAR
+========================================== */
+
+/* 3.1 Category horizontal strip */
+.ud-category-bar {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 12px 24px;
+    background-color: var(--snr-surface);
+    border-bottom: 1px solid var(--snr-border);
+}
+
+/* 3.2 Category pill button */
+.ud-cat-btn {
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--snr-text);
+    background-color: var(--snr-secondary);
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* 3.3 Active category pill */
+.ud-cat-btn.is-active {
+    color: #FFFFFF;
+    background-color: var(--snr-primary);
+}
+
+/* ==========================================
+   4. HERO & STATUS BANNER
+========================================== */
+
+/* 4.1 Main content container */
+.ud-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 24px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 4.2 Hero deals banner */
+.ud-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 22px 24px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--snr-primary), var(--snr-accent));
+    color: #FFFFFF;
+}
+
+/* 4.3 Hero kicker */
+.ud-hero-kicker {
+    margin: 0 0 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    opacity: 0.85;
+}
+
+/* 4.4 Hero heading */
+.ud-hero-title {
+    margin: 0 0 4px;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+/* 4.5 Hero subtitle */
+.ud-hero-subtitle {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.92;
+}
+
+/* 4.6 Yellow hero CTA button */
+.ud-hero-btn {
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--snr-yellow-text);
+    background-color: var(--snr-yellow);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 4.7 Hero button hover */
+.ud-hero-btn:hover {
+    background-color: var(--snr-yellow-hover);
+}
+
+/* 4.8 Status alert banner */
+.ud-status-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background-color: #ECFDF5;
+    border: 1px solid #A7F3D0;
+    color: var(--snr-success);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* 4.9 Status dismiss button */
+.ud-status-close {
+    background: none;
+    border: none;
+    color: var(--snr-success);
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   5. PRODUCT GRID & CARDS
+========================================== */
+
+/* 5.1 Responsive product grid */
+.ud-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+/* 5.2 Individual product card */
+.ud-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--snr-surface);
+    border: 1px solid var(--snr-border);
+    border-radius: 12px;
+    padding: 14px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* 5.3 Card hover lift */
+.ud-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+/* 5.4 UPDATED: Product image container */
+.ud-card-thumb {
+    position: relative;
+    height: 150px;
+    padding: 8px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #F8FAFC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 5.4.1 UPDATED: Product image fit without cropping */
+.ud-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* 5.5 Category/product badge */
+.ud-card-badge {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: var(--snr-primary);
+}
+
+/* 5.6 Wishlist heart button */
+.ud-wish-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    border: 1px solid var(--snr-border);
+    background-color: #FFFFFF;
+    color: var(--snr-text-muted);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 5.7 Saved wishlist state */
+.ud-wish-btn.is-saved {
+    color: var(--snr-error);
+}
+
+/* 5.8 Card body spacing */
+.ud-card-body {
+    margin-top: 12px;
+}
+
+/* 5.9 Product title */
+.ud-card-title {
+    margin: 0 0 6px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--snr-text);
+}
+
+/* 5.10 Rating & stock row */
+.ud-rating-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+}
+
+/* 5.11 Green rating pill */
+.ud-rating-pill {
+    padding: 2px 6px;
+    border-radius: 4px;
+    background-color: var(--snr-success);
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+/* 5.12 Review count */
+.ud-review-count {
+    color: var(--snr-text-muted);
+}
+
+/* 5.13 Stock label */
+.ud-stock-text {
+    margin-left: auto;
+    color: var(--snr-text-muted);
+    font-weight: 600;
+}
+
+/* 5.14 Price row */
+.ud-price-row {
+    margin-top: 10px;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+/* 5.15 Current price */
+.ud-price {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--snr-text);
+}
+
+/* 5.16 Original price strikethrough */
+.ud-original-price {
+    font-size: 13px;
+    color: var(--snr-text-muted);
+    text-decoration: line-through;
+}
+
+/* 5.17 Discount label */
+.ud-discount {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--snr-success);
+}
+
+/* 5.18 Card action buttons row */
+.ud-card-actions {
+    margin-top: 14px;
+    display: flex;
+    gap: 8px;
+}
+
+/* 5.19 Add to Cart button */
+.ud-add-cart-btn {
+    flex: 1;
+    padding: 9px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFFFFF;
+    background-color: var(--snr-primary);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 5.20 Yellow Buy Now button */
+.ud-buy-now-btn {
+    flex: 1;
+    padding: 9px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--snr-yellow-text);
+    background-color: var(--snr-yellow);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 5.21 Buy Now hover */
+.ud-buy-now-btn:hover:not(:disabled) {
+    background-color: var(--snr-yellow-hover);
+}
+
+/* 5.22 Disabled button state */
+.ud-add-cart-btn:disabled,
+.ud-buy-now-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* 5.23 Empty state card */
+.ud-empty-state {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: var(--snr-surface);
+    border: 1px dashed var(--snr-border);
+    border-radius: 12px;
+}
+
+/* 5.24 Reset filter button */
+.ud-reset-btn {
+    margin-top: 12px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--snr-yellow-text);
+    background-color: var(--snr-yellow);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 5.25 UPDATED: Results count & filter toolbar */
+.ud-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.ud-results-meta {
+    font-size: 13px;
+    color: var(--snr-text-muted);
+}
+
+.ud-filter-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.ud-select {
+    padding: 7px 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--snr-text);
+    background-color: var(--snr-surface);
+    border: 1px solid var(--snr-border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.ud-clickable {
+    cursor: pointer;
+}
+
+/* 5.26 NEW: Load more pagination container */
+.ud-load-more-wrap {
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+/* 5.27 NEW: Yellow Load More button */
+.ud-load-more-btn {
+    padding: 11px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--snr-yellow-text);
+    background-color: var(--snr-yellow);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 5.28 NEW: Load More hover */
+.ud-load-more-btn:hover {
+    background-color: var(--snr-yellow-hover);
+}
+
+/* ==========================================
+   6. RESPONSIVE DESIGN
+========================================== */
+
+/* 6.1 Tablet grid */
+@media (max-width: 960px) {
+    .ud-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 6.2 Mobile screen adjustments */
+@media (max-width: 600px) {
+    /* 6.2.1 Compact navbar & main padding */
+    .ud-navbar,
+    .ud-category-bar,
+    .ud-main {
+        padding-inline: 14px;
+    }
+
+    /* 6.2.2 Single column product cards on small screens */
+    .ud-product-grid {
+        grid-template-columns: 1fr;
+    }
+}

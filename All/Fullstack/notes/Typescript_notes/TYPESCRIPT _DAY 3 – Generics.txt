@@ -1,0 +1,686 @@
+# DAY 3 – TYPESCRIPT Generics
+## Generics, Type Constraints, Generic Class, Interface, Function and Queue
+
+**Learning level:** Beginner  
+**Goal:** Understand the concepts, write code independently, and revise easily.
+
+---
+
+# 1. What are Generics?
+
+### Definition
+
+Generics allow us to create reusable classes, interfaces and functions that can work with different data types while maintaining type safety.
+
+**Simple meaning:**
+
+Generics ante oka class or function ni different data types tho reuse chesukovachu.
+
+### Without Generics
+
+```typescript
+class Student {
+    name: string;
+    age: number;
+    phoneNumber: number;
+
+    constructor(name: string, age: number, phoneNumber: number) {
+        this.name = name;
+        this.age = age;
+        this.phoneNumber = phoneNumber;
+    }
+}
+
+let obj = new Student("Narasimha", 20, 8500033205);
+
+console.log(obj.name);
+console.log(obj.age);
+console.log(obj.phoneNumber);
+```
+
+### Problem
+
+Here, we have fixed the data types:
+
+- `name` → string
+- `age` → number
+- `phoneNumber` → number
+
+If we want a reusable component with different data types, Generics can help.
+
+### Generic syntax
+
+```typescript
+<T>
+```
+
+Here, `T` is a type parameter. It acts as a placeholder for a data type.
+
+You can also use names like `A`, `B`, `U`, etc.
+
+---
+
+# 2. Generic Class
+
+### Definition
+
+A Generic Class allows us to create a class that works with different data types.
+
+### Syntax
+
+```typescript
+class ClassName<A, B> {
+    // properties and methods
+}
+```
+
+### Example – Student Class
+
+```typescript
+class Student<A, B> {
+
+    name!: A;
+    age!: B;
+    phoneNumber!: B;
+
+    constructor(name: A, age: B, phoneNumber: B) {
+        this.name = name;
+        this.age = age;
+        this.phoneNumber = phoneNumber;
+    }
+}
+
+let obj = new Student<string, number>(
+    "Narasimha",
+    20,
+    8500033205
+);
+
+console.log(obj.name);
+console.log(obj.age);
+console.log(obj.phoneNumber);
+```
+
+### Output
+
+```text
+Narasimha
+20
+8500033205
+```
+
+### Understand the code
+
+| Code | Meaning |
+|---|---|
+| `Student<A, B>` | Generic class with two type parameters |
+| `A` | First data type placeholder |
+| `B` | Second data type placeholder |
+| `name!: A` | Name uses type A |
+| `age!: B` | Age uses type B |
+| `Student<string, number>` | A becomes string, B becomes number |
+
+**Important: What is `!`?**
+
+```typescript
+name!: A;
+```
+
+`!` is called a definite assignment assertion.
+
+It tells TypeScript that this property will be initialized later. In our example, the constructor initializes it.
+
+It does not change the actual data type.
+
+### Mentor PDF Example – LunchBox
+
+```typescript
+class LunchBox<T> {
+    food: T;
+
+    constructor(value: T) {
+        this.food = value;
+    }
+}
+
+const numberBox = new LunchBox<number>(10);
+console.log(numberBox.food);
+
+const stringBox = new LunchBox<string>("hello");
+console.log(stringBox.food);
+```
+
+**Output**
+
+```text
+10
+hello
+```
+
+Notice: Same class, different data types!
+
+---
+
+# 3. Generic Interface
+
+### Definition
+
+A Generic Interface allows us to define a structure that can work with different data types.
+
+An interface defines the structure of an object. We cannot directly create an object using `new` with an interface.
+
+### Syntax
+
+```typescript
+interface InterfaceName<A, B> {
+    property1: A;
+    property2: B;
+}
+```
+
+### Example – Student Address
+
+```typescript
+interface Address {
+    village: string;
+    mandal: string;
+    district: string;
+}
+
+interface Student<A, B, O> {
+    name: A;
+    age: B;
+    address: O;
+}
+
+let obj: Student<string, number, Address> = {
+    name: "Narasimha",
+    age: 20,
+
+    address: {
+        village: "Sarapalli",
+        mandal: "Mydukur",
+        district: "Kadapa"
+    }
+};
+
+console.log(obj.name);
+console.log(obj.age);
+console.log(obj.address.village);
+console.log(obj.address.mandal);
+console.log(obj.address.district);
+```
+
+### Output
+
+```text
+Narasimha
+20
+Sarapalli
+Mydukur
+Kadapa
+```
+
+### Understand
+
+| Type parameter | Actual type |
+|---|---|
+| `A` | string |
+| `B` | number |
+| `O` | Address |
+
+**Important:** In your original code, you used `{}` for the address type. It is better to use the `Address` interface because it clearly defines the required properties.
+
+### Mentor PDF Example – Bank Interface
+
+```typescript
+interface Bank<T, U, V> {
+    firstName: T;
+    IFSCCode: U;
+    mobileNO: V;
+}
+
+const bank: Bank<string, string, number> = {
+    firstName: "Sikindar",
+    IFSCCode: "IDIB000N082",
+    mobileNO: 9494704282
+};
+
+console.log(bank);
+```
+
+**Output**
+
+```text
+{
+  firstName: "Sikindar",
+  IFSCCode: "IDIB000N082",
+  mobileNO: 9494704282
+}
+```
+
+---
+
+# 4. Generic Function
+
+### Definition
+
+A Generic Function allows us to create a reusable function that can work with different data types.
+
+### Normal Function
+
+```typescript
+function display(value: number) {
+    console.log(value);
+}
+
+display(100);
+```
+
+This function accepts only numbers.
+
+### Generic Function Syntax
+
+```typescript
+function functionName<T>(value: T): T {
+    return value;
+}
+```
+
+### Example 1 – Generic Display
+
+```typescript
+function display<T>(value: T): T {
+    return value;
+}
+
+console.log(display<number>(100));
+console.log(display<string>("Hello"));
+console.log(display<boolean>(true));
+```
+
+**Output**
+
+```text
+100
+Hello
+true
+```
+
+One function can work with different types!
+
+### Example 2 – Generic Reverse Function (Mentor PDF)
+
+```typescript
+function reverse<T>(items: T[]): T[] {
+    return items.reverse();
+}
+
+console.log(reverse<number>([1, 2, 3]));
+
+console.log(reverse<string>(["a", "b", "c"]));
+```
+
+**Output**
+
+```text
+[3, 2, 1]
+["c", "b", "a"]
+```
+
+---
+
+# 5. Generic Constraints
+
+### Definition
+
+Constraints are rules that restrict which data types can be used with a generic type parameter.
+
+Simple ga cheppalante, Generic lo ye data types allow cheyyalo rules set cheyyadam.
+
+### Syntax
+
+```typescript
+<T extends number>
+```
+
+Here, `T` can only be a type that satisfies the number constraint.
+
+### Example 1 – Number Constraint
+
+```typescript
+function add<A extends number>(a: A, b: A): number {
+    return Number(a) + Number(b);
+}
+
+console.log(add<number>(10, 20));
+```
+
+**Output**
+
+```text
+30
+```
+
+Here:
+
+- `A` is a generic type.
+- `extends number` restricts A to number-compatible types.
+- `Number()` ensures numeric addition.
+
+### Example 2 – Number or String Constraint
+
+```typescript
+class Queue<T extends number | string> {
+
+    private items: T[] = [];
+
+    enqueue(item: T) {
+        this.items.push(item);
+    }
+
+    dequeue(): T | undefined {
+        return this.items.shift();
+    }
+}
+
+const numberQueue = new Queue<number>();
+
+numberQueue.enqueue(10);
+numberQueue.enqueue(20);
+
+console.log(numberQueue.dequeue());
+
+const stringQueue = new Queue<string>();
+
+stringQueue.enqueue("Hello");
+stringQueue.enqueue("World");
+
+console.log(stringQueue.dequeue());
+```
+
+**Output**
+
+```text
+10
+Hello
+```
+
+Here:
+
+- `T extends number | string` allows only numbers or strings.
+- `|` means OR.
+- `private items` stores the queue elements.
+- `T | undefined` means the result may be an element or `undefined` if the queue is empty.
+
+---
+
+# 6. Queue Data Structure
+
+### Definition
+
+A Queue is a linear data structure that follows the FIFO principle.
+
+**FIFO = First In, First Out**
+
+Meaning: First vachina element first remove avutundi.
+
+### Real-Life Example
+
+Imagine a ticket counter:
+
+- First person enters the queue.
+- Second person enters after them.
+- First person gets the ticket first.
+
+### Queue Operations
+
+| Operation | Meaning | JavaScript/TypeScript method |
+|---|---|---|
+| Add | Add at the end | `push()` |
+| Remove | Remove from the beginning | `shift()` |
+| Print | Display all elements | `console.log()` |
+
+### Queue Diagram
+
+```text
+Initially:
+
+FRONT                 REAR
+  ↓                     ↓
+[10] [20] [30] [40] [50]
+
+Add 100:
+
+[10] [20] [30] [40] [50] [100]
+
+Remove:
+
+[20] [30] [40] [50] [100]
+  ↑
+ First element 10 removed
+```
+
+### Your Queue Program
+
+```typescript
+// Here we make Queue
+
+class Queue {
+
+    qu: number[];
+
+    constructor(val: number[]) {
+        this.qu = val;
+    }
+
+    // Add element
+    add(value: number) {
+        this.qu.push(value);
+    }
+
+    // Remove first element
+    remove() {
+        this.qu.shift();
+    }
+
+    // Print queue
+    print() {
+        console.log(this.qu);
+    }
+}
+
+var obj = new Queue([1, 2, 3, 4, 5]);
+
+// Current queue
+obj.print();
+
+// Add element
+obj.add(100);
+obj.print();
+
+// Remove an element
+obj.remove();
+obj.print();
+```
+
+### Output
+
+```text
+[1, 2, 3, 4, 5]
+[1, 2, 3, 4, 5, 100]
+[2, 3, 4, 5, 100]
+```
+
+### Important Array Methods
+
+| Method | Function |
+|---|---|
+| `push()` | Adds element at the end |
+| `pop()` | Removes element from the end |
+| `shift()` | Removes element from the beginning |
+| `unshift()` | Adds element at the beginning |
+
+**Remember:** `shift()` removes the first element. `pop()` removes the last element. `unshift()` adds at the beginning.
+
+---
+
+# 7. Generic Queue vs Normal Queue
+
+### Normal Queue
+
+```typescript
+class Queue {
+    items: number[] = [];
+
+    add(value: number) {
+        this.items.push(value);
+    }
+}
+```
+
+This queue accepts only numbers.
+
+### Generic Queue
+
+```typescript
+class Queue<T> {
+    items: T[] = [];
+
+    add(value: T) {
+        this.items.push(value);
+    }
+}
+
+let q1 = new Queue<number>();
+q1.add(10);
+
+let q2 = new Queue<string>();
+q2.add("Hello");
+```
+
+This queue can work with different data types.
+
+---
+
+# 8. Difference Between Generic Class, Interface and Function
+
+| Concept | Purpose | Example |
+|---|---|---|
+| Generic Class | Reusable class | `class Box<T>` |
+| Generic Interface | Reusable object structure | `interface Student<T>` |
+| Generic Function | Reusable function | `function display<T>()` |
+| Generic Constraint | Restricts allowed types | `<T extends number>` |
+
+### Easy memory trick
+
+- Class → Object and properties
+- Interface → Structure and rules
+- Function → Reusable operation
+- Constraint → Type restriction
+
+---
+
+# 9. Important Corrections and Points to Remember
+
+1. Generics are not just another way to declare variables. They are reusable type parameters.
+2. `T`, `A`, `B`, `U` are naming choices. They are not special keywords.
+3. `!` is used for definite assignment assertion.
+4. An interface defines a structure; it cannot be instantiated using `new`.
+5. `extends` in generics is used to apply a type constraint.
+6. TypeScript can often infer the generic type automatically, so writing `<string>` or `<number>` every time is optional when the type is clear.
+7. `shift()` removes the first element, `pop()` removes the last element.
+8. Your original Queue class was a normal number queue. The PDF's Queue example is a generic queue with a constraint.
+
+---
+
+# 10. Interview Questions
+
+**Q1. What are Generics in TypeScript?**
+
+Generics allow us to create reusable classes, interfaces and functions that work with different data types while maintaining type safety.
+
+**Q2. What is a generic class?**
+
+A class that accepts type parameters and works with different data types.
+
+**Q3. What is a generic interface?**
+
+An interface that uses type parameters to define reusable object structures.
+
+**Q4. What is a generic function?**
+
+A function that accepts generic type parameters and works with different data types.
+
+**Q5. What is a generic constraint?**
+
+A rule that restricts the types that can be passed to a generic type parameter.
+
+**Q6. What does `T extends number` mean?**
+
+It restricts T to number-compatible types.
+
+**Q7. What is FIFO?**
+
+First In, First Out. The first inserted element is the first one removed.
+
+**Q8. Difference between `push()` and `shift()`?**
+
+`push()` adds an element at the end. `shift()` removes the first element.
+
+---
+
+# 11. Practice Programs
+
+Try these without looking at the answers.
+
+**Program 1 – Generic Function**
+
+Create a generic function called `display()` that accepts a number, string and boolean.
+
+**Program 2 – Generic Class**
+
+Create a generic class called `Box<T>` with one property called `value`. Create one number box and one string box.
+
+**Program 3 – Generic Interface**
+
+Create an interface called `Employee<T, U>` with `name` and `salary`. Create an employee object.
+
+**Program 4 – Generic Constraint**
+
+Create a generic function that accepts only numbers and returns their sum.
+
+**Program 5 – Queue**
+
+Create a queue with `[10, 20, 30]`. Add `40`, remove the first element and print the final queue.
+
+**Program 6 – Generic Queue**
+
+Create a generic queue that accepts both strings and numbers using `T extends number | string`.
+
+---
+
+# 12. One-Page Quick Revision
+
+| Topic | Syntax / Keyword | Remember |
+|---|---|---|
+| Generics | `<T>` | Type placeholder |
+| Generic Class | `class Box<T>` | Reusable class |
+| Generic Interface | `interface Data<T>` | Reusable structure |
+| Generic Function | `function test<T>()` | Reusable function |
+| Constraint | `T extends number` | Restrict data types |
+| Union Constraint | `T extends number \| string` | Number OR string |
+| Array | `T[]` | Array of type T |
+| Queue Add | `push()` | Add at end |
+| Queue Remove | `shift()` | Remove at beginning |
+| FIFO | First In, First Out | First added, first removed |
+
+## Final Revision
+
+Today's main concept:
+
+**Generics = Reusability + Type Safety + Flexibility**
+
+Day 3 lo nuvvu nerchukunna main concepts: Generic Class, Generic Interface, Generic Function, Constraints and Queue.
+
+**My advice:** First Generic Class and Function ni own ga type cheyyi. Tarvatha Generic Interface and Generic Queue practice cheyyi. Code chusi copy cheyyadam kanna, chudakunda write cheyyadam important!

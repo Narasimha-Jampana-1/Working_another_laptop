@@ -1,0 +1,62 @@
+/* ==========================================
+   1. COMMENTS PAGE LAYOUT
+========================================== */
+
+/* 1.1 Main stack */
+.comments-page {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 680px;
+}
+
+.comments-top-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.comments-post-summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+}
+
+.comments-post-summary img {
+    width: 54px;
+    height: 54px;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+}
+
+.comments-composer {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.comments-reply-tag {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--primary);
+}
+
+.comments-input-group {
+    display: flex;
+    gap: 8px;
+}
+
+.comments-input-group input {
+    flex: 1;
+    padding: 9px 12px;
+}
+
+.comments-list-card {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}

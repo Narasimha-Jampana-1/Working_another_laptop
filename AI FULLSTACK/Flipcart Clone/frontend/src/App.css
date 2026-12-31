@@ -1,0 +1,102 @@
+/* ==========================================
+   1. APP SHELL LAYOUT
+========================================== */
+
+/* 1.1 Main vertical flex wrapper */
+.app-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--snr-bg);
+}
+
+/* ==========================================
+   2. TOP NAVIGATION BAR
+========================================== */
+
+/* 2.1 Topbar container */
+.app-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    background-color: var(--snr-surface);
+    border-bottom: 1px solid var(--snr-border);
+}
+
+/* 2.2 Brand logo text */
+.app-logo {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--snr-primary);
+    letter-spacing: 0.04em;
+}
+
+/* 2.3 Navigation buttons group */
+.app-nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* 2.4 Default nav button */
+.app-nav-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--snr-text);
+    background-color: var(--snr-secondary);
+    border: 1px solid var(--snr-border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 2.5 Active page nav button */
+.app-nav-btn.is-active {
+    color: #FFFFFF;
+    background-color: var(--snr-primary);
+    border-color: var(--snr-primary);
+}
+
+/* ==========================================
+   3. DEMO SESSION BANNER
+========================================== */
+
+/* 3.1 Logged-in card */
+.app-session-box {
+    margin: 48px auto;
+    max-width: 440px;
+    width: calc(100% - 32px);
+    padding: 28px 24px;
+    text-align: center;
+    background-color: var(--snr-surface);
+    border: 1px solid var(--snr-border);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* 3.2 Logout button */
+.app-logout-btn {
+    margin-top: 16px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background-color: var(--snr-error);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   4. RESPONSIVE DESIGN
+========================================== */
+
+/* 4.1 Mobile topbar adjustments */
+@media (max-width: 600px) {
+    /* 4.1.1 Stack logo and buttons cleanly */
+    .app-topbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 16px;
+    }
+}

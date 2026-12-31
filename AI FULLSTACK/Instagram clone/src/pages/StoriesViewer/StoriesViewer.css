@@ -1,0 +1,204 @@
+/* ==========================================
+   1. STORIES VIEWER FULLSCREEN
+========================================== */
+
+/* 1.1 Dark backdrop */
+.story-viewer-backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: #09090b;
+    z-index: 1100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+}
+
+/* 1.2 Vertical 9:16 frame */
+.story-viewer-frame {
+    width: 100%;
+    max-width: 420px;
+    height: min(92vh, 760px);
+    background-color: #141417;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    color: #ffffff;
+}
+
+
+/* ==========================================
+   2. PROGRESS & HEADER
+========================================== */
+
+/* 2.1 Progress bars */
+.story-progress-row {
+    display: flex;
+    gap: 4px;
+    padding: 10px 12px 4px;
+}
+
+.story-progress-track {
+    flex: 1;
+    height: 3px;
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.story-progress-fill {
+    height: 100%;
+    background-color: #ffffff;
+    transition: width 0.1s linear;
+}
+
+/* 2.2 Author header */
+.story-viewer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 14px;
+}
+
+.story-viewer-user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.story-viewer-user img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.story-time {
+    font-weight: 400;
+    font-size: 0.78rem;
+    opacity: 0.75;
+}
+
+.story-viewer-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* ==========================================
+   3. STORY MEDIA & FOOTER
+========================================== */
+
+/* 3.1 Content canvas */
+.story-content-area {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.story-media-el {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.story-text-slide {
+    padding: 28px;
+    text-align: center;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.story-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #ffffff;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.story-nav-btn.prev {
+    left: 10px;
+}
+
+.story-nav-btn.next {
+    right: 10px;
+}
+
+/* 3.2 Footer reply & reactions */
+.story-viewer-footer {
+    padding: 10px 14px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.story-reactions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.1rem;
+}
+
+.story-viewers-btn {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.82rem;
+}
+
+.story-reply-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.story-reply-form input {
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: var(--radius-full);
+}
+
+.story-viewers-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.story-viewer-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.story-viewer-row img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.stories-empty {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}

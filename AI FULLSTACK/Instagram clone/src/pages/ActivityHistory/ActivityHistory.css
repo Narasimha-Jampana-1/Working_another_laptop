@@ -1,0 +1,37 @@
+/* ==========================================
+   1. ACTIVITY HISTORY LAYOUT
+========================================== */
+
+/* 1.1 Main stack */
+.activity-page {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 640px;
+}
+
+.activity-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.activity-list-card {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.activity-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem;
+}
+
+.activity-row small {
+    color: var(--text-secondary);
+}

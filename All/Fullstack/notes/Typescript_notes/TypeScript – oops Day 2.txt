@@ -1,0 +1,713 @@
+# TypeScript – Day 2
+## Object-Oriented Programming (OOPS)
+
+**Goal:** Understand classes, objects, constructors, inheritance, abstraction, encapsulation and polymorphism with simple examples.
+
+---
+
+# 1. What is OOPS?
+
+OOPS stands for **Object-Oriented Programming System**.
+
+It is a programming approach based on:
+- Classes
+- Objects
+- Properties (data)
+- Methods (functions)
+
+**Real-life example:**
+
+Think about a Student.
+
+- Properties: name, age, marks
+- Methods: study(), writeExam(), attendClass()
+
+OOPS helps us organize these things inside classes and objects.
+
+# 2. Class and Object
+
+### What is a class?
+
+A class is a blueprint or design used to create objects.
+
+### What is an object?
+
+An object is an instance of a class.
+
+**Real-life example:**
+
+- Class = House plan
+- Object = Actual house
+
+### Program
+
+```typescript
+class Person {
+    name: string;
+    age: number;
+
+    constructor(name: string, age: number) {
+        this.name = name;
+        this.age = age;
+    }
+
+    greet() {
+        console.log("Hello " + this.name);
+    }
+}
+
+// Creating an object
+let obj = new Person("Narasimha", 20);
+
+obj.greet();
+```
+
+**Output:**
+
+```text
+Hello Narasimha
+```
+
+### Remember
+
+- `class` – Creates a class.
+- `new` – Creates an object.
+- `obj` – Object name.
+- `this` – Refers to the current object.
+- `greet()` – Method.
+
+# 3. Constructor
+
+A constructor is a special method inside a class.
+
+It automatically executes when an object is created.
+
+**Main purpose:** Initialize object properties.
+
+### Example
+
+```typescript
+class Student {
+    name: string;
+    age: number;
+
+    constructor(name: string, age: number) {
+        this.name = name;
+        this.age = age;
+
+        console.log("Student created");
+    }
+
+    greet() {
+        console.log("My name is " + this.name);
+    }
+}
+
+let obj = new Student("Narasimha", 20);
+
+obj.greet();
+```
+
+**Output:**
+
+```text
+Student created
+My name is Narasimha
+```
+
+### Types of constructors
+
+1. Without arguments – No parameters.
+2. With arguments – Parameters are passed.
+
+**Without arguments:**
+
+```typescript
+constructor() {
+    console.log("Constructor called");
+}
+```
+
+**With arguments:**
+
+```typescript
+constructor(name: string, age: number) {
+    this.name = name;
+    this.age = age;
+}
+```
+
+Remember: TypeScript classes have one constructor implementation. You can use optional or default parameters when you need different ways to create objects.
+
+# 4. Access Specifiers
+
+Access specifiers control where class properties and methods can be accessed.
+
+There are three main types:
+
+| Access specifier | Meaning |
+|---|---|
+| public | Accessible from anywhere |
+| private | Accessible only inside the same class |
+| protected | Accessible inside the class and its child classes |
+
+### Example
+
+```typescript
+class Student {
+    public name: string;
+    private marks: number;
+    protected age: number;
+
+    constructor() {
+        this.name = "Narasimha";
+        this.marks = 90;
+        this.age = 20;
+    }
+
+    showMarks() {
+        console.log(this.marks);
+    }
+}
+
+let obj = new Student();
+
+console.log(obj.name); 
+obj.showMarks();
+```
+
+**Output:**
+
+```text
+Narasimha
+90
+```
+
+Remember:
+
+- `obj.name` works because name is public.
+- `obj.marks` is not allowed because marks is private.
+- `obj.age` is not allowed because age is protected.
+- `showMarks()` can access private marks because it belongs to the same class.
+
+**Important:** In TypeScript, class members are public by default if no access modifier is specified.
+
+# 5. Inheritance
+
+Inheritance means one class can acquire properties and methods from another class.
+
+**Real-life example:**
+
+Parent → Child
+
+A child can use features inherited from the parent.
+
+### Important keywords
+
+- `extends` – Inherits a class.
+- `super()` – Calls the parent constructor.
+- `super.method()` – Calls a parent method.
+
+### Example
+
+```typescript
+class Parent {
+    name: string;
+
+    constructor(name: string) {
+        this.name = name;
+    }
+
+    coding() {
+        console.log("Parent class");
+    }
+}
+
+class Child extends Parent {
+
+    constructor(name: string) {
+        super(name);
+        console.log("Child class");
+    }
+
+    method() {
+        console.log(this.name);
+    }
+}
+
+let obj = new Child("Narasimha");
+
+obj.method();
+obj.coding();
+```
+
+**Output:**
+
+```text
+Child class
+Narasimha
+Parent class
+```
+
+### Understand super()
+
+```typescript
+super(name);
+```
+
+It calls the parent class constructor and sends the name parameter.
+
+**Important correction:**
+
+- TypeScript supports single inheritance of classes.
+- TypeScript also supports multilevel inheritance.
+- A class cannot extend two classes directly.
+- A class can implement multiple interfaces.
+
+# 6. Getters and Setters
+
+Getters and setters are used to read and update class properties.
+
+### Getter – Get the data
+
+### Setter – Set or update the data
+
+**Example:**
+
+```typescript
+class Student {
+    private name: string = "Narasimha";
+
+    get getName() {
+        return this.name;
+    }
+
+    set setName(value: string) {
+        this.name = value;
+    }
+}
+
+let obj = new Student();
+
+console.log(obj.getName);
+
+obj.setName = "Jampana";
+
+console.log(obj.getName);
+```
+
+**Output:**
+
+```text
+Narasimha
+Jampana
+```
+
+Remember:
+
+- `get` returns a value.
+- `set` updates a value.
+- Getters and setters help control access to private properties.
+
+# 7. Abstract Class
+
+An abstract class is a class that cannot be instantiated directly.
+
+It is designed to be extended by another class.
+
+**Important points:**
+
+1. Use the `abstract` keyword.
+2. Cannot create an object directly from an abstract class.
+3. Can contain abstract and normal methods.
+4. A concrete child class must implement inherited abstract methods.
+
+### Example
+
+```typescript
+abstract class Parent {
+    abstract coding(): void;
+
+    printData() {
+        console.log("Normal method");
+    }
+}
+
+class Child extends Parent {
+
+    coding(): void {
+        console.log("Abstract method implemented");
+    }
+}
+
+let obj = new Child();
+
+obj.coding();
+obj.printData();
+```
+
+**Output:**
+
+```text
+Abstract method implemented
+Normal method
+```
+
+### Understand
+
+- `abstract coding(): void;` – Method declaration without a body.
+- `coding()` inside Child – Provides the implementation.
+- `printData()` – Normal method with a body.
+
+**Important correction to your practice:** Your earlier Child class did not implement `coding()`. It must implement it, or the child class must also be declared abstract.
+
+# 8. Encapsulation
+
+Encapsulation means combining data and methods inside a class and controlling access to that data.
+
+**Real-life example: Bank Account**
+
+You cannot directly change the bank's internal balance. You use deposit and withdrawal operations.
+
+### Example
+
+```typescript
+class BankAccount {
+    private balance: number;
+
+    constructor(amount: number) {
+        this.balance = amount;
+    }
+
+    deposit(amount: number) {
+        this.balance += amount;
+    }
+
+    withdraw(amount: number) {
+        if (amount <= this.balance) {
+            this.balance -= amount;
+        } else {
+            console.log("Insufficient funds");
+        }
+    }
+
+    getBalance() {
+        return this.balance;
+    }
+}
+
+let account = new BankAccount(1000);
+
+account.deposit(500);
+
+console.log(account.getBalance());
+
+account.withdraw(2000);
+```
+
+**Output:**
+
+```text
+1500
+Insufficient funds
+```
+
+Remember:
+
+- `private balance` protects direct access.
+- `deposit()` adds money.
+- `withdraw()` removes money after checking.
+- `getBalance()` returns the balance.
+
+**Main point:** Encapsulation protects data by controlling how it is accessed and modified.
+
+# 9. Interface
+
+An interface defines the structure that a class must follow.
+
+**Real-life example:**
+
+Suppose every student must have:
+- A name
+- An age
+- A study method
+
+We can define these requirements using an interface.
+
+### Example
+
+```typescript
+interface Student {
+    name: string;
+    age: number;
+
+    study(): void;
+}
+
+class Child implements Student {
+    name = "Narasimha";
+    age = 20;
+
+    study(): void {
+        console.log("Student is studying");
+    }
+}
+
+let obj = new Child();
+
+console.log(obj.name);
+obj.study();
+```
+
+**Output:**
+
+```text
+Narasimha
+Student is studying
+```
+
+### Important keywords
+
+- `interface` – Creates an interface.
+- `implements` – Makes a class follow an interface.
+- `extends` – Used by a class to inherit another class or by an interface to extend another interface.
+
+### Multiple interfaces
+
+A class can implement more than one interface.
+
+```typescript
+interface Parent1 {
+    coding1(): void;
+}
+
+interface Parent2 {
+    coding2(): void;
+}
+
+class Child implements Parent1, Parent2 {
+
+    coding1(): void {
+        console.log("Parent 1");
+    }
+
+    coding2(): void {
+        console.log("Parent 2");
+    }
+}
+
+let obj = new Child();
+
+obj.coding1();
+obj.coding2();
+```
+
+**Output:**
+
+```text
+Parent 1
+Parent 2
+```
+
+Remember: Interfaces allow a class to follow multiple structures. They do not provide multiple class inheritance.
+
+# 10. Polymorphism
+
+Polymorphism means **one method name can behave in different ways**.
+
+For example, the same `sound()` method can produce different sounds for different animals.
+
+### Example
+
+```typescript
+class Parent {
+    method() {
+        console.log("Parent class");
+    }
+}
+
+class Child extends Parent {
+    method() {
+        console.log("Child class");
+    }
+}
+
+// Way 1
+let obj = new Child();
+obj.method();
+
+// Way 2
+let obj1 = new Parent();
+obj1.method();
+```
+
+**Output:**
+
+```text
+Child class
+Parent class
+```
+
+### Understand
+
+- Parent has `method()`.
+- Child overrides the same method.
+- Child object calls the child implementation.
+- Parent object calls the parent implementation.
+
+This is called **method overriding**.
+
+# 11. Transpilation
+
+Transpilation means converting TypeScript code into JavaScript code.
+
+TypeScript code uses `.ts` extension.
+
+JavaScript code uses `.js` extension.
+
+### Example commands
+
+**Step 1: Compile TypeScript**
+
+```powershell
+tsc example.ts
+```
+
+This creates:
+
+```text
+example.js
+```
+
+**Step 2: Run JavaScript**
+
+```powershell
+node example.js
+```
+
+Remember:
+
+- `tsc` – TypeScript compiler.
+- `.ts` – TypeScript file.
+- `.js` – JavaScript file.
+- `node` – Executes JavaScript.
+
+You can also directly run your TypeScript practice file using:
+
+```powershell
+tsx example.ts
+```
+
+---
+
+# 12. Important OOPS Revision Chart
+
+| Concept | Simple meaning | Keyword |
+|---|---|---|
+| Class | Blueprint | `class` |
+| Object | Instance of class | `new` |
+| Constructor | Initializes object | `constructor` |
+| Inheritance | Reuse parent features | `extends` |
+| Parent constructor | Calls parent constructor | `super()` |
+| Access specifiers | Control access | `public`, `private`, `protected` |
+| Abstract class | Base class that cannot be instantiated | `abstract` |
+| Encapsulation | Protect and control data | `private` |
+| Interface | Defines structure | `interface` |
+| Implement | Follow an interface | `implements` |
+| Polymorphism | Same method, different behavior | Method overriding |
+| Getter | Read a property | `get` |
+| Setter | Update a property | `set` |
+
+# 13. Important Differences
+
+### Class vs Object
+
+| Class | Object |
+|---|---|
+| Blueprint | Instance |
+| Defines properties and methods | Uses properties and methods |
+| Created using `class` | Created using `new` |
+
+### Abstract Class vs Interface
+
+| Abstract class | Interface |
+|---|---|
+| Can contain normal methods | Defines a structure and method requirements |
+| Can contain properties | Can define properties |
+| Extended using `extends` | Followed by a class using `implements` |
+| Cannot be instantiated directly | Cannot be instantiated directly |
+
+### Encapsulation vs Abstraction
+
+| Encapsulation | Abstraction |
+|---|---|
+| Protects and controls data | Hides implementation details |
+| Uses access control and methods | Uses abstract classes and interfaces, among other techniques |
+
+### Inheritance vs Polymorphism
+
+| Inheritance | Polymorphism |
+|---|---|
+| Reuses parent features | Allows different implementations |
+| Uses `extends` | Often uses method overriding |
+
+# 14. Quick Revision – Remember These
+
+1. Class = Blueprint.
+2. Object = Instance of class.
+3. Constructor = Automatically called when object is created.
+4. `this` = Current object.
+5. `super()` = Parent constructor.
+6. `extends` = Class inheritance.
+7. `implements` = Interface implementation.
+8. `private` = Only inside the class.
+9. `protected` = Class and child classes.
+10. `public` = Accessible from anywhere.
+11. Abstract class = Cannot create its object directly.
+12. Encapsulation = Control access to data.
+13. Polymorphism = Same method, different behavior.
+14. Getter = Read data.
+15. Setter = Update data.
+
+# 15. Practice Questions
+
+Try these without looking at the answers.
+
+1. What is the difference between class and object?
+2. What is the purpose of a constructor?
+3. What is the use of `this`?
+4. What is the difference between `public`, `private` and `protected`?
+5. What is the purpose of `super()`?
+6. Can we create an object for an abstract class?
+7. What is encapsulation?
+8. What is the difference between `extends` and `implements`?
+9. What is method overriding?
+10. What is transpilation?
+
+### Practical Coding Tasks
+
+- Task 1: Create a `Student` class with name and age.
+- Task 2: Create a constructor with two parameters.
+- Task 3: Create a Parent and Child class using inheritance.
+- Task 4: Create a private variable and access it using getter and setter.
+- Task 5: Create an abstract class and implement its abstract method.
+- Task 6: Create two interfaces and implement both in one class.
+- Task 7: Override a parent method inside a child class.
+
+---
+
+## Final Mentor Advice
+
+Don't memorize all the definitions at once.
+
+Follow this order:
+
+1. Understand the definition.
+2. Read the code.
+3. Execute the code in VS Code.
+4. Change the values and observe the output.
+5. Write the same program without looking at the notes.
+
+**Your Day 2 goal:** You should be able to create a class, object, constructor, parent-child relationship and explain the four main OOPS concepts: Abstraction, Encapsulation, Inheritance and Polymorphism.
+
+Keep practising. Understanding the logic is more important than memorizing the code!

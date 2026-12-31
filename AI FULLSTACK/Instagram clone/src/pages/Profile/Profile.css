@@ -1,0 +1,179 @@
+/* ==========================================
+   1. PROFILE HEADER & STATS
+========================================== */
+
+/* 1.1 Main stack */
+.profile-page {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.profile-header-card {
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.profile-big-avatar {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.profile-info-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+}
+
+.profile-top-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.profile-handle-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.profile-handle-row h1 {
+    font-size: 1.3rem;
+}
+
+.profile-btn-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.profile-stats-row {
+    display: flex;
+    gap: 20px;
+    font-size: 0.92rem;
+}
+
+.profile-bio-block {
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.profile-website {
+    color: var(--primary);
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+
+/* ==========================================
+   2. HIGHLIGHTS, TABS & GRID
+========================================== */
+
+/* 2.1 Story highlights */
+.profile-highlights {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding: 4px 0;
+}
+
+.highlight-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78rem;
+}
+
+.highlight-circle {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background-color: var(--surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+/* 2.2 Tabs bar */
+.profile-tabs-bar {
+    display: flex;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-tab-btn {
+    flex: 1;
+    padding: 12px 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    border-bottom: 2px solid transparent;
+}
+
+.profile-tab-btn.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}
+
+/* 2.3 3-column media grid */
+.profile-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+}
+
+.profile-post-tile,
+.profile-video-tile {
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: var(--radius-sm);
+    background-color: var(--hover);
+}
+
+.profile-post-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-video-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 12px;
+    text-align: center;
+}
+
+@media (max-width: 640px) {
+    .profile-header-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 14px;
+    }
+
+    .profile-top-actions,
+    .profile-stats-row {
+        justify-content: center;
+    }
+}

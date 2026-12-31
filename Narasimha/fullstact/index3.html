@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <div>
+        <label for=""n1: >n1:</label>
+        <input type="text" id="n1" placeholder="Enter the first number"><br><br>
+        <label for="">n2:</label>
+        <input type="text" id="n2" placeholder="Enter the second number">
+        <br><br><br>
+        <button onclick="add()">Addition</button>
+        <button onclick="sub()">Substraction</button>
+        <button onclick="mul()">Multi</button>
+        <h3 id="result">result: </h3>
+
+    </div>
+    <script>
+        function add(){
+            let n1=Number(document.getElementById("n1").value);
+            let n2=Number(document.getElementById("n2").value);
+            document.getElementById("result").innerHTML="result: "+(n1+n2);
+        }
+        function sub(){
+            let n1=Number(document.getElementById("n1").value);
+            let n2=Number(document.getElementById("n2").value);
+            document.getElementById("result").innerHTML="result: "+(n1-n2);
+        }
+    </script>
+    
+</body>
+</html>

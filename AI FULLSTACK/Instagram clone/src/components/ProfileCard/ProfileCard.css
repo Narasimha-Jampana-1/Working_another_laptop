@@ -1,0 +1,59 @@
+/* ==========================================
+   1. PROFILE ROW CARD
+========================================== */
+
+/* 1.1 Row container */
+.profile-row-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+}
+
+/* 1.2 Left user identity link */
+.profile-row-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+/* 1.3 Circular avatar */
+.profile-row-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* 1.4 Username and subtitle stack */
+.profile-row-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.profile-row-username {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.profile-row-sub {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* 1.5 Compact action button */
+.profile-row-btn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+}

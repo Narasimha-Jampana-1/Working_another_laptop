@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ app_name }} — Mock Interview Practice</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">IS</span>
+        <div>
+          <span class="brand-title">{{ app_name }}</span>
+          <span class="brand-sub">Personalized Mock Interview Practice</span>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="session-badge" class="badge hidden" aria-live="polite"></span>
+        <button id="btn-delete-header" type="button" class="btn btn-ghost btn-sm hidden">Delete Session</button>
+      </div>
+    </div>
+    <nav class="stepper" aria-label="Interview progress">
+      <ol id="stepper-list">
+        <li data-step="welcome" class="active">1. Welcome</li>
+        <li data-step="role">2. Target Role</li>
+        <li data-step="upload">3. Resume</li>
+        <li data-step="review">4. Review</li>
+        <li data-step="mode">5. Mode</li>
+        <li data-step="interview">6. Interview</li>
+        <li data-step="results">7. Results</li>
+      </ol>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="global-alert" class="alert hidden" role="alert" aria-live="assertive"></div>
+
+    <!-- Screen 1: Welcome -->
+    <section id="screen-welcome" class="card screen">
+      <h1>Welcome to {{ app_name }}</h1>
+      <p class="lead">
+        Practice personalized mock job interviews tailored to your resume and target role, with structured rubric feedback.
+      </p>
+      <div class="notice">
+        <strong>Privacy &amp; Practice Notice:</strong> This is an educational practice tool, not a hiring or recruitment system.
+        Your resume is processed locally to extract text, contact details (email, phone, address) are redacted before AI analysis,
+        and you can delete your session data at any time.
+      </div>
+      <form id="form-welcome" novalidate>
+        <div class="field">
+          <label for="input-name">Your Name</label>
+          <input id="input-name" name="name" type="text" maxlength="80" required placeholder="e.g., Narasimha" autocomplete="name" />
+          <p class="hint">1–80 characters. Used to personalize your session.</p>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Next: Choose Target Role</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Screen 2: Target Role -->
+    <section id="screen-role" class="card screen hidden">
+      <h1>Select Your Target Role</h1>
+      <p class="lead">Choose a suggested role or type any custom role you are preparing for.</p>
+      <form id="form-role" novalidate>
+        <div class="field">
+          <label for="input-role">Target Job Role</label>
+          <input id="input-role" name="target_role" type="text" maxlength="120" required list="role-suggestions" placeholder="e.g., Python Full Stack Developer" />
+          <datalist id="role-suggestions">
+            <option value="Python Full Stack Developer"></option>
+            <option value="Backend Software Engineer"></option>
+            <option value="Frontend Developer"></option>
+            <option value="Data Analyst"></option>
+            <option value="Machine Learning Engineer"></option>
+            <option value="Cloud &amp; DevOps Engineer"></option>
+            <option value="Java Software Developer"></option>
+            <option value="Product Analyst"></option>
+          </datalist>
+          <p class="hint">2–120 characters.</p>
+        </div>
+        <div class="role-chips" aria-label="Quick role suggestions">
+          <button type="button" class="chip" data-role="Python Full Stack Developer">Python Full Stack Developer</button>
+          <button type="button" class="chip" data-role="Backend Software Engineer">Backend Software Engineer</button>
+          <button type="button" class="chip" data-role="Data Analyst">Data Analyst</button>
+          <button type="button" class="chip" data-role="Machine Learning Engineer">Machine Learning Engineer</button>
+          <button type="button" class="chip" data-role="Frontend Developer">Frontend Developer</button>
+        </div>
+        <div class="actions spread">
+          <button type="button" id="btn-back-welcome" class="btn btn-secondary">Back</button>
+          <button type="submit" class="btn btn-primary">Next: Upload Resume</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Screen 3: Resume Upload -->
+    <section id="screen-upload" class="card screen hidden">
+      <h1>Upload Your Resume (PDF)</h1>
+      <p class="lead">Upload a text-based PDF resume (max 5 MB, up to 10 pages). Scanned image PDFs are not supported.</p>
+      <form id="form-upload" novalidate>
+        <div class="upload-box">
+          <label for="input-resume" class="upload-label">
+            <span class="upload-title">Choose a PDF file</span>
+            <span id="upload-filename" class="upload-sub">No file selected</span>
+          </label>
+          <input id="input-resume" name="file" type="file" accept="application/pdf,.pdf" required />
+        </div>
+        <div id="upload-progress" class="progress-wrap hidden" aria-live="polite">
+          <div class="progress-bar indeterminate"></div>
+          <span class="progress-text">Extracting text and analyzing resume with AI...</span>
+        </div>
+        <div class="actions spread">
+          <button type="button" id="btn-remove-file" class="btn btn-ghost hidden">Remove File</button>
+          <button type="submit" id="btn-upload-submit" class="btn btn-primary">Upload &amp; Extract Profile</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Screen 4: Resume Review -->
+    <section id="screen-review" class="card screen hidden">
+      <h1>Review Extracted Profile</h1>
+      <p class="lead">Verify and edit the extracted information below. Your interview questions will be grounded in this confirmed profile.</p>
+      <div id="review-unknowns" class="notice hidden"></div>
+      <form id="form-review" novalidate>
+        <div class="field">
+          <label for="edit-skills">Skills (comma-separated)</label>
+          <input id="edit-skills" type="text" placeholder="Python, FastAPI, SQL" />
+        </div>
+        <div class="field">
+          <label for="edit-projects">Projects (one per line: Name | Technologies | Summary)</label>
+          <textarea id="edit-projects" rows="4" placeholder="Inventory API | FastAPI, PostgreSQL | Built REST endpoints"></textarea>
+        </div>
+        <div class="field">
+          <label for="edit-education">Education (one per line: Qualification | Field | Institution)</label>
+          <textarea id="edit-education" rows="3" placeholder="B.Tech | Computer Science | University"></textarea>
+        </div>
+        <div class="field">
+          <label for="edit-experience">Experience (one per line: Role | Organization | Summary)</label>
+          <textarea id="edit-experience" rows="3" placeholder="Software Intern | Acme | Built backend services"></textarea>
+        </div>
+        <div class="field">
+          <label for="edit-certs">Certifications (one per line: Name | Issuer)</label>
+          <textarea id="edit-certs" rows="2"></textarea>
+        </div>
+        <div class="actions spread">
+          <button type="button" id="btn-reupload" class="btn btn-secondary">Replace PDF</button>
+          <button type="submit" id="btn-confirm-profile" class="btn btn-primary">Confirm Profile &amp; Build Plan</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Screen 5: Mode Selection -->
+    <section id="screen-mode" class="card screen hidden">
+      <h1>Choose Interview Mode</h1>
+      <p class="lead">Select how you would like to conduct your 6-question mock interview.</p>
+      <div class="mode-grid">
+        <div class="mode-card">
+          <h2>Text Chatbot Interview</h2>
+          <p>Type your answers one question at a time. Works on any connection, accessible, and recovers if you refresh.</p>
+          <p class="mode-status ok">Available</p>
+          <button type="button" id="btn-start-text" class="btn btn-primary">Start Text Interview</button>
+        </div>
+        <div class="mode-card">
+          <h2>Interactive AI Video Avatar</h2>
+          <p>Speak with a Beyond Presence AI interviewer via LiveKit WebRTC with live captions and editable transcripts.</p>
+          <p id="video-avail-status" class="mode-status">Checking availability...</p>
+          <button type="button" id="btn-choose-video" class="btn btn-secondary">Continue to Video Setup</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 6: Text Interview -->
+    <section id="screen-text" class="card screen hidden">
+      <div class="interview-header">
+        <div>
+          <h1 id="text-role-heading">Text Mock Interview</h1>
+          <p id="text-progress" class="hint" aria-live="polite">Question 1 of 6</p>
+        </div>
+        <button type="button" id="btn-end-early-text" class="btn btn-danger btn-sm">End Interview Early</button>
+      </div>
+      <div id="chat-history" class="chat-log" aria-live="polite"></div>
+      <form id="form-answer" class="answer-form" novalidate>
+        <div class="field">
+          <label for="input-answer">Your Answer (max 4,000 characters)</label>
+          <textarea id="input-answer" rows="4" maxlength="4000" placeholder="Type your response clearly with concrete examples..."></textarea>
+        </div>
+        <div class="actions spread">
+          <button type="button" id="btn-skip-question" class="btn btn-secondary">Skip Question</button>
+          <button type="submit" id="btn-send-answer" class="btn btn-primary">Submit Answer</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Screen 7: Video Readiness -->
+    <section id="screen-video-ready" class="card screen hidden">
+      <h1>Video Interview Readiness &amp; Consent</h1>
+      <p class="lead">Before joining the AI avatar room, please test your microphone and confirm consent.</p>
+      <div class="notice">
+        <strong>Disclosure:</strong> You will interact with an AI-generated avatar (Beyond Presence) powered by Groq AI.
+        Your microphone audio is transcribed for the interview. Your camera (if enabled) is for local self-preview only and is never recorded or sent to AI providers.
+      </div>
+      <div class="device-box">
+        <div class="device-controls">
+          <button type="button" id="btn-test-mic" class="btn btn-secondary">Test Microphone</button>
+          <button type="button" id="btn-toggle-preview" class="btn btn-ghost">Enable Local Camera Preview (Optional)</button>
+        </div>
+        <p id="mic-status" class="hint" aria-live="polite">Microphone not tested yet.</p>
+        <video id="local-preview-video" class="local-preview hidden" autoplay muted playsinline></video>
+      </div>
+      <div class="field checkbox-field">
+        <input id="chk-video-consent" type="checkbox" />
+        <label for="chk-video-consent">I consent to AI-driven speech transcription and mock interview evaluation.</label>
+      </div>
+      <div class="actions spread">
+        <button type="button" id="btn-video-fallback-text" class="btn btn-secondary">Switch to Text Mode</button>
+        <button type="button" id="btn-join-video" class="btn btn-primary" disabled>Join Video Interview</button>
+      </div>
+    </section>
+
+    <!-- Screen 8: Video Interview -->
+    <section id="screen-video" class="card screen hidden">
+      <div class="interview-header">
+        <div>
+          <h1>Video Mock Interview</h1>
+          <p id="video-progress" class="hint" aria-live="polite">Question 1 of 6</p>
+        </div>
+        <div class="video-meta">
+          <span id="video-timer" class="badge">05:00</span>
+          <button type="button" id="btn-switch-to-text" class="btn btn-secondary btn-sm">Switch to Text</button>
+          <button type="button" id="btn-end-early-video" class="btn btn-danger btn-sm">End Early</button>
+        </div>
+      </div>
+      <div class="video-stage">
+        <div id="avatar-video-container" class="avatar-stage">
+          <p class="hint">Connecting to Beyond Presence AI interviewer...</p>
+        </div>
+        <video id="self-view-video" class="self-view hidden" autoplay muted playsinline></video>
+      </div>
+      <div class="captions-box" aria-live="polite">
+        <strong>Interviewer Question:</strong>
+        <p id="video-current-question"></p>
+      </div>
+      <div class="field">
+        <label for="video-transcript-edit">Your Spoken Answer Transcript (edit before committing)</label>
+        <textarea id="video-transcript-edit" rows="3" maxlength="4000" placeholder="Speak into your microphone or refine your transcript here..."></textarea>
+      </div>
+      <div class="actions spread">
+        <div>
+          <button type="button" id="btn-mute-mic" class="btn btn-secondary">Mute Mic</button>
+          <button type="button" id="btn-skip-video" class="btn btn-ghost">Skip</button>
+        </div>
+        <button type="button" id="btn-commit-video-answer" class="btn btn-primary">Confirm &amp; Submit Answer</button>
+      </div>
+    </section>
+
+    <!-- Screen 9: Results -->
+    <section id="screen-results" class="card screen hidden">
+      <div class="results-header">
+        <div>
+          <h1>Interview Evaluation Report</h1>
+          <p id="results-meta" class="hint"></p>
+        </div>
+        <div id="score-pill" class="score-pill">
+          <span id="score-value">--</span>
+          <span id="score-label" class="score-sub">/ 100</span>
+        </div>
+      </div>
+
+      <div id="results-disclaimer" class="notice"></div>
+
+      <div id="results-pending" class="hidden">
+        <p>Your evaluation is still processing or failed to complete.</p>
+        <button type="button" id="btn-retry-eval" class="btn btn-primary">Retry Evaluation</button>
+      </div>
+
+      <div id="results-body" class="hidden">
+        <h2>Rubric Breakdown</h2>
+        <div id="criteria-list" class="criteria-grid"></div>
+
+        <div class="summary-grid">
+          <div class="summary-card">
+            <h3>Top Strengths</h3>
+            <ul id="list-strengths"></ul>
+          </div>
+          <div class="summary-card">
+            <h3>Key Gaps</h3>
+            <ul id="list-gaps"></ul>
+          </div>
+          <div class="summary-card">
+            <h3>Recommended Study Topics</h3>
+            <ul id="list-topics"></ul>
+          </div>
+        </div>
+
+        <h2>Question-by-Question Evidence &amp; Feedback</h2>
+        <div id="question-feedback-list" class="feedback-list"></div>
+      </div>
+
+      <div class="actions spread">
+        <button type="button" id="btn-delete-session" class="btn btn-danger">Delete Session Data</button>
+        <button type="button" id="btn-new-session" class="btn btn-primary">Start New Practice Session</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

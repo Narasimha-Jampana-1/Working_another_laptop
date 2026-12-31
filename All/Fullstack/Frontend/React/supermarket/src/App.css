@@ -1,0 +1,998 @@
+.Header{
+  background-color: rgb(199, 80, 47);
+  border: 3px solid orangered;
+  border-radius: 10px;
+  padding: 10px;
+  padding-bottom: 30px;
+}
+.ProductsCard{
+  background-color: rgb(225, 164, 72);
+  text-align: center;
+  border-radius: 10px;
+  padding: -10px;
+  margin: 25px;
+  object-fit: contain;
+  display: block;
+  overflow:auto;
+}
+
+/* Product image styling */
+#productimage {
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+
+
+
+
+
+
+
+.Dashboard{
+  background-color: orangered;
+  margin-top: 50px 5px;
+  color: black;
+  border-radius: 10px;
+  text-align: center;
+
+}
+#DashboardItems{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ text-align: center;
+ /* background-color: rgb(155, 155, 148); */
+ border-radius: 10px;
+ /* padding: 10px 20px; */
+ 
+}
+#TotalItems{
+    /* text-align:left; */
+    color: aqua;
+    flex: 1;
+    /* border: 5px solid blueviolet; */
+}
+#AvaliableItems{
+  /* text-align: right; */
+  flex: 1;
+  color: aqua;
+  /* border: 5px solid slateblue; */
+}
+
+
+
+#itemname{
+  color: rgb(229, 223, 223);
+  font-size: large;
+
+}
+
+
+
+
+
+
+
+
+
+.Footer{
+ background-color: orangered;
+  margin-top: 50px 5px;
+  color: black;
+  border-radius: 10px;
+  text-align: center; 
+}
+
+
+
+
+
+
+
+/* pratice css from here chartgpt */
+/* 1. Global Settings */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  min-width: 320px;
+  display: block;
+  background: linear-gradient(135deg, #020617, #0f172a, #172554);
+  color: #f8fafc;
+}
+
+#root {
+  width: 100%;
+  max-width: 950px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: left;
+}
+
+
+/* 2. Main Heading */
+
+h1 {
+  font-size: 38px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #38bdf8;
+  letter-spacing: -1px;
+}
+
+h3 {
+  color: #cbd5e1;
+  margin-bottom: 15px;
+}
+
+
+/* 3. Registration Form */
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+
+  padding: 30px;
+  background: rgba(30, 41, 59, 0.8);
+  border: 1px solid #334155;
+  border-radius: 20px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(15px);
+}
+
+
+/* 4. Input Fields */
+
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 15px;
+  font-size: 16px;
+
+  background: #0f172a;
+  color: white;
+
+  border: 1px solid #475569;
+  border-radius: 10px;
+  outline: none;
+
+  transition: 0.3s;
+}
+
+input:hover {
+  border-color: #38bdf8;
+}
+
+input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.15);
+}
+
+
+/* 5. Live Input Values */
+
+form h2 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #7dd3fc;
+  background: #0f172a;
+  padding: 15px;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+
+/* 6. Buttons */
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button[type="submit"] {
+  background: linear-gradient(135deg, #0284c7, #2563eb);
+  color: white;
+}
+
+button[type="button"] {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid #ef4444;
+  color: #f87171;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #0ea5e9, #3b82f6);
+  box-shadow: 0 5px 20px rgba(37, 99, 235, 0.4);
+  transform: translateY(-2px);
+}
+
+button[type="button"]:hover {
+  background: #dc2626;
+  color: white;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+
+/* 7. Customer Details Heading */
+
+#root > div > h2 {
+  font-size: 26px;
+  margin-top: 35px;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+
+/* 8. Customer Cards */
+
+#root > div > div {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+
+  padding: 25px;
+  margin-bottom: 18px;
+
+  border: 1px solid #334155;
+  border-left: 5px solid #38bdf8;
+  border-radius: 14px;
+
+  transition: 0.3s;
+  animation: appear 0.4s ease;
+}
+
+#root > div > div:hover {
+  transform: translateY(-4px);
+  border-color: #38bdf8;
+  box-shadow: 0 8px 25px rgba(56, 189, 248, 0.1);
+}
+
+#root > div > div h3 {
+  color: #38bdf8;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+#root > div > div p {
+  color: #e2e8f0;
+  font-size: 16px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+
+/* 9. Total Customers */
+
+#root > div > h3:last-child {
+  background: rgba(16, 185, 129, 0.1);
+  color: #34d399;
+
+  border: 1px solid #10b981;
+  border-radius: 12px;
+
+  padding: 20px;
+  margin-top: 25px;
+
+  text-align: center;
+  font-size: 22px;
+}
+
+
+/* 10. Animation */
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* 11. Mobile Responsive Design */
+
+@media (max-width: 600px) {
+  #root {
+    padding: 25px 15px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 12px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+}
+form {
+  grid-template-columns: 1fr 1fr;
+}
+
+form input {
+  grid-column: 1 / -1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 1. Global Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+    display: block;
+}
+
+#root {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+
+/* 2. Product Grid Layout */
+
+#root > div {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+
+/* 3. Main Heading */
+
+#root > div > h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 800;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+
+/* 4. Get Products Button */
+
+button {
+    grid-column: 1 / -1;
+    justify-self: center;
+    gap: inherit;
+
+    padding: 15px 35px;
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+
+    box-shadow: 0 5px 25px #2563eb40;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px #2563eb70;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:focus-visible {
+    outline: 3px solid #7dd3fc;
+    outline-offset: 4px;
+}
+
+
+/* 5. Product Section Heading */
+
+#root > div > h2 {
+    grid-column: 1 / -1;
+    font-size: 25px;
+    color: #e2e8f0;
+    padding: 15px 0;
+    border-bottom: 1px solid #334155;
+}
+
+
+/* 6. Individual Product Cards */
+
+#root > div > div {
+    background: linear-gradient(145deg, #1e293b, #162033);
+
+    border: 1px solid #334155;
+    border-radius: 18px;
+
+    padding: 25px;
+    text-align: left;
+
+    box-shadow: 0 8px 20px #00000025;
+    transition: 0.3s ease;
+
+    animation: appear 0.5s ease;
+}
+
+#root > div > div:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px #38bdf820;
+}
+
+
+/* 7. Product Name */
+
+#root > div > div > h2 {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #f8fafc;
+    margin-bottom: 18px;
+}
+
+
+/* 8. Product Price */
+
+#root > div > div > p:first-of-type {
+    font-size: 26px;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+
+/* 9. Product Stock */
+
+#root > div > div > p:last-of-type {
+    display: inline-block;
+
+    background: #22c55e15;
+    color: #4ade80;
+
+    border: 1px solid #22c55e40;
+    border-radius: 8px;
+
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* 10. Card Animation */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 11. Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    #root {
+        padding: 25px 15px;
+    }
+
+    #root > div {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    #root > div > div {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 1. Global settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #020617, #172554);
+    color: #f8fafc;
+}
+
+/* 2. Main layout */
+
+#root {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+#root > div {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+/* 3. Main heading */
+
+h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: clamp(28px, 5vw, 46px);
+    color: #38bdf8;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* 4. Buttons */
+
+button {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 240px;
+    max-width: 100%;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 6px 20px #2563eb30;
+}
+
+button:nth-of-type(2) {
+    background: linear-gradient(135deg, #dc2626, #f97316);
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    filter: brightness(1.15);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* 5. Loading message */
+
+#root > div > h2 {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #38bdf8;
+    font-size: 22px;
+    padding: 25px;
+}
+
+#root > div > h2::before {
+    content: "";
+    width: 28px;
+    height: 28px;
+    border: 4px solid #334155;
+    border-top-color: #38bdf8;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* 6. Product cards */
+
+#root > div > div {
+    background: linear-gradient(145deg, #1e293b, #0f172a);
+    border: 1px solid #334155;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 8px 25px #00000030;
+    transition: 0.3s;
+    animation: appear 0.5s ease;
+}
+
+#root > div > div:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px #38bdf820;
+}
+
+/* 7. Product details */
+
+p {
+    margin: 12px 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Product name */
+
+p:nth-of-type(1) {
+    font-size: 19px;
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+/* Product price */
+
+p:nth-of-type(2) {
+    font-size: 23px;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+/* Product stock */
+
+p:nth-of-type(3) {
+    display: inline-block;
+    background: #22c55e15;
+    border: 1px solid #22c55e40;
+    color: #4ade80;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* 8. Card animation */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 9. Mobile responsive design */
+
+@media (max-width: 600px) {
+    #root {
+        padding: 25px 15px;
+    }
+
+    #root > div {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* for contex  css*/
+/* 1. Global styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    min-height: 100vh;
+}
+
+/* 2. Main container */
+
+#root {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* 3. Home page heading */
+
+#root > div > h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+/* 4. Dashboard and ProductCard */
+
+#root > div > div {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* 5. Component headings */
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+#root > div > div > h1:first-of-type {
+    color: #38bdf8;
+}
+
+/* 6. Cart count */
+
+#root > div > div > h1:nth-of-type(3) {
+    color: #4ade80;
+    font-size: 40px;
+}
+
+/* 7. Add to Cart button */
+
+button {
+    background: #22c55e;
+    color: #052e16;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4ade80;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(34, 197, 94, 0.3);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+/* 8. Mobile responsive design */
+
+@media (max-width: 600px) {
+
+    #root {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    #root > div > h1 {
+        font-size: 26px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+/* ApiHandling css */
+/* Global settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #f1f5f9;
+    min-height: 100vh;
+}
+
+/* Main container */
+
+#root > div {
+    max-width: 1400px;
+    margin: auto;
+    padding: 30px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Main heading */
+
+h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #38bdf8;
+    font-size: 30px;
+    padding: 25px;
+    margin-bottom: 15px;
+}
+
+/* Product cards */
+
+#root > div > div {
+    background-color: #1e293b;
+    padding: 25px;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+/* Card hover effect */
+
+#root > div > div:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+/* Product details */
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Product name */
+
+p:first-child {
+    color: #f1f5f9;
+    font-weight: bold;
+}
+
+/* Product price */
+
+p:nth-child(2) {
+    color: #4ade80;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Loading and error heading */
+
+#root > h1 {
+    margin-top: 15vh;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+
+    #root > div {
+        padding: 15px;
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    #root > div > div {
+        padding: 20px;
+    }
+}

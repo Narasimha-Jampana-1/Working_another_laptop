@@ -1,0 +1,678 @@
+Day-1 REACT JS – COMPLETE REVISION NOTES
+## Beginner to Practical Level | Supermarket Project
+
+---
+
+# 1. What is React?
+
+React is a JavaScript library used to build user interfaces (UI).
+
+Simple meaning:
+
+React helps us create websites using small reusable parts called **Components**.
+
+### Example
+
+Imagine a supermarket website:
+
+- Header – Website title
+- Products – Product list
+- ProductCard – Individual product details
+- Footer – Website footer
+
+Instead of writing the entire website in one file, we divide it into components.
+
+### Why React?
+
+1. Reusable components.
+2. Easy to manage code.
+3. Dynamic user interfaces.
+4. Faster development.
+5. Easy to maintain large applications.
+
+---
+
+# 2. What is Vite?
+
+Vite is a development tool used to create and run modern frontend projects, including React projects.
+
+### Create a React project
+
+Open the VS Code terminal:
+
+```bash
+npm create vite@latest supermarket -- --template react
+```
+
+Move into the project:
+
+```bash
+cd supermarket
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+Vite provides a local URL, usually:
+
+```text
+http://localhost:5173/
+```
+
+Open that URL in your browser.
+
+### Important commands
+
+| Command | Purpose |
+|---|---|
+| `npm create vite@latest` | Create a Vite project |
+| `cd supermarket` | Enter project folder |
+| `npm install` | Install dependencies |
+| `npm run dev` | Run development server |
+
+Remember: Correct command is `npm run dev`, not `npm div run`.
+
+---
+
+# 3. React Project Folder Structure
+
+Our supermarket project:
+
+```text
+supermarket/
+│
+├── node_modules/
+├── public/
+├── src/
+│   │
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Product.jsx
+│   │   ├── ProductCard.jsx
+│   │   └── Footer.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+### Important files
+
+**src:** Main source code folder.
+
+**App.jsx:** Main component where we combine other components.
+
+**main.jsx:** Entry point that renders the App component.
+
+**components:** Folder where we store reusable components.
+
+**App.css:** Styling for the App.
+
+**index.css:** Global CSS styling.
+
+**package.json:** Contains project information, dependencies and scripts.
+
+---
+
+# 4. What is JSX?
+
+JSX stands for JavaScript XML.
+
+It allows us to write HTML-like syntax inside JavaScript.
+
+### Normal HTML
+
+```html
+<h1>Welcome to Supermarket</h1>
+```
+
+### JSX
+
+```jsx
+function App() {
+    return (
+        <h1>Welcome to Supermarket</h1>
+    );
+}
+```
+
+### JSX Rules
+
+1. JSX must return one parent element.
+2. All tags must be properly closed.
+3. Use `className` instead of HTML `class`.
+4. Use `{}` to write JavaScript expressions inside JSX.
+5. Component names must start with capital letters.
+
+### Example – One parent element
+
+Incorrect:
+
+```jsx
+return (
+    <h1>Hello</h1>
+    <p>Welcome</p>
+);
+```
+
+Correct:
+
+```jsx
+return (
+    <div>
+        <h1>Hello</h1>
+        <p>Welcome</p>
+    </div>
+);
+```
+
+We can also use a React Fragment:
+
+```jsx
+return (
+    <>
+        <h1>Hello</h1>
+        <p>Welcome</p>
+    </>
+);
+```
+
+Fragment groups elements without adding an extra HTML element.
+
+---
+
+# 5. What is a Component?
+
+A component is a reusable part of a website.
+
+In React, we commonly create components using JavaScript functions.
+
+### Example
+
+```jsx
+function Header() {
+    return (
+        <h1>Welcome to Supermarket</h1>
+    );
+}
+
+export default Header;
+```
+
+Here:
+
+- `function` – Creates a function.
+- `Header` – Component name.
+- `return` – Returns JSX.
+- `export default` – Makes the component available to other files.
+
+### Calling a component
+
+```jsx
+<Header />
+```
+
+Important:
+
+```jsx
+<Header />
+```
+
+This renders the Header component.
+
+But:
+
+```jsx
+<h1>Header</h1>
+```
+
+This displays the literal word Header.
+
+---
+
+# 6. Import and Export
+
+Components can be stored in separate files.
+
+To use a component in another file, we export it and import it.
+
+### Header.jsx
+
+```jsx
+function Header() {
+    return (
+        <h1>Welcome to Supermarket</h1>
+    );
+}
+
+export default Header;
+```
+
+### App.jsx
+
+```jsx
+import Header from './components/Header';
+
+function App() {
+    return (
+        <div>
+            <Header />
+        </div>
+    );
+}
+
+export default App;
+```
+
+### Meaning
+
+**Export:** Send a component from one file.
+
+**Import:** Receive a component into another file.
+
+### Important file naming rule
+
+Keep file names and import paths consistent.
+
+Example:
+
+```text
+ProductCard.jsx
+```
+
+Correct import:
+
+```jsx
+import ProductCard from './components/ProductCard';
+```
+
+File names are case-sensitive in many development environments.
+
+`ProductCard.jsx` and `productcard.jsx` should not be treated as interchangeable.
+
+---
+
+# 7. Our Supermarket Components
+
+We created four main components.
+
+### 1. Header.jsx
+
+```jsx
+function Header() {
+    return (
+        <h1>Welcome to the Supermarket</h1>
+    );
+}
+
+export default Header;
+```
+
+Purpose: Display the website heading.
+
+### 2. Product.jsx
+
+```jsx
+function Product() {
+    return (
+        <ol>
+            <li>Rice</li>
+            <li>Wheat</li>
+            <li>Sugar</li>
+            <li>Coffee</li>
+            <li>Tea</li>
+        </ol>
+    );
+}
+
+export default Product;
+```
+
+Purpose: Display the product list.
+
+### 3. ProductCard.jsx
+
+```jsx
+function ProductCard() {
+    return (
+        <div>
+            <h3>Your Cart Items</h3>
+            <ol>
+                <li>Rice</li>
+            </ol>
+        </div>
+    );
+}
+
+export default ProductCard;
+```
+
+Purpose: Display product or cart-related information.
+
+### 4. Footer.jsx
+
+Example of our footer:
+
+```jsx
+function Footer() {
+    return (
+        <footer>
+            <p>Name: Narasimha</p>
+            <p>@copyright 2026</p>
+        </footer>
+    );
+}
+
+export default Footer;
+```
+
+Purpose: Display footer information.
+
+---
+
+# 8. Combining Components in App.jsx
+
+App.jsx acts as the main component.
+
+```jsx
+import Header from './components/Header';
+import Product from './components/Product';
+import ProductCard from './components/ProductCard';
+import Footer from './components/Footer';
+
+function App() {
+    return (
+        <div>
+            <Header />
+
+            <Product />
+
+            <ProductCard />
+
+            <Footer />
+        </div>
+    );
+}
+
+export default App;
+```
+
+### Component structure
+
+```text
+            App
+             |
+    ---------------------
+    |        |          |
+  Header  Product   ProductCard
+                         |
+                       Footer
+```
+
+Note: All four components are rendered by App. They are siblings, not automatically nested inside one another.
+
+---
+
+# 9. What are Props?
+
+Props means **Properties**.
+
+Props are used to pass data from a parent component to a child component.
+
+Simple example:
+
+App.jsx sends data.
+
+ProductCard.jsx receives data.
+
+### Parent component – App.jsx
+
+```jsx
+import ProductCard from './components/ProductCard';
+
+function App() {
+    return (
+        <div>
+            <ProductCard
+                name="Rice"
+                price={200}
+                category="Paddy"
+            />
+        </div>
+    );
+}
+
+export default App;
+```
+
+### Child component – ProductCard.jsx
+
+```jsx
+function ProductCard(props) {
+    return (
+        <div>
+            <h3>Item: {props.name}</h3>
+            <p>Price: {props.price}</p>
+            <p>Category: {props.category}</p>
+        </div>
+    );
+}
+
+export default ProductCard;
+```
+
+### Output
+
+```text
+Item: Rice
+Price: 200
+Category: Paddy
+```
+
+### Understanding Props
+
+```jsx
+<ProductCard
+    name="Rice"
+    price={200}
+    category="Paddy"
+/>
+```
+
+| Part | Meaning |
+|---|---|
+| `ProductCard` | Child component |
+| `name` | Prop name |
+| `"Rice"` | String value |
+| `price` | Prop name |
+| `{200}` | Number value |
+| `category` | Prop name |
+| `"Paddy"` | String value |
+
+### Important points
+
+1. Props pass data from parent to child.
+2. Props can contain strings, numbers, arrays, objects and functions.
+3. Props are read-only in the child component.
+4. Props make components reusable.
+
+---
+
+# 10. Reusing ProductCard
+
+The same component can display different products.
+
+### App.jsx
+
+```jsx
+<ProductCard
+    name="Rice"
+    price={200}
+    category="Paddy"
+/>
+
+<ProductCard
+    name="Apple"
+    price={100}
+    category="Fruits"
+/>
+
+<ProductCard
+    name="Milk"
+    price={50}
+    category="Dairy"
+/>
+```
+
+All three use the same ProductCard component.
+
+Only the data changes.
+
+This is one of the important advantages of React components and Props.
+
+---
+
+# 11. Common Mistakes We Solved
+
+### Mistake 1: Missing parent element
+
+Incorrect:
+
+```jsx
+return (
+    <Header />
+    <Footer />
+);
+```
+
+Correct:
+
+```jsx
+return (
+    <div>
+        <Header />
+        <Footer />
+    </div>
+);
+```
+
+### Mistake 2: Wrong import path
+
+Incorrect:
+
+```jsx
+import Product from './components/products';
+```
+
+If the actual file is `Product.jsx`, use:
+
+```jsx
+import Product from './components/Product';
+```
+
+### Mistake 3: File name casing mismatch
+
+For example:
+
+```text
+ProductCard.jsx
+productscard.jsx
+```
+
+These names differ in casing. Make the real file name and import path consistent.
+
+### Mistake 4: Props sent to the wrong component
+
+If ProductCard receives the props, send the data to ProductCard:
+
+```jsx
+<ProductCard
+    name="Rice"
+    price={200}
+    category="Paddy"
+/>
+```
+
+### Mistake 5: Missing export
+
+At the bottom of App.jsx:
+
+```jsx
+export default App;
+```
+
+### Mistake 6: React import
+
+In modern Vite React projects, importing React is generally unnecessary just to write JSX.
+
+---
+
+# 12. Important Terms – Quick Revision
+
+| Term | Simple meaning |
+|---|---|
+| React | JavaScript library for user interfaces |
+| Vite | Development tool |
+| JSX | HTML-like syntax in JavaScript |
+| Component | Reusable UI part |
+| Function | Block of reusable code |
+| Import | Bring code from another file |
+| Export | Make code available to other files |
+| Props | Pass data from parent to child |
+| Parent | Component that uses another component |
+| Child | Component rendered by another component |
+| Fragment | Group JSX without an extra HTML element |
+| Render | Display a component in the UI |
+
+---
+
+# 13. Revision Questions
+
+1. What is React?
+2. What is Vite?
+3. What is JSX?
+4. What is a component?
+5. Why do component names start with capital letters?
+6. What is the use of `import`?
+7. What is the use of `export default`?
+8. Why should JSX have one parent element?
+9. What are Props?
+10. What is the difference between a parent and child component?
+11. How do we pass a number through Props?
+12. Why are reusable components useful?
+
+---
+
+# 14. What We Will Learn Next
+
+Our next React lessons will continue with the same Supermarket project.
+
+1. Props Destructuring
+2. JavaScript Arrays
+3. `map()` method
+4. `key` prop
+5. CSS Styling
+6. Event Handling
+7. `useState`
+8. Conditional Rendering
+9. Forms
+10. `useEffect`
+11. API Integration
+
+**Mentor's advice:** Don't memorize the code blindly. Understand why each line is used. Practice writing the code yourself, run it in the browser, and solve errors.
+
+You have completed React fundamentals and basic Props practice. The next lesson starts with Props Destructuring.

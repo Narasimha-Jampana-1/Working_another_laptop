@@ -1,0 +1,55 @@
+/* ==========================================
+   1. LIGHT MODE COLOR PALETTE (OBSIDIAN & CORAL PULSE)
+========================================== */
+
+/* 1.1 Default light theme CSS custom properties */
+:root,
+[data-theme="light"] {
+    /* 1.1.1 Approved 12 color tokens */
+    --bg: #FAF9F7;
+    --surface: #FFFFFF;
+    --nav-bg: #FFFFFF;
+    --primary: #E11D48;
+    --secondary: #F43F5E;
+    --accent: #F59E0B;
+    --text-main: #18181B;
+    --text-secondary: #52525B;
+    --border: #E4E4E7;
+    --success: #10B981;
+    --error: #DC2626;
+    --hover: #F4F4F5;
+
+    /* 1.1.2 Typography and layout tokens */
+    --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --radius-full: 9999px;
+    --sidebar-width: 244px;
+    --sidebar-collapsed: 76px;
+    --mobile-nav-height: 56px;
+    --transition-fast: 150ms ease;
+}
+
+
+/* ==========================================
+   2. DARK MODE COLOR PALETTE
+========================================== */
+
+/* 2.1 Dark theme CSS custom properties */
+[data-theme="dark"] {
+    /* 2.1.1 Approved 12 dark color tokens */
+    --bg: #09090B;
+    --surface: #141417;
+    --nav-bg: #111114;
+    --primary: #FB7185;
+    --secondary: #E11D48;
+    --accent: #FBBF24;
+    --text-main: #FAFAFA;
+    --text-secondary: #A1A1AA;
+    --border: #27272A;
+    --success: #34D399;
+    --error: #F87171;
+    --hover: #1F1F23;
+}

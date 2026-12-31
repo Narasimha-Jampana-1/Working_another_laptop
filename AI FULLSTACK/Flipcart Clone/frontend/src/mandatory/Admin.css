@@ -1,0 +1,223 @@
+/* ==========================================
+   1. ADMIN LOGIN CONTAINER
+========================================== */
+
+/* 1.1 Full screen center layout */
+.admin-login-page {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    background-color: var(--snr-bg);
+}
+
+/* ==========================================
+   2. ADMIN CARD
+========================================== */
+
+/* 2.1 Admin card with top accent border */
+.admin-login-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--snr-surface);
+    border: 1px solid var(--snr-border);
+    border-top: 4px solid var(--snr-accent);
+    border-radius: 12px;
+    padding: 28px 24px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* 2.2 Header text alignment */
+.admin-login-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* 2.3 Admin role badge */
+.admin-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--snr-accent);
+    background-color: #CCFBF1;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+/* 2.4 Admin title */
+.admin-login-title {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--snr-text);
+}
+
+/* 2.5 Admin subtitle */
+.admin-login-subtitle {
+    margin: 0;
+    font-size: 14px;
+    color: var(--snr-text-muted);
+}
+
+/* ==========================================
+   3. ERROR ALERT
+========================================== */
+
+/* 3.1 Error message box */
+.admin-login-error {
+    margin-bottom: 16px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: #FEF2F2;
+    border: 1px solid #FECACA;
+    color: var(--snr-error);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* ==========================================
+   4. FORM & INPUTS
+========================================== */
+
+/* 4.1 Vertical form spacing */
+.admin-login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* 4.2 Field wrapper */
+.admin-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* 4.3 Field label */
+.admin-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--snr-text);
+}
+
+/* 4.4 Input styling */
+.admin-input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    color: var(--snr-text);
+    background-color: var(--snr-surface);
+    border: 1px solid var(--snr-border);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* 4.5 Focus state */
+.admin-input:focus {
+    border-color: var(--snr-accent);
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+/* 4.6 Password input + button row */
+.admin-password-wrap {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* 4.7 Toggle password button */
+.admin-toggle-btn {
+    padding: 10px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--snr-text);
+    background-color: var(--snr-secondary);
+    border: 1px solid var(--snr-border);
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* 4.8 Toggle button hover */
+.admin-toggle-btn:hover {
+    background-color: #CBD5E1;
+}
+
+/* ==========================================
+   5. SUBMIT & FOOTER ACTIONS
+========================================== */
+
+/* 5.1 Admin submit button */
+.admin-submit-btn {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background-color: var(--snr-accent);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+/* 5.2 Submit hover */
+.admin-submit-btn:hover:not(:disabled) {
+    opacity: 0.92;
+}
+
+/* 5.3 Disabled state */
+.admin-submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* 5.4 Footer container */
+.admin-login-footer {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--snr-border);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* 5.5 Demo notice text */
+.admin-demo-note {
+    margin: 0;
+    font-size: 12px;
+    color: var(--snr-text-muted);
+}
+
+/* 5.6 Switch back to customer login button */
+.admin-switch-btn {
+    background: none;
+    border: none;
+    color: var(--snr-primary);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   6. RESPONSIVE DESIGN
+========================================== */
+
+/* 6.1 Mobile screen adjustments */
+@media (max-width: 600px) {
+    /* 6.1.1 Compact padding on mobile */
+    .admin-login-card {
+        padding: 22px 16px;
+    }
+
+    /* 6.1.2 Smaller heading on mobile */
+    .admin-login-title {
+        font-size: 21px;
+    }
+}

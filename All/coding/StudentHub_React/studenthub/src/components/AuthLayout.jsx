@@ -1,0 +1,3 @@
+export default function AuthLayout({children}){
+ return <main className="auth-layout"><section className="auth-intro"><div className="brand"><span className="brand-mark">✦</span> STUDENTHUB</div><div className="orbit" aria-hidden="true"><span>✧</span><i>✦</i><b>✧</b></div><p className="eyebrow">YOUR LEARNING JOURNEY</p><h1>Your future<br/>begins <em>here.</em></h1><p>One place to explore courses, manage your learning and build the skills for tomorrow.</p><div className="intro-footer">LEARN &nbsp; · &nbsp; GROW &nbsp; · &nbsp; ACHIEVE</div></section><section className="auth-panel">{children}</section></main>;
+}

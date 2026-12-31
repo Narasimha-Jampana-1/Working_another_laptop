@@ -1,0 +1,43 @@
+/* ==========================================
+   1. HELP & SUPPORT LAYOUT
+========================================== */
+
+/* 1.1 Main stack */
+.help-page {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 680px;
+}
+
+.help-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.help-faq-card,
+.help-form-card {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.faq-item p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.help-form-card input,
+.help-form-card textarea {
+    padding: 9px 12px;
+}
